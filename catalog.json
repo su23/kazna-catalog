@@ -1171,17 +1171,17 @@
     {
       "id": "vpn",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "VPN Services",
         "ru": "VPN-сервисы"
       },
       "description": {
-        "en": "VPN and privacy subscriptions — NordVPN, ExpressVPN, Surfshark, Proton VPN and 4 more",
-        "ru": "VPN и сервисы приватности — NordVPN, ExpressVPN, Surfshark, Proton VPN и ещё 4"
+        "en": "VPN and privacy subscriptions — NordVPN, ExpressVPN, Surfshark, Proton VPN and 27 more",
+        "ru": "VPN и сервисы приватности — NordVPN, ExpressVPN, Surfshark, Proton VPN и ещё 27"
       },
       "tags": ["global", "vpn", "subscriptions"],
-      "entity_count": 8,
+      "entity_count": 31,
       "pack_url": "https://catalog.kazna.app/packs/vpn/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/vpn/logos/nordvpn.png",

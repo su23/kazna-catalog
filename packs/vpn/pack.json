@@ -1,6 +1,6 @@
 {
   "id": "vpn",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "VPN Services",
@@ -62,6 +62,190 @@
       "logo": "https://catalog.kazna.app/packs/vpn/logos/amnezia-vpn.png",
       "mcc": [4816,  5817,  7372],
       "website": "https://amnezia.org"
+    },
+    {
+      "key": "cyberghost",
+      "name": { "en": "CyberGhost VPN", "ru": "CyberGhost VPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/cyberghost.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.cyberghostvpn.com",
+      "aliases": ["CyberGhost", "Кибергост", "Сайбергост"]
+    },
+    {
+      "key": "windscribe",
+      "name": { "en": "Windscribe", "ru": "Windscribe" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/windscribe.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://windscribe.com",
+      "aliases": ["Windscribe VPN", "Виндскрайб", "Виндскрайб VPN"]
+    },
+    {
+      "key": "ipvanish",
+      "name": { "en": "IPVanish", "ru": "IPVanish" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/ipvanish.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.ipvanish.com",
+      "aliases": ["IPVanish VPN", "IP Vanish", "Айпиваниш"]
+    },
+    {
+      "key": "hotspot-shield",
+      "name": { "en": "Hotspot Shield", "ru": "Hotspot Shield" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/hotspot-shield.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.hotspotshield.com",
+      "aliases": ["Hotspot Shield VPN", "HotspotShield", "Хотспот Шилд"]
+    },
+    {
+      "key": "tunnelbear",
+      "name": { "en": "TunnelBear", "ru": "TunnelBear" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/tunnelbear.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.tunnelbear.com",
+      "aliases": ["TunnelBear VPN", "Tunnel Bear", "Туннельбир", "Таннелбир"]
+    },
+    {
+      "key": "hide-me",
+      "name": { "en": "hide.me VPN", "ru": "hide.me VPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/hide-me.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://hide.me",
+      "aliases": ["hide.me", "HideMe", "hide me", "Хайд ми", "Хайдми"]
+    },
+    {
+      "key": "purevpn",
+      "name": { "en": "PureVPN", "ru": "PureVPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/purevpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.purevpn.com",
+      "aliases": ["Pure VPN", "Пьюр ВПН", "ПьюрВПН"]
+    },
+    {
+      "key": "vyprvpn",
+      "name": { "en": "VyprVPN", "ru": "VyprVPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/vyprvpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.vyprvpn.com",
+      "aliases": ["Vypr VPN", "Vypr", "Випр ВПН", "ВайпрВПН", "Вайпр"]
+    },
+    {
+      "key": "astrill",
+      "name": { "en": "Astrill VPN", "ru": "Astrill VPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/astrill.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.astrill.com",
+      "aliases": ["Astrill", "AstrillVPN", "Астрилл", "Астрил"]
+    },
+    {
+      "key": "ivpn",
+      "name": { "en": "IVPN", "ru": "IVPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/ivpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.ivpn.net",
+      "aliases": ["Ай ВПН", "АйВПН"]
+    },
+    {
+      "key": "airvpn",
+      "name": { "en": "AirVPN", "ru": "AirVPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/airvpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://airvpn.org",
+      "aliases": ["Air VPN", "Эйр ВПН", "ЭйрВПН"]
+    },
+    {
+      "key": "hidemy-name",
+      "name": { "en": "hidemy.name", "ru": "hidemy.name" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/hidemy-name.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://hide.mn",
+      "aliases": ["hide.mn", "hidemyname", "хайдми нейм", "хайдмай нейм", "хайд май нейм", "хидеми нейм"]
+    },
+    {
+      "key": "red-shield-vpn",
+      "name": { "en": "Red Shield VPN", "ru": "Red Shield VPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/red-shield-vpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.redshieldvpn.com",
+      "aliases": ["Red Shield", "RedShield", "RedShieldVPN", "Ред Шилд", "Рэд Шилд", "Ред Шилд ВПН", "Рэд Шилд ВПН"]
+    },
+    {
+      "key": "planet-vpn",
+      "name": { "en": "Planet VPN", "ru": "Planet VPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/planet-vpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://freevpnplanet.com",
+      "aliases": ["Planet FREE VPN", "PlanetVPN", "freevpnplanet", "Планет ВПН", "Планет VPN", "Планета ВПН"]
+    },
+    {
+      "key": "vpn-unlimited",
+      "name": { "en": "VPN Unlimited", "ru": "VPN Unlimited" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/vpn-unlimited.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.vpnunlimited.com",
+      "aliases": ["KeepSolid VPN Unlimited", "KeepSolid VPN", "KeepSolid", "VPN Unlimited by KeepSolid", "ВПН Анлимитед", "VPN Анлимитед", "Кипсолид", "КипСолид ВПН", "впн унлимитед"]
+    },
+    {
+      "key": "x-vpn",
+      "name": { "en": "X-VPN", "ru": "X-VPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/x-vpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://xvpn.io",
+      "aliases": ["XVPN", "X VPN", "xvpn.io", "Икс ВПН", "Икс VPN"]
+    },
+    {
+      "key": "turbo-vpn",
+      "name": { "en": "Turbo VPN", "ru": "Turbo VPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/turbo-vpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://www.turbovpn.com",
+      "aliases": ["TurboVPN", "Turbo VPN Lite", "Турбо ВПН", "Турбо VPN", "Турбовпн"]
+    },
+    {
+      "key": "hola-vpn",
+      "name": { "en": "Hola VPN", "ru": "Hola VPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/hola-vpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://hola.org",
+      "aliases": ["Hola", "Hola!", "Hola Free VPN", "Hola VPN Plus", "Хола", "Хола ВПН", "Хола VPN", "Хола!"]
+    },
+    {
+      "key": "lantern",
+      "name": { "en": "Lantern", "ru": "Lantern" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/lantern.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://lantern.io",
+      "aliases": ["Lantern VPN", "getlantern", "Лантерн", "Лантерн ВПН"]
+    },
+    {
+      "key": "speedify",
+      "name": { "en": "Speedify", "ru": "Speedify" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/speedify.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://speedify.com",
+      "aliases": ["Speedify VPN", "Connectify Speedify", "Спидифай", "Спидифай ВПН"]
+    },
+    {
+      "key": "veepn",
+      "name": { "en": "VeePN", "ru": "VeePN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/veepn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://veepn.com",
+      "aliases": ["VeePN VPN", "ВиПН", "ВиВПН", "Ви ВПН"]
+    },
+    {
+      "key": "browsec",
+      "name": { "en": "Browsec", "ru": "Browsec" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/browsec.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://browsec.com",
+      "aliases": ["Browsec VPN", "Браузек", "Бровсек", "Броусек", "Браусек", "браузек впн"]
+    },
+    {
+      "key": "sota-vpn",
+      "name": { "en": "Sota VPN", "ru": "Sota VPN" },
+      "logo": "https://catalog.kazna.app/packs/vpn/logos/sota-vpn.png",
+      "mcc": [4816, 5817, 7372],
+      "website": "https://sotavpn.com",
+      "aliases": ["Sota Connect", "SotaVPN", "Сота ВПН", "Сота VPN", "сота впн"]
     }
   ]
 }
