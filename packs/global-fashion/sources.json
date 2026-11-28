@@ -75,5 +75,333 @@
     "licence": "Public domain; trademark",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bershka": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bershka_logo_2023.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/93/Bershka_logo_2023.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "pull-and-bear": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pull&Bear_logo_2023.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/0/02/Pull%26Bear_logo_2023.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "stradivarius": {
+    "source": "https://commons.wikimedia.org/wiki/File:Stradivarius_logo_2017.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Stradivarius_logo_2017.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "treble-clef S symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "massimo-dutti": {
+    "source": "https://commons.wikimedia.org/wiki/File:Massimo_Dutti_logo_2024.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Massimo_Dutti_logo_2024.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "oysho": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_oysho.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Logo_oysho.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "zara-home": {
+    "source": "https://commons.wikimedia.org/wiki/File:Zara_Home_logo_2023.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/2/20/Zara_Home_logo_2023.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "intimissimi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Intimissimi_vector_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Intimissimi_vector_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "calzedonia": {
+    "source": "https://commons.wikimedia.org/wiki/File:Calzedonia_-_logo_(Italy,_2011-).svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Calzedonia_-_logo_%28Italy%2C_2011-%29.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tezenis": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tezenis_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Tezenis_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "falconeri": {
+    "source": "https://www.falconeri.com/on/demandware.static/Sites-falconeri-it-Site/-/default/dwe844c876/images/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "compact SVG arc flags expanded for rendering",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "hollister": {
+    "source": "https://img.hollisterco.com/is/image/anf/hollister-favicon-196.png",
+    "kind": "brand site favicon PNG",
+    "licence": "Trademark",
+    "note": "seagull favicon, off-white background removed",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "abercrombie": {
+    "source": "https://img.abercrombie.com/is/image/anf/anf-favicon-196.png",
+    "kind": "brand site PNG",
+    "licence": "Trademark",
+    "note": "A&F monogram (the brand no longer uses the moose); white background removed",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mango": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_Mango_(new).svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Logo_of_Mango_%28new%29.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "gap": {
+    "source": "https://commons.wikimedia.org/wiki/File:Gap_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/69/Gap_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "levis": {
+    "source": "https://commons.wikimedia.org/wiki/File:Levi's_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/7/75/Levi%27s_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tommy-hilfiger": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tommy_Hilfiger_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Tommy_Hilfiger_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "calvin-klein": {
+    "source": "https://commons.wikimedia.org/wiki/File:Calvin_klein_logo_web23.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Calvin_klein_logo_web23.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lacoste": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Lacoste_2026.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Logo_Lacoste_2026.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "crocodile only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "guess": {
+    "source": "https://commons.wikimedia.org/wiki/File:Guess_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/89/Guess_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "victorias-secret": {
+    "source": "https://commons.wikimedia.org/wiki/File:Victoria's_Secret_(logo,_2021).svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Victoria%E2%80%99s_Secret_%28logo%2C_2021%29.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "american-eagle": {
+    "source": "https://commons.wikimedia.org/wiki/File:American_Eagle_Outfitters_wordmark.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/18/American_Eagle_Outfitters_wordmark.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "cos": {
+    "source": "https://commons.wikimedia.org/wiki/File:COS_logo.png",
+    "kind": "Wikimedia Commons PNG (no SVG exists)",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/cb/COS_logo.png",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "arket": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Arket.png",
+    "kind": "Wikimedia Commons PNG (no SVG exists)",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Logo_Arket.png",
+    "licence": "Trademark; see the Commons file page",
+    "note": "white background removed",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "other-stories": {
+    "source": "https://commons.wikimedia.org/wiki/File:%26_Other_Stories_logo.png",
+    "kind": "Wikimedia Commons PNG (no SVG exists)",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/8e/%26_Other_Stories_logo.png",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "reserved": {
+    "source": "https://commons.wikimedia.org/wiki/File:RESERVED_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/54/RESERVED_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sinsay": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sinsay_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/61/Sinsay_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "cropp": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cropp_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Cropp_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mohito": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mohito_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Mohito_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "the-north-face": {
+    "source": "https://commons.wikimedia.org/wiki/File:TheNorthFace_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/89/TheNorthFace_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "under-armour": {
+    "source": "https://commons.wikimedia.org/wiki/File:Under_armour_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/44/Under_armour_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "UA symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "reebok": {
+    "source": "https://commons.wikimedia.org/wiki/File:Reebok_complete_logo_red.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Reebok_complete_logo_red.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "converse": {
+    "source": "https://commons.wikimedia.org/wiki/File:Converse_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/3/30/Converse_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "star-chevron symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "vans": {
+    "source": "https://commons.wikimedia.org/wiki/File:Vans_(brand)_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/88/Vans_%28brand%29_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "box only, \"Off the wall\" dropped",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "columbia": {
+    "source": "https://commons.wikimedia.org/wiki/File:Columbia_Sportswear_Co_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Columbia_Sportswear_Co_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "timberland": {
+    "source": "https://commons.wikimedia.org/wiki/File:Timberland-logo.png",
+    "kind": "Wikimedia Commons PNG (SVG has no tree)",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Timberland-logo.png",
+    "licence": "Trademark; see the Commons file page",
+    "note": "tree symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lululemon": {
+    "source": "https://commons.wikimedia.org/wiki/File:Lululemon_Athletica_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/2/22/Lululemon_Athletica_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "clip path and empty <use> refs dropped for rendering",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "pandora": {
+    "source": "https://commons.wikimedia.org/wiki/File:Pandora_logo_2025.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Pandora_logo_2025.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "swarovski": {
+    "source": "https://commons.wikimedia.org/wiki/File:Swarovski_new_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/0/06/Swarovski_new_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ecco": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ecco_shoes_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/92/Ecco_shoes_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "geox": {
+    "source": "https://commons.wikimedia.org/wiki/File:Geox_-_logo_(Italy,_2003-).svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Geox_-_logo_%28Italy%2C_2003-%29.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

@@ -1545,17 +1545,17 @@
     {
       "id": "global-fashion",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Fashion & Sport Brands",
         "ru": "Одежда и спорт"
       },
       "description": {
-        "en": "International clothing, shoes and sport brands — Nike, Adidas, Puma, New Balance and 6 more",
-        "ru": "Международные бренды одежды, обуви и спорта — Найк, Адидас, Пума, New Balance и ещё 6"
+        "en": "International clothing, shoes and sport brands — Nike, Adidas, Puma, New Balance and 46 more",
+        "ru": "Международные бренды одежды, обуви и спорта — Найк, Адидас, Пума, New Balance и ещё 46"
       },
       "tags": ["global", "fashion", "retail"],
-      "entity_count": 10,
+      "entity_count": 50,
       "pack_url": "https://catalog.kazna.app/packs/global-fashion/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/global-fashion/logos/nike.png",
