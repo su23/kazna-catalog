@@ -598,17 +598,17 @@
     {
       "id": "ru-fashion",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Russian Clothing & Sport",
         "ru": "Одежда и спорт"
       },
       "description": {
-        "en": "Clothing, shoes and sport chains in Russia — Sportmaster, Gloria Jeans, O'STIN, Befree and 8 more",
-        "ru": "Сети одежды, обуви и спорта — Спортмастер, Глория Джинс, Остин, Befree и ещё 8"
+        "en": "Clothing, shoes and sport chains in Russia — Sportmaster, Gloria Jeans, O'STIN, Befree and 16 more",
+        "ru": "Сети одежды, обуви и спорта — Спортмастер, Глория Джинс, Остин, Befree и ещё 16"
       },
       "tags": ["russia", "fashion", "retail"],
-      "entity_count": 12,
+      "entity_count": 20,
       "pack_url": "https://catalog.kazna.app/packs/ru-fashion/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-fashion/logos/sportmaster.png",
@@ -1545,17 +1545,17 @@
     {
       "id": "global-fashion",
       "type": "payees",
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "Fashion & Sport Brands",
         "ru": "Одежда и спорт"
       },
       "description": {
-        "en": "International clothing, shoes and sport brands — Nike, Adidas, Puma, New Balance and 46 more",
-        "ru": "Международные бренды одежды, обуви и спорта — Найк, Адидас, Пума, New Balance и ещё 46"
+        "en": "International clothing, shoes and sport brands — Nike, Adidas, Puma, New Balance and 66 more",
+        "ru": "Международные бренды одежды, обуви и спорта — Найк, Адидас, Пума, New Balance и ещё 66"
       },
       "tags": ["global", "fashion", "retail"],
-      "entity_count": 50,
+      "entity_count": 70,
       "pack_url": "https://catalog.kazna.app/packs/global-fashion/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/global-fashion/logos/nike.png",

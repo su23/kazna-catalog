@@ -94,5 +94,68 @@
     "note": "same key as in ru-marketplaces: one payee in both packs",
     "fetched": "2026-10-08",
     "processing": "unchanged"
+  },
+  "ralf-ringer": {
+    "source": "https://ralf.ru/static/main/images/required/headerIcons/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "\"RALF\" is white in the file (dark header); made dark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ekonika": {
+    "source": "https://ekonika.ru/images/sprite.svg#logo",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "symbol \"logo\" of https://ekonika.ru/images/sprite.svg",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "respect": {
+    "source": "https://respect-shoes.ru/local/templates/respect/img/svg/respect-logo-true-fields.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "zenden": {
+    "source": "https://zenden.ru/",
+    "kind": "brand site inline SVG",
+    "licence": "Trademark",
+    "note": "header svg.logo; \"X\" symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "rendez-vous": {
+    "source": "https://static.rendez-vous.ru/images/logo-new.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "tower symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tervolina": {
+    "source": "https://tervolina.ru/local/templates/tervolina_upside/src/dist/images/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "viewBox added for rendering",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "thomas-munz": {
+    "source": "https://thomas-muenz.ru/",
+    "kind": "brand site inline SVG",
+    "licence": "Trademark",
+    "note": "header svg logo; Vue attributes removed for rendering",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "unichel": {
+    "source": "https://unichel.ru/assets/site/logo-gray.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "grey site variant recoloured to the brand red #E3000E",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

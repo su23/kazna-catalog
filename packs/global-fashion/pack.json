@@ -1,6 +1,6 @@
 {
   "id": "global-fashion",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Fashion & Sport Brands",
@@ -116,6 +116,26 @@
     {"key": "pandora", "name": {"en": "Pandora", "ru": "Пандора"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/pandora.png", "mcc": [5944], "website": "https://www.pandora.net", "aliases": ["Pandora Jewelry", "Pandora Jewellery"]},
     {"key": "swarovski", "name": {"en": "Swarovski", "ru": "Сваровски"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/swarovski.png", "mcc": [5944], "website": "https://www.swarovski.com", "aliases": ["Swarovski Crystal"]},
     {"key": "ecco", "name": {"en": "ECCO", "ru": "Экко"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/ecco.png", "mcc": [5661], "website": "https://www.ecco.com", "aliases": ["ECCO Shoes"]},
-    {"key": "geox", "name": {"en": "Geox", "ru": "Геокс"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/geox.png", "mcc": [5661, 5651], "website": "https://www.geox.com", "aliases": ["Geox Respira"]}
+    {"key": "geox", "name": {"en": "Geox", "ru": "Геокс"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/geox.png", "mcc": [5661, 5651], "website": "https://www.geox.com", "aliases": ["Geox Respira"]},
+    {"key": "asics", "name": {"en": "ASICS", "ru": "Асикс"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/asics.png", "mcc": [5661, 5655], "website": "https://www.asics.com", "aliases": ["アシックス"]},
+    {"key": "salomon", "name": {"en": "Salomon", "ru": "Саломон"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/salomon.png", "mcc": [5655, 5941, 5661], "website": "https://www.salomon.com"},
+    {"key": "dr-martens", "name": {"en": "Dr. Martens", "ru": "Доктор Мартинс"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/dr-martens.png", "mcc": [5661], "website": "https://www.drmartens.com", "aliases": ["Dr Martens", "Doc Martens", "AirWair", "Доктор Мартенс", "Мартинсы", "Мартинс"]},
+    {"key": "crocs", "name": {"en": "Crocs", "ru": "Крокс"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/crocs.png", "mcc": [5661], "website": "https://www.crocs.com", "aliases": ["Кроксы", "Crocs Inc"]},
+    {"key": "birkenstock", "name": {"en": "Birkenstock", "ru": "Биркеншток"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/birkenstock.png", "mcc": [5661], "website": "https://www.birkenstock.com", "aliases": ["Birks", "Биркенштоки"]},
+    {"key": "clarks", "name": {"en": "Clarks", "ru": "Кларкс"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/clarks.png", "mcc": [5661], "website": "https://www.clarks.com", "aliases": ["C&J Clark", "C. & J. Clark", "Clarks Originals"]},
+    {"key": "ugg", "name": {"en": "UGG", "ru": "Угг"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/ugg.png", "mcc": [5661], "website": "https://www.ugg.com", "aliases": ["UGG Australia", "Угги"]},
+    {"key": "hoka", "name": {"en": "HOKA", "ru": "Хока"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/hoka.png", "mcc": [5661, 5655], "website": "https://www.hoka.com", "aliases": ["Hoka One One", "HOKA ONE ONE", "Хока Уан Уан"]},
+    {"key": "on-running", "name": {"en": "On", "ru": "On"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/on-running.png", "mcc": [5655, 5661], "website": "https://www.on.com", "aliases": ["On Running", "On Cloud", "On AG", "On Holding", "Он Раннинг", "Он"]},
+    {"key": "brooks", "name": {"en": "Brooks", "ru": "Брукс"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/brooks.png", "mcc": [5655, 5661], "website": "https://www.brooksrunning.com", "aliases": ["Brooks Running", "Brooks Sports", "Брукс Раннинг"]},
+    {"key": "saucony", "name": {"en": "Saucony", "ru": "Сокони"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/saucony.png", "mcc": [5661, 5655], "website": "https://www.saucony.com", "aliases": ["Саукони", "Сауконі"]},
+    {"key": "mizuno", "name": {"en": "Mizuno", "ru": "Мизуно"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/mizuno.png", "mcc": [5661, 5655, 5941], "website": "https://www.mizuno.com", "aliases": ["ミズノ", "美津濃", "Мідзуно"]},
+    {"key": "fila", "name": {"en": "FILA", "ru": "Фила"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/fila.png", "mcc": [5661, 5655, 5651], "website": "https://www.fila.com", "aliases": ["Філа"]},
+    {"key": "merrell", "name": {"en": "Merrell", "ru": "Меррелл"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/merrell.png", "mcc": [5661, 5655, 5941], "website": "https://www.merrell.com", "aliases": ["Мерелл", "Merrel"]},
+    {"key": "rieker", "name": {"en": "Rieker", "ru": "Рикер"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/rieker.png", "mcc": [5661], "website": "https://www.rieker.com", "aliases": ["Рікер", "Riker"]},
+    {"key": "tamaris", "name": {"en": "Tamaris", "ru": "Тамарис"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/tamaris.png", "mcc": [5661], "website": "https://www.tamaris.com", "aliases": ["Тамаріс"]},
+    {"key": "camper", "name": {"en": "Camper", "ru": "Кампер"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/camper.png", "mcc": [5661], "website": "https://www.camper.com", "aliases": ["Кемпер", "Camper Shoes"]},
+    {"key": "deichmann", "name": {"en": "Deichmann", "ru": "Дайхманн"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/deichmann.png", "mcc": [5661], "website": "https://www.deichmann.com", "countries": ["DE", "AT", "CH", "BA", "BG", "HR", "CZ", "DK", "EE", "FR", "HU", "IT", "LV", "LT", "PL", "PT", "RO", "RS", "SK", "SI", "ES", "SE", "TR", "GB", "AE", "SA", "KW", "QA", "BH", "OM", "KE", "CI", "GH"], "aliases": ["Дейхман", "Дайхман", "Deichmann Schuhe"]},
+    {"key": "foot-locker", "name": {"en": "Foot Locker", "ru": "Фут Локер"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/foot-locker.png", "mcc": [5661, 5655], "website": "https://www.footlocker.com", "aliases": ["Footlocker", "FootLocker", "Футлокер"]},
+    {"key": "ccc", "name": {"en": "CCC", "ru": "Си-Си-Си"}, "logo": "https://catalog.kazna.app/packs/global-fashion/logos/ccc.png", "mcc": [5661], "website": "https://ccc.eu", "countries": ["PL", "CZ", "SK", "HU", "RO", "BG", "HR", "SI", "RS", "LV", "LT", "EE", "UA", "AE", "SA", "KW", "QA", "BH", "OM"], "aliases": ["ССС", "ЦЦЦ", "CCC Shoes & Bags", "CCC buty"]}
   ]
 }

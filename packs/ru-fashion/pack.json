@@ -1,6 +1,6 @@
 {
   "id": "ru-fashion",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Russian Clothing & Sport",
@@ -90,6 +90,70 @@
       "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/lamoda.png",
       "mcc": [5691, 5999],
       "website": "https://lamoda.ru"
+    },
+    {
+      "key": "ralf-ringer",
+      "name": { "en": "Ralf Ringer", "ru": "Ральф Рингер" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/ralf-ringer.png",
+      "mcc": [5661],
+      "website": "https://ralf.ru",
+      "aliases": ["Ралф Рингер"]
+    },
+    {
+      "key": "ekonika",
+      "name": { "en": "Ekonika", "ru": "Эконика" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/ekonika.png",
+      "mcc": [5661, 5631],
+      "website": "https://ekonika.ru",
+      "aliases": ["Econika"]
+    },
+    {
+      "key": "respect",
+      "name": { "en": "Respect", "ru": "Респект" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/respect.png",
+      "mcc": [5661],
+      "website": "https://respect-shoes.ru",
+      "aliases": ["Respect Shoes", "Респект обувь"]
+    },
+    {
+      "key": "zenden",
+      "name": { "en": "Zenden", "ru": "Зенден" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/zenden.png",
+      "mcc": [5661],
+      "website": "https://zenden.ru",
+      "aliases": ["Зенден обувь"]
+    },
+    {
+      "key": "rendez-vous",
+      "name": { "en": "Rendez-Vous", "ru": "Рандеву" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/rendez-vous.png",
+      "mcc": [5661, 5651],
+      "website": "https://www.rendez-vous.ru",
+      "aliases": ["Rendez Vous", "RendezVous", "Рандеву обувь", "Рендез-Вус"]
+    },
+    {
+      "key": "tervolina",
+      "name": { "en": "Tervolina", "ru": "Терволина" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/tervolina.png",
+      "mcc": [5661],
+      "website": "https://tervolina.ru",
+      "aliases": ["Терволино"]
+    },
+    {
+      "key": "thomas-munz",
+      "name": { "en": "Thomas Münz", "ru": "Томас Мюнц" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/thomas-munz.png",
+      "mcc": [5661],
+      "website": "https://thomas-muenz.ru",
+      "aliases": ["Thomas Munz", "Thomas Muenz", "Томас Мунц", "Munz Group"]
+    },
+    {
+      "key": "unichel",
+      "name": { "en": "Unichel", "ru": "Юничел" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/unichel.png",
+      "mcc": [5661],
+      "website": "https://unichel.ru",
+      "aliases": ["Юничел обувь", "unichel-shop.ru"]
     }
   ]
 }

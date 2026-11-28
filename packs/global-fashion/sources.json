@@ -403,5 +403,167 @@
     "licence": "Trademark; see the Commons file page",
     "fetched": "2026-11-28",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "asics": {
+    "source": "https://commons.wikimedia.org/wiki/File:Asics_Logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Asics_Logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "salomon": {
+    "source": "https://commons.wikimedia.org/wiki/File:Salomon_logo_2022.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Salomon_logo_2022.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "dr-martens": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dr._Martens_Logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Dr._Martens_Logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "\"AirWair with Bouncing Soles\" badge; the site header shows only a wide \"Dr.Martens\" wordmark (https://www.drmartens.com/assets/svg/logo.svg)",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "crocs": {
+    "source": "https://commons.wikimedia.org/wiki/File:Crocs_wordmark.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Crocs_wordmark.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "birkenstock": {
+    "source": "https://commons.wikimedia.org/wiki/File:Birkenstock_2021_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Birkenstock_2021_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "clarks": {
+    "source": "https://commons.wikimedia.org/wiki/File:C_%26_J_Clarks_International_company_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/d/d7/C_%26_J_Clarks_International_company_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ugg": {
+    "source": "https://commons.wikimedia.org/wiki/File:UGG_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/80/UGG_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "hoka": {
+    "source": "https://en.wikipedia.org/wiki/File:Hoka_(brand)_logo.svg",
+    "kind": "English Wikipedia SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/en/7/72/Hoka_%28brand%29_logo.svg",
+    "licence": "Trademark",
+    "note": "not on Commons; hoka.com refuses scripted requests",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "on-running": {
+    "source": "https://commons.wikimedia.org/wiki/File:On-cloud-logo-white-background.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/92/On-cloud-logo-white-background.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "stacked \"On\" mark cropped from its page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "brooks": {
+    "source": "https://commons.wikimedia.org/wiki/File:Brooks_Sports_201x_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Brooks_Sports_201x_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "invisible helper paths (opacity 0, #00ff00) removed",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "saucony": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Saucony.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Logo_Saucony.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mizuno": {
+    "source": "https://commons.wikimedia.org/wiki/File:MIZUNO_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/5/53/MIZUNO_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "RunBird symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "fila": {
+    "source": "https://commons.wikimedia.org/wiki/File:Fila_logo_(3).svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/83/Fila_logo_%283%29.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "merrell": {
+    "source": "https://www.merrell.com/on/demandware.static/Sites-merrell_us-Site/-/default/images/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "current black wordmark; the Commons file is the old orange one",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "rieker": {
+    "source": "https://commons.wikimedia.org/wiki/File:Rieker_Logo_2023.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/89/Rieker_Logo_2023.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tamaris": {
+    "source": "https://tamaris.com/on/demandware.static/Sites-CON-Site/-/default/images/logo-tamaris.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "camper": {
+    "source": "https://www.camper.com/cms/api/assets/tiers-banners-homes/e221515d-1b7d-4204-b460-142ee6a16bd9/camper-logo_2026.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "deichmann": {
+    "source": "https://commons.wikimedia.org/wiki/File:Deichmann_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Deichmann_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "foot-locker": {
+    "source": "https://www.footlocker.com/images/FL/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "referee figure only; tiny (R) removed",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ccc": {
+    "source": "https://ccc.eu/start/resources/images/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }
