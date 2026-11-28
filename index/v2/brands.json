@@ -521,7 +521,7 @@
 {"g":"fashion","h":"a8aee381f6c146ac","k":"tezenis","m":[5651,5621],"n":{"en":"Tezenis","ru":"Тезенис"},"p":"global-fashion","w":"www.tezenis.com"},
 {"a":["Фалконери"],"g":"fashion","h":"33e657fe0cb5e900","k":"falconeri","m":[5651],"n":{"en":"Falconeri","ru":"Фальконери"},"p":"global-fashion","w":"www.falconeri.com"},
 {"a":["Hollister","HCo","Hollister California","Холлистер Ко"],"g":"fashion","h":"6fee08a8d4c3b749","k":"hollister","m":[5651],"n":{"en":"Hollister Co.","ru":"Холлистер"},"p":"global-fashion","w":"www.hollisterco.com"},
-{"a":["A&F","Abercrombie","Abercrombie and Fitch","Аберкромби","Аберкромби и Фитч","ANF"],"g":"fashion","h":"cb2185d3d41016aa","k":"abercrombie","m":[5651],"n":{"en":"Abercrombie & Fitch","ru":"Аберкромби энд Фитч"},"p":"global-fashion","w":"www.abercrombie.com"},
+{"a":["A&F","Abercrombie","Abercrombie and Fitch","Аберкромби","Аберкромби и Фитч","ANF"],"g":"fashion","h":"78e8483901aeb11b","k":"abercrombie","m":[5651],"n":{"en":"Abercrombie & Fitch","ru":"Аберкромби энд Фитч"},"p":"global-fashion","w":"www.abercrombie.com"},
 {"a":["MNG"],"g":"fashion","h":"73a3a85052dcff5c","k":"mango","m":[5651],"n":{"en":"Mango","ru":"Манго"},"p":"global-fashion","w":"shop.mango.com"},
 {"a":["The Gap","Гап"],"g":"fashion","h":"415f65ad75658bb7","k":"gap","m":[5651],"n":{"en":"Gap","ru":"Гэп"},"p":"global-fashion","w":"www.gap.com"},
 {"a":["Levis","Levi Strauss","Levi Strauss & Co.","Ливайс","Левис"],"g":"fashion","h":"87613400d2023a53","k":"levis","m":[5651],"n":{"en":"Levi's","ru":"Левайс"},"p":"global-fashion","w":"www.levi.com"},
@@ -822,6 +822,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"7407051ecfce7be4",
+"rev":"9b2af5471e903010",
 "updated":"2026-11-28"
 }
