@@ -1,0 +1,25 @@
+{
+  "id": "de-banks",
+  "version": 1,
+  "type": "banks",
+  "name": {
+    "en": "German Banks",
+    "ru": "Банки Германии"
+  },
+  "banks": [
+    {"key": "sparkasse", "name": {"en": "Sparkasse", "ru": "Шпаркассе"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/sparkasse.png", "countries": ["DE"], "website": "https://www.sparkasse.de", "card_background": "solid:#EE0000", "accent_color": "#EE0000", "aliases": ["Sparkassen", "Sparkassen-Finanzgruppe", "S-Finanzgruppe", "Stadtsparkasse", "Kreissparkasse", "Сберкасса"]},
+    {"key": "volksbank", "name": {"en": "Volksbank Raiffeisenbank", "ru": "Фольксбанк Райффайзенбанк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/volksbank.png", "countries": ["DE"], "website": "https://www.vr.de", "card_background": "solid:#0066B3", "accent_color": "#FF6600", "aliases": ["Volksbanken Raiffeisenbanken", "VR Bank", "VR-Bank", "Volksbank", "BVR", "Genossenschaftsbank"]},
+    {"key": "postbank", "name": {"en": "Postbank", "ru": "Постбанк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/postbank.png", "countries": ["DE"], "website": "https://www.postbank.de", "card_background": "solid:#FFCC00", "accent_color": "#0A3478", "aliases": ["Deutsche Postbank", "Postbank AG"]},
+    {"key": "trade-republic", "name": {"en": "Trade Republic", "ru": "Трейд Репаблик"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/trade-republic.png", "countries": ["DE"], "website": "https://traderepublic.com", "card_background": "solid:#000000", "accent_color": "#000000", "aliases": ["Trade Republic Bank", "TR"]},
+    {"key": "dkb", "name": {"en": "DKB", "ru": "DKB"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/dkb.png", "countries": ["DE"], "website": "https://www.dkb.de", "card_background": "solid:#148DEA", "accent_color": "#0976D6", "aliases": ["Deutsche Kreditbank", "Deutsche Kreditbank AG", "Дойче Кредитбанк"]},
+    {"key": "targobank", "name": {"en": "Targobank", "ru": "Таргобанк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/targobank.png", "countries": ["DE"], "website": "https://www.targobank.de", "card_background": "solid:#002C57", "accent_color": "#C20831", "aliases": ["TARGOBANK AG", "Citibank Privatkunden"]},
+    {"key": "sparda", "name": {"en": "Sparda-Bank", "ru": "Шпарда-банк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/sparda.png", "countries": ["DE"], "website": "https://www.sparda.de", "card_background": "solid:#005AAA", "accent_color": "#F06400", "aliases": ["Sparda-Banken", "Sparda Bank", "Sparda-Bank Berlin", "Sparda-Bank München", "Sparda-Bank West", "Sparda-Bank Südwest"]},
+    {"key": "openbank-de", "name": {"en": "Openbank", "ru": "Опенбанк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/openbank-de.png", "countries": ["DE"], "website": "https://www.santander.de", "card_background": "solid:#000000", "accent_color": "#FF6473", "brand": "openbank", "aliases": ["Openbank Deutschland", "Openbank Deutschland AG", "Santander Consumer Bank", "Santander Germany", "Santander Deutschland", "Сантандер"]},
+    {"key": "comdirect", "name": {"en": "comdirect", "ru": "Комдирект"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/comdirect.png", "countries": ["DE"], "website": "https://www.comdirect.de", "card_background": "solid:#0B1E25", "accent_color": "#FFF500", "aliases": ["comdirect bank", "Comdirect Bank AG", "onvista bank"]},
+    {"key": "hvb", "name": {"en": "HypoVereinsbank", "ru": "ХипоФеррайнсбанк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/hvb.png", "countries": ["DE"], "website": "https://www.hypovereinsbank.de", "card_background": "solid:#E2001A", "accent_color": "#1A1A18", "aliases": ["HVB", "UniCredit Bank GmbH", "UniCredit Bank AG", "Bayerische Hypo- und Vereinsbank", "UniCredit Germany"]},
+    {"key": "consorsbank", "name": {"en": "Consorsbank", "ru": "Консорсбанк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/consorsbank.png", "countries": ["DE"], "website": "https://www.consorsbank.de", "card_background": "solid:#0AD2E1", "accent_color": "#004057", "aliases": ["Consors", "Cortal Consors", "BNP Paribas Consorsbank"]},
+    {"key": "psd", "name": {"en": "PSD Bank", "ru": "PSD Банк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/psd.png", "countries": ["DE"], "website": "https://www.psd-bank.de", "card_background": "solid:#009966", "accent_color": "#009966", "aliases": ["PSD Banken", "PSD Bank Nord", "PSD Bank West", "PSD Bank München", "PSD Bank Berlin-Brandenburg"]},
+    {"key": "c24", "name": {"en": "C24 Bank", "ru": "C24 Банк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/c24.png", "countries": ["DE"], "website": "https://c24.de", "card_background": "solid:#0343CA", "accent_color": "#004FF3", "aliases": ["C24", "CHECK24 Bank", "C24 Bank GmbH"]},
+    {"key": "norisbank", "name": {"en": "norisbank", "ru": "Норисбанк"}, "logo": "https://catalog.kazna.app/packs/de-banks/logos/norisbank.png", "countries": ["DE"], "website": "https://www.norisbank.de", "card_background": "solid:#F26522", "accent_color": "#101921", "aliases": ["norisbank GmbH"]}
+  ]
+}

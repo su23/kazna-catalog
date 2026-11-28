@@ -1,0 +1,25 @@
+{
+  "id": "us-banks",
+  "version": 1,
+  "type": "banks",
+  "name": {
+    "en": "US Banks",
+    "ru": "Банки США"
+  },
+  "banks": [
+    {"key": "capital-one", "name": {"en": "Capital One", "ru": "Кэпитал Уан"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/capital-one.png", "countries": ["US"], "website": "https://www.capitalone.com", "card_background": "solid:#013D5B", "accent_color": "#CC2427", "aliases": ["CapitalOne", "Capital One 360", "Cap One"]},
+    {"key": "american-express", "name": {"en": "American Express", "ru": "Американ Экспресс"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/american-express.png", "countries": ["US"], "website": "https://www.americanexpress.com", "card_background": "solid:#006FCF", "accent_color": "#006FCF", "aliases": ["Amex", "AmEx", "AMEX", "American Express National Bank"]},
+    {"key": "discover", "name": {"en": "Discover", "ru": "Дискавер"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/discover.png", "countries": ["US"], "website": "https://www.discover.com", "card_background": "solid:#FF6000", "accent_color": "#FF6000", "aliases": ["Discover Card", "Discover Bank", "Discover Financial"]},
+    {"key": "us-bank", "name": {"en": "U.S. Bank", "ru": "Ю-Эс Бэнк"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/us-bank.png", "countries": ["US"], "website": "https://www.usbank.com", "card_background": "solid:#001E79", "accent_color": "#CF2A36", "aliases": ["US Bank", "USBank", "U.S. Bancorp", "US Bancorp"]},
+    {"key": "pnc", "name": {"en": "PNC", "ru": "Пи-Эн-Си"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/pnc.png", "countries": ["US"], "website": "https://www.pnc.com", "card_background": "solid:#0069AA", "accent_color": "#F58025", "aliases": ["PNC Bank", "PNC Financial Services"]},
+    {"key": "truist", "name": {"en": "Truist", "ru": "Труист"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/truist.png", "countries": ["US"], "website": "https://www.truist.com", "card_background": "solid:#2E1A47", "accent_color": "#2E1A47", "aliases": ["Truist Bank", "SunTrust", "BB&T"]},
+    {"key": "navy-federal", "name": {"en": "Navy Federal Credit Union", "ru": "Нэви Федерал"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/navy-federal.png", "countries": ["US"], "website": "https://www.navyfederal.org", "card_background": "solid:#003767", "accent_color": "#0667BA", "aliases": ["Navy Federal", "NFCU", "Navy FCU"]},
+    {"key": "usaa", "name": {"en": "USAA", "ru": "ЮСАА"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/usaa.png", "countries": ["US"], "website": "https://www.usaa.com", "card_background": "solid:#12395B", "accent_color": "#12395B", "aliases": ["USAA Federal Savings Bank", "United Services Automobile Association"]},
+    {"key": "chime", "name": {"en": "Chime", "ru": "Чайм"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/chime.png", "countries": ["US"], "website": "https://www.chime.com", "card_background": "solid:#1EC677", "accent_color": "#1EC677", "aliases": ["Chime Bank", "Chime Financial"]},
+    {"key": "td-us", "name": {"en": "TD Bank", "ru": "Ти-Ди Банк"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/td-us.png", "countries": ["US"], "website": "https://www.td.com/us/en/personal-banking", "card_background": "solid:#54B948", "accent_color": "#1A5336", "aliases": ["TD", "America's Most Convenient Bank", "TD Bank N.A."]},
+    {"key": "sofi", "name": {"en": "SoFi", "ru": "СоФай"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/sofi.png", "countries": ["US"], "website": "https://www.sofi.com", "card_background": "solid:#00A2C7", "accent_color": "#00A2C7", "aliases": ["SoFi Bank", "Social Finance"]},
+    {"key": "ally", "name": {"en": "Ally", "ru": "Элли"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/ally.png", "countries": ["US"], "website": "https://www.ally.com", "card_background": "solid:#481149", "accent_color": "#481149", "aliases": ["Ally Bank", "Ally Financial", "GMAC"]},
+    {"key": "schwab", "name": {"en": "Charles Schwab", "ru": "Чарльз Шваб"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/schwab.png", "countries": ["US"], "website": "https://www.schwab.com", "card_background": "solid:#00A0DF", "accent_color": "#00A0DF", "aliases": ["Schwab", "Schwab Bank", "Charles Schwab Bank", "TD Ameritrade"]},
+    {"key": "citizens", "name": {"en": "Citizens", "ru": "Ситизенс"}, "logo": "https://catalog.kazna.app/packs/us-banks/logos/citizens.png", "countries": ["US"], "website": "https://www.citizensbank.com", "card_background": "solid:#00965E", "accent_color": "#00965E", "aliases": ["Citizens Bank", "Citizens Financial Group"]}
+  ]
+}

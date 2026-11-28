@@ -1,0 +1,23 @@
+{
+  "id": "tj-banks",
+  "version": 1,
+  "type": "banks",
+  "name": {
+    "en": "Tajik Banks",
+    "ru": "Банки Таджикистана"
+  },
+  "banks": [
+    {"key": "alif", "name": {"en": "Alif Bank", "ru": "Алиф Банк"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/alif.png", "countries": ["TJ"], "website": "https://alif.tj", "card_background": "solid:#00AF66", "accent_color": "#00AF66", "aliases": ["Алиф", "alif", "Alif Capital", "Алиф Сармоя", "Alif Sarmoya", "Алиф Моби"]},
+    {"key": "dushanbe-city", "name": {"en": "Dushanbe City Bank", "ru": "Душанбе Сити Банк"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/dushanbe-city.png", "countries": ["TJ"], "website": "https://dc.tj", "card_background": "solid:#0456A2", "accent_color": "#F07F1C", "aliases": ["DC Bank", "DC Next", "ДС Банк", "Душанбе Сити", "Dushanbe City"]},
+    {"key": "eskhata", "name": {"en": "Eskhata Bank", "ru": "Банк Эсхата"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/eskhata.png", "countries": ["TJ"], "website": "https://eskhata.com", "card_background": "solid:#004FC7", "accent_color": "#004FC7", "aliases": ["Эсхата", "Эсхата Онлайн", "Eskhata Online", "Бонки Эсхата"]},
+    {"key": "amonatbonk", "name": {"en": "Amonatbonk", "ru": "Амонатбанк"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/amonatbonk.png", "countries": ["TJ"], "website": "https://amonatbonk.tj", "card_background": "solid:#007640", "accent_color": "#007640", "aliases": ["Амонатбонк", "Амонат", "Amonatbank", "Amonat Mobile", "State Savings Bank of Tajikistan", "ГСБ Амонатбонк"]},
+    {"key": "humo-tj", "name": {"en": "Humo Bank", "ru": "Хумо Банк"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/humo-tj.png", "countries": ["TJ"], "website": "https://humo.tj", "card_background": "solid:#F76835", "accent_color": "#F76835", "aliases": ["Хумо", "Humo", "MDO Humo", "Хумо Онлайн", "Humo Online"]},
+    {"key": "ibt-tj", "name": {"en": "International Bank of Tajikistan", "ru": "Международный банк Таджикистана"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/ibt-tj.png", "countries": ["TJ"], "website": "https://ibt.tj", "card_background": "solid:#2E6387", "accent_color": "#2E6387", "aliases": ["IBT", "МБТ", "IBT 24", "Бонки байналмилалии Тоҷикистон", "OSON"]},
+    {"key": "orienbank", "name": {"en": "Orienbank", "ru": "Ориёнбанк"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/orienbank.png", "countries": ["TJ"], "website": "https://orienbank.com", "card_background": "solid:#1B2366", "accent_color": "#1B2366", "aliases": ["Ориёнбонк", "Oriyonbonk", "Ориенбанк", "Oriyon 24", "Orienbank OAO"]},
+    {"key": "spitamen", "name": {"en": "Spitamen Bank", "ru": "Спитамен Банк"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/spitamen.png", "countries": ["TJ"], "website": "https://www.spitamenbank.tj", "card_background": "solid:#FFD400", "accent_color": "#525F7B", "aliases": ["Спитамен", "Spitamen Pay", "Спитамен Пэй"]},
+    {"key": "imon", "name": {"en": "IMON International", "ru": "ИМОН Интернешнл"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/imon.png", "countries": ["TJ"], "website": "https://imon.tj", "card_background": "solid:#00AEEF", "accent_color": "#00AEEF", "aliases": ["IMON", "ИМОН", "IMONLINE", "Имон"]},
+    {"key": "arvand", "name": {"en": "Arvand Bank", "ru": "Банк Арванд"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/arvand.png", "countries": ["TJ"], "website": "https://arvand.tj", "card_background": "solid:#069EA1", "accent_color": "#11CCD1", "aliases": ["Арванд", "Arvand"]},
+    {"key": "cbt-tj", "name": {"en": "Commerce Bank of Tajikistan", "ru": "Коммерцбанк Таджикистана"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/cbt-tj.png", "countries": ["TJ"], "website": "https://cbt.tj", "card_background": "solid:#00B069", "accent_color": "#00B069", "aliases": ["CBT", "Коммерцбанк", "Commercebank", "Favri", "Фаври", "Kommertsbank"]},
+    {"key": "tawhidbank", "name": {"en": "Tawhidbank", "ru": "Таухидбанк"}, "logo": "https://catalog.kazna.app/packs/tj-banks/logos/tawhidbank.png", "countries": ["TJ"], "website": "https://tawhidbank.tj", "card_background": "solid:#309799", "accent_color": "#309799", "aliases": ["Тавҳидбонк", "Тавхидбанк", "Tawhid Pay", "Tawhid"]}
+  ]
+}

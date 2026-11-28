@@ -1,0 +1,21 @@
+{
+  "id": "md-banks",
+  "version": 1,
+  "type": "banks",
+  "name": {
+    "en": "Moldovan Banks",
+    "ru": "Банки Молдовы"
+  },
+  "banks": [
+    {"key": "maib", "name": {"en": "maib", "ru": "Маиб"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/maib.png", "countries": ["MD"], "website": "https://www.maib.md", "card_background": "solid:#40C1AC", "accent_color": "#253746", "aliases": ["Moldova Agroindbank", "Молдова Агроиндбанк", "maibank", "Agroindbank"]},
+    {"key": "micb", "name": {"en": "MICB", "ru": "МИКБ"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/micb.png", "countries": ["MD"], "website": "https://micb.md", "card_background": "solid:#0A3C96", "accent_color": "#FFD100", "aliases": ["Moldindconbank", "Молдинконбанк", "MICB Mobile Banking", "Moldindcon"]},
+    {"key": "victoriabank", "name": {"en": "Victoriabank", "ru": "Викториабанк"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/victoriabank.png", "countries": ["MD"], "website": "https://www.victoriabank.md", "card_background": "solid:#0088FF", "accent_color": "#171CB3", "aliases": ["Victoria Bank", "VB24", "Викторияабанк", "BCR Chișinău"]},
+    {"key": "otpbank-md", "name": {"en": "OTP Bank", "ru": "ОТП Банк"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/otpbank-md.png", "countries": ["MD"], "website": "https://www.otpbank.md", "card_background": "solid:#009A44", "accent_color": "#009A44", "brand": "otpbank", "aliases": ["Mobiasbanca", "Мобиасбанка", "OTP Moldova", "Mobiasbanca - OTP Group"]},
+    {"key": "fincombank", "name": {"en": "FinComBank", "ru": "ФинКомБанк"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/fincombank.png", "countries": ["MD"], "website": "https://fincombank.com", "card_background": "solid:#1F9C9E", "accent_color": "#F37735", "aliases": ["Banca de Finanțe și Comerț", "FinComPay", "FCB"]},
+    {"key": "procredit-md", "name": {"en": "ProCredit Bank", "ru": "ПроКредит Банк"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/procredit-md.png", "countries": ["MD"], "website": "https://procreditbank.md", "card_background": "solid:#D40E14", "accent_color": "#D40E14", "brand": "procredit", "aliases": ["ProCredit Moldova", "ПроКредит"]},
+    {"key": "eximbank-md", "name": {"en": "Eximbank", "ru": "Эксимбанк"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/eximbank-md.png", "countries": ["MD"], "website": "https://www.eximbank.md", "card_background": "solid:#E35A1B", "accent_color": "#E35A1B", "aliases": ["Эксимбанк Молдова", "Intesa Sanpaolo Moldova"]},
+    {"key": "energbank", "name": {"en": "Energbank", "ru": "Энергбанк"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/energbank.png", "countries": ["MD"], "website": "https://www.energbank.com", "card_background": "solid:#FF9900", "accent_color": "#FF9900", "aliases": ["MyEnergBank"]},
+    {"key": "comertbank", "name": {"en": "Comertbank", "ru": "Комертбанк"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/comertbank.png", "countries": ["MD"], "website": "https://comertbank.md", "card_background": "solid:#8A754E", "accent_color": "#790127", "aliases": ["Comerțbank", "Комерцбанк", "CB Personal"]},
+    {"key": "eurocreditbank", "name": {"en": "EuroCreditBank", "ru": "ЕвроКредитБанк"}, "logo": "https://catalog.kazna.app/packs/md-banks/logos/eurocreditbank.png", "countries": ["MD"], "website": "https://www.ecb.md", "card_background": "solid:#FFD700", "accent_color": "#313863", "aliases": ["ECB", "ECBank", "Telebank"]}
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "alif": {
+    "source": "https://alifwebsite.alif.tj/uploads/Alif_Products_Logo_2c30cc792e.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "dushanbe-city": {
+    "source": "https://dc.tj/images/navbar-images/Logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "eskhata": {
+    "source": "https://eskhata.com/img/logo-chat.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "amonatbonk": {
+    "source": "https://amonatbonk.tj/bitrix/templates/amonatbonk/assets/images/logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "humo-tj": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/ae/9f/53ae9f09-5923-3790-7b65-d7eab31fdd3e/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ibt-tj": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/9e/91/4e9e910a-ae39-ff9b-7659-b0f86bd58c76/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "orienbank": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/61/89/416189c0-5281-5116-0095-e12de2f876e9/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.jpeg/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "spitamen": {
+    "source": "https://www.spitamenbank.tj/local/templates/sb-main-template/img/header/logo_tj.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "imon": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/7f/72/ee7f72aa-a3b5-7b26-d8c0-e0851c4cc2c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "arvand": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/a5/23/1ba5233b-e9ad-4eae-12b5-2647014ed9fc/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.jpeg/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "cbt-tj": {
+    "source": "https://cbt.tj/assets/icons/logo_ru_big.png",
+    "kind": "bank site PNG",
+    "licence": "Trademark",
+    "note": "header logo of cbt.tj; green symbol only (the Logo-new.svg on the site is the Deposit Insurance Fund's emblem, not the bank's)",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tawhidbank": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/ec/c0/00ecc0ad-8fc9-d1fc-e9e0-9701ea56b8a1/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.jpeg/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}

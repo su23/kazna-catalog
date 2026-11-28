@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-20",
+  "generated_at": "2026-11-28",
   "base_url": "https://catalog.kazna.app",
   "packs": [
     {
@@ -159,17 +159,17 @@
     {
       "id": "ru-banks",
       "type": "banks",
-      "version": 12,
+      "version": 13,
       "name": {
         "en": "Russian Banks",
         "ru": "Банки России"
       },
       "description": {
-        "en": "Major Russian banks with card colors — Sberbank, T-Bank, VTB, Alfa-Bank and 111 more",
-        "ru": "Крупные банки России с цветами карт — Сбербанк, Т-Банк, ВТБ, Альфа-Банк и ещё 111"
+        "en": "Major Russian banks with card colors — Sberbank, T-Bank, VTB, Alfa-Bank and 136 more",
+        "ru": "Крупные банки России с цветами карт — Сбербанк, Т-Банк, ВТБ, Альфа-Банк и ещё 136"
       },
       "tags": ["russia", "banks"],
-      "entity_count": 115,
+      "entity_count": 140,
       "pack_url": "https://catalog.kazna.app/packs/ru-banks/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-banks/logos/sberbank.png",
@@ -1765,7 +1765,7 @@
     {
       "id": "rs-banks",
       "type": "banks",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Serbian Banks",
         "ru": "Банки Сербии"
@@ -1913,6 +1913,156 @@
         "https://catalog.kazna.app/packs/il-banks/logos/hapoalim.png",
         "https://catalog.kazna.app/packs/il-banks/logos/discount-il.png",
         "https://catalog.kazna.app/packs/il-banks/logos/mizrahi-tefahot.png"
+      ]
+    },
+    {
+      "id": "tj-banks",
+      "type": "banks",
+      "version": 1,
+      "name": {
+        "en": "Tajik Banks",
+        "ru": "Банки Таджикистана"
+      },
+      "description": {
+        "en": "Major Tajik banks with card colors — Alif Bank, Dushanbe City Bank, Eskhata Bank, Amonatbonk and 8 more",
+        "ru": "Крупные банки Таджикистана с цветами карт — Алиф Банк, Душанбе Сити Банк, Банк Эсхата, Амонатбанк и ещё 8"
+      },
+      "tags": [
+        "tajikistan",
+        "banks"
+      ],
+      "entity_count": 12,
+      "pack_url": "https://catalog.kazna.app/packs/tj-banks/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/tj-banks/logos/alif.png",
+        "https://catalog.kazna.app/packs/tj-banks/logos/dushanbe-city.png",
+        "https://catalog.kazna.app/packs/tj-banks/logos/eskhata.png",
+        "https://catalog.kazna.app/packs/tj-banks/logos/amonatbonk.png"
+      ]
+    },
+    {
+      "id": "md-banks",
+      "type": "banks",
+      "version": 1,
+      "name": {
+        "en": "Moldovan Banks",
+        "ru": "Банки Молдовы"
+      },
+      "description": {
+        "en": "Major Moldovan banks with card colors — maib, MICB, Victoriabank, OTP Bank and 6 more",
+        "ru": "Крупные банки Молдовы с цветами карт — Маиб, МИКБ, Викториабанк, ОТП Банк и ещё 6"
+      },
+      "tags": [
+        "moldova",
+        "banks"
+      ],
+      "entity_count": 10,
+      "pack_url": "https://catalog.kazna.app/packs/md-banks/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/md-banks/logos/maib.png",
+        "https://catalog.kazna.app/packs/md-banks/logos/micb.png",
+        "https://catalog.kazna.app/packs/md-banks/logos/victoriabank.png",
+        "https://catalog.kazna.app/packs/md-banks/logos/otpbank-md.png"
+      ]
+    },
+    {
+      "id": "de-banks",
+      "type": "banks",
+      "version": 1,
+      "name": {
+        "en": "German Banks",
+        "ru": "Банки Германии"
+      },
+      "description": {
+        "en": "Major German banks with card colors — Sparkasse, Volksbank Raiffeisenbank, Postbank, Trade Republic and 10 more",
+        "ru": "Крупные банки Германии с цветами карт — Шпаркассе, Фольксбанк Райффайзенбанк, Постбанк, Трейд Репаблик и ещё 10"
+      },
+      "tags": [
+        "germany",
+        "banks"
+      ],
+      "entity_count": 14,
+      "pack_url": "https://catalog.kazna.app/packs/de-banks/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/de-banks/logos/sparkasse.png",
+        "https://catalog.kazna.app/packs/de-banks/logos/volksbank.png",
+        "https://catalog.kazna.app/packs/de-banks/logos/postbank.png",
+        "https://catalog.kazna.app/packs/de-banks/logos/trade-republic.png"
+      ]
+    },
+    {
+      "id": "es-banks",
+      "type": "banks",
+      "version": 1,
+      "name": {
+        "en": "Spanish Banks",
+        "ru": "Банки Испании"
+      },
+      "description": {
+        "en": "Major Spanish banks with card colors — CaixaBank, BBVA, Banco Sabadell, Caja Rural and 8 more",
+        "ru": "Крупные банки Испании с цветами карт — КайшаБанк, BBVA, Банк Сабадель, Каха Рураль и ещё 8"
+      },
+      "tags": [
+        "spain",
+        "banks"
+      ],
+      "entity_count": 12,
+      "pack_url": "https://catalog.kazna.app/packs/es-banks/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/es-banks/logos/caixabank.png",
+        "https://catalog.kazna.app/packs/es-banks/logos/bbva.png",
+        "https://catalog.kazna.app/packs/es-banks/logos/sabadell.png",
+        "https://catalog.kazna.app/packs/es-banks/logos/caja-rural.png"
+      ]
+    },
+    {
+      "id": "pt-banks",
+      "type": "banks",
+      "version": 1,
+      "name": {
+        "en": "Portuguese Banks",
+        "ru": "Банки Португалии"
+      },
+      "description": {
+        "en": "Major Portuguese banks with card colors — Caixa Geral de Depósitos, Millennium bcp, Santander, novobanco and 6 more",
+        "ru": "Крупные банки Португалии с цветами карт — Кайша Жерал де Депозитуш, Миллениум bcp, Сантандер, Нову Банку и ещё 6"
+      },
+      "tags": [
+        "portugal",
+        "banks"
+      ],
+      "entity_count": 10,
+      "pack_url": "https://catalog.kazna.app/packs/pt-banks/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/pt-banks/logos/cgd.png",
+        "https://catalog.kazna.app/packs/pt-banks/logos/millennium-bcp.png",
+        "https://catalog.kazna.app/packs/pt-banks/logos/santander-pt.png",
+        "https://catalog.kazna.app/packs/pt-banks/logos/novobanco.png"
+      ]
+    },
+    {
+      "id": "us-banks",
+      "type": "banks",
+      "version": 1,
+      "name": {
+        "en": "US Banks",
+        "ru": "Банки США"
+      },
+      "description": {
+        "en": "Major US banks with card colors — Capital One, American Express, Discover, U.S. Bank and 10 more",
+        "ru": "Крупные банки США с цветами карт — Кэпитал Уан, Американ Экспресс, Дискавер, Ю-Эс Бэнк и ещё 10"
+      },
+      "tags": [
+        "usa",
+        "banks"
+      ],
+      "entity_count": 14,
+      "pack_url": "https://catalog.kazna.app/packs/us-banks/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/us-banks/logos/capital-one.png",
+        "https://catalog.kazna.app/packs/us-banks/logos/american-express.png",
+        "https://catalog.kazna.app/packs/us-banks/logos/discover.png",
+        "https://catalog.kazna.app/packs/us-banks/logos/us-bank.png"
       ]
     }
   ]
