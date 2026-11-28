@@ -61,5 +61,189 @@
     "note": "site symbol uses blur filters the renderer cannot draw",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "cyberghost": {
+    "source": "https://assets.cyberghostvpn.com/img/frontend/cg/navigation/icons/logo-cyberghost.svg?v=30145",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "ghost symbol only (the wordmark in the file is white)",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "windscribe": {
+    "source": "https://windscribe.com/images/badge-logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "badge symbol only; white in the file, recoloured to the app icon's navy #0B1A2B; fetched through the Wayback Machine (Nov 2026 capture): the site does not answer from here",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ipvanish": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/31/fa/bc31fa05-ab30-c686-7998-c1f6938b627d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "full-bleed app icon tile, fitted to 128x128 RGBA"
+  },
+  "hotspot-shield": {
+    "source": "https://www.hotspotshield.com/imgs/hotspot-shield-logo.1.0.0.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "shield symbol only; fetched through the Wayback Machine (Nov 2026 capture): the site does not answer from here",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tunnelbear": {
+    "source": "https://www.tunnelbear.com/static/img/tb-icon-DObLngkq.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "fetched through the Wayback Machine (Nov 2026 capture): the site does not answer from here",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "hide-me": {
+    "source": "https://hide.me/static/images/layout/logo-hideme-XwV-88e.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "triangle symbol only; fetched through the Wayback Machine (Nov 2026 capture): the site does not answer from here",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "purevpn": {
+    "source": "https://commons.wikimedia.org/wiki/File:PureVPN_logo.png",
+    "kind": "Wikimedia Commons PNG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/6/67/PureVPN_logo.png",
+    "licence": "Trademark; see the Commons file page",
+    "note": "circle symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "vyprvpn": {
+    "source": "https://www.vyprvpn.com/site/templates/images/vyprvpn_logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "snake symbol only; fetched through the Wayback Machine (Nov 2026 capture): the site does not answer from here",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "astrill": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/d3/07/9dd307f7-7975-4d5f-ab59-d7c51ed55a65/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "the site SVG is white with a tiny star; the app icon shows the mark clearly",
+    "fetched": "2026-11-28",
+    "processing": "full-bleed app icon tile, fitted to 128x128 RGBA"
+  },
+  "ivpn": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_IVPN.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/49/Logo_of_IVPN.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "airvpn": {
+    "source": "https://airvpn.org/static/img/logo/logo_horiz.png",
+    "kind": "brand site PNG",
+    "licence": "Trademark",
+    "note": "sphere symbol only; fetched through the Wayback Machine (Nov 2026 capture): the site does not answer from here",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "hidemy-name": {
+    "source": "https://hide.mn/media/images/favicon.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "red-shield-vpn": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/f4/90/04f490bc-2ef4-6845-d652-84a94a589350/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "red shield only, the indigo app-icon ground removed",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "planet-vpn": {
+    "source": "https://freevpnplanet.com/wp-content/themes/planetvpn/assets/images/header/logo/short-logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "fetched through the Wayback Machine (Nov 2026 capture): the site does not answer from here",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "vpn-unlimited": {
+    "source": "https://www.keepsolid.com/media-kit?product=vpn",
+    "kind": "press kit SVG",
+    "file": "https://www.keepsolid.com/img/media-kit/vpn_logo_primary3.svg",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "x-vpn": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/87/36/0b8736e8-10ba-9092-ceb4-76c038b03216/AppIcon-0-0-1x_U007epad-0-10-0-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "X only, the white app-icon ground removed",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "turbo-vpn": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/c7/f8/9ec7f833-e662-b9ed-e205-cce02be7074d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "the press-room PNG is 304x195; the app icon is the same rabbit tile at 512 px",
+    "fetched": "2026-11-28",
+    "processing": "full-bleed app icon tile, fitted to 128x128 RGBA"
+  },
+  "hola-vpn": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/d4/d7/d5d4d78e-cb3a-f29e-139c-d1cd777b3a40/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "current flame only, the white app-icon ground removed (Commons and the site have only the wordmark)",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lantern": {
+    "source": "https://lantern.io/img/lantern.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "round symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "speedify": {
+    "source": "https://commons.wikimedia.org/wiki/File:Speedify-Logo-Stacked-Black.png",
+    "kind": "Wikimedia Commons PNG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/42/Speedify-Logo-Stacked-Black.png",
+    "licence": "Trademark; see the Commons file page",
+    "note": "circle symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "veepn": {
+    "source": "https://veepn.com/images/logo-main.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "shield symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "browsec": {
+    "source": "https://browsec.com/assets/logo_mark-e3b22f18fd282415d9bb15ddaae0845f491f72c6f5fb68a7784732f6da75ca28.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "fetched through the Wayback Machine (Nov 2026 capture): the site does not answer from here",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sota-vpn": {
+    "source": "https://sotavpn.com/android-chrome-512x512.png",
+    "kind": "brand site PNG",
+    "licence": "Trademark",
+    "note": "no SVG on the site; the rounded app-icon tile's transparent corners filled with its ground #181818 so it is a full-bleed square; app \"Sota Connect\" by Cat Connect Oy",
+    "fetched": "2026-11-28",
+    "processing": "full-bleed app icon tile, fitted to 128x128 RGBA"
   }
 }
