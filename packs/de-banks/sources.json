@@ -1,0 +1,110 @@
+{
+  "sparkasse": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sparkasse.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/83/Sparkasse.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "volksbank": {
+    "source": "https://s7g10.scene7.com/is/content/vrnetworld/VRde-Logo-PK_S",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "postbank": {
+    "source": "https://commons.wikimedia.org/wiki/File:Postbank-Logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Postbank-Logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "trade-republic": {
+    "source": "https://commons.wikimedia.org/wiki/File:Trade_Republic_Logo_2024.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Trade_Republic_Logo_2024.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "dkb": {
+    "source": "https://commons.wikimedia.org/wiki/File:Deutsche_Kreditbank_AG_Logo_2016.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Deutsche_Kreditbank_AG_Logo_2016.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "targobank": {
+    "source": "https://commons.wikimedia.org/wiki/File:Targobank-logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Targobank-logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sparda": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sparda_Bank_2003_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Sparda_Bank_2003_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "openbank-de": {
+    "source": "https://www.santander.de/content/dam/openbank/logos/header-logo-vpm.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "comdirect": {
+    "source": "https://commons.wikimedia.org/wiki/File:Comdirect_Logo_10.2019.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Comdirect_Logo_10.2019.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "hvb": {
+    "source": "https://commons.wikimedia.org/wiki/File:HypoVereinsbank_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/e/e3/HypoVereinsbank_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "consorsbank": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/2b/aa/8f2baa45-a38a-8a78-9dd6-fa3138bc7045/CBAppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "psd": {
+    "source": "https://www.psd-bank.de/wp-content/uploads/2025/01/PSD_Bank_logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "c24": {
+    "source": "https://commons.wikimedia.org/wiki/File:C24_Bank_Logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/3/39/C24_Bank_Logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "norisbank": {
+    "source": "https://commons.wikimedia.org/wiki/File:Norisbank_Logo_2026.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Norisbank_Logo_2026.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}

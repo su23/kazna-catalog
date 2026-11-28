@@ -1,0 +1,21 @@
+{
+  "id": "pt-banks",
+  "version": 1,
+  "type": "banks",
+  "name": {
+    "en": "Portuguese Banks",
+    "ru": "Банки Португалии"
+  },
+  "banks": [
+    {"key": "cgd", "name": {"en": "Caixa Geral de Depósitos", "ru": "Кайша Жерал де Депозитуш"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/cgd.png", "countries": ["PT"], "website": "https://www.cgd.pt", "card_background": "solid:#0071B9", "accent_color": "#0071B9", "aliases": ["CGD", "Caixa", "Caixa Geral", "Caixa Geral de Depositos"]},
+    {"key": "millennium-bcp", "name": {"en": "Millennium bcp", "ru": "Миллениум bcp"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/millennium-bcp.png", "countries": ["PT"], "website": "https://www.millenniumbcp.pt", "card_background": "solid:#D1005D", "accent_color": "#D1005D", "aliases": ["Millennium", "BCP", "Banco Comercial Português", "Banco Comercial Portugues", "Millenium"]},
+    {"key": "santander-pt", "name": {"en": "Santander", "ru": "Сантандер"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/santander-pt.png", "countries": ["PT"], "website": "https://www.santander.pt", "card_background": "solid:#EC0000", "accent_color": "#EC0000", "brand": "santander", "aliases": ["Santander Totta", "Banco Santander Totta", "Santander Portugal", "Banco Santander Portugal"]},
+    {"key": "novobanco", "name": {"en": "novobanco", "ru": "Нову Банку"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/novobanco.png", "countries": ["PT"], "website": "https://www.novobanco.pt", "card_background": "solid:#009F98", "accent_color": "#009F98", "aliases": ["Novo Banco", "NB", "BES", "Banco Espírito Santo"]},
+    {"key": "bpi", "name": {"en": "BPI", "ru": "БПИ"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/bpi.png", "countries": ["PT"], "website": "https://www.bancobpi.pt", "card_background": "solid:#F58220", "accent_color": "#030F50", "aliases": ["Banco BPI", "Banco Português de Investimento", "Banco Portugues de Investimento"]},
+    {"key": "credito-agricola", "name": {"en": "Crédito Agrícola", "ru": "Кредиту Агрикола"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/credito-agricola.png", "countries": ["PT"], "website": "https://www.creditoagricola.pt", "card_background": "solid:#00965E", "accent_color": "#DF6C00", "aliases": ["Credito Agricola", "CA", "Caixa de Crédito Agrícola Mútuo", "Crédito Agrícola Mútuo", "CCAM"]},
+    {"key": "montepio", "name": {"en": "Banco Montepio", "ru": "Монтепиу"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/montepio.png", "countries": ["PT"], "website": "https://www.bancomontepio.pt", "card_background": "solid:#303336", "accent_color": "#FFD139", "aliases": ["Montepio", "Caixa Económica Montepio Geral", "Montepio Geral"]},
+    {"key": "activobank", "name": {"en": "ActivoBank", "ru": "Активобанк"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/activobank.png", "countries": ["PT"], "website": "https://www.activobank.pt", "card_background": "solid:#000000", "accent_color": "#00B9FF", "aliases": ["Activo Bank", "Banco ActivoBank"]},
+    {"key": "banco-ctt", "name": {"en": "Banco CTT", "ru": "Банку CTT"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/banco-ctt.png", "countries": ["PT"], "website": "https://www.bancoctt.pt", "card_background": "solid:#EB3436", "accent_color": "#EB3436", "aliases": ["CTT", "Banco CTT Correios"]},
+    {"key": "bankinter-pt", "name": {"en": "Bankinter", "ru": "Банкинтер"}, "logo": "https://catalog.kazna.app/packs/pt-banks/logos/bankinter-pt.png", "countries": ["PT"], "website": "https://www.bankinter.pt", "card_background": "solid:#F76900", "accent_color": "#F76900", "brand": "bankinter", "aliases": ["Bankinter Portugal"]}
+  ]
+}

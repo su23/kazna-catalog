@@ -1,0 +1,112 @@
+{
+  "capital-one": {
+    "source": "https://commons.wikimedia.org/wiki/File:Capital_One_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/98/Capital_One_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "american-express": {
+    "source": "https://commons.wikimedia.org/wiki/File:American_Express_logo_(2018).svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/fa/American_Express_logo_%282018%29.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "discover": {
+    "source": "https://www.discover.com/content/dam/discover/en_us/global/logos/discover-logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "us-bank": {
+    "source": "https://commons.wikimedia.org/wiki/File:US_Bancorp_logo_2023_color.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/8b/US_Bancorp_logo_2023_color.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "pnc": {
+    "source": "https://commons.wikimedia.org/wiki/File:PNClogo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/1b/PNClogo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "truist": {
+    "source": "https://commons.wikimedia.org/wiki/File:Truist_Financial_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Truist_Financial_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "navy-federal": {
+    "source": "https://commons.wikimedia.org/wiki/File:Navy_Federal_Credit_Union_Logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Navy_Federal_Credit_Union_Logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "usaa": {
+    "source": "https://www.usaa.com/favicon.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "chime": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chime_company_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chime_company_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "td-us": {
+    "source": "https://commons.wikimedia.org/wiki/File:Toronto-Dominion_Bank_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Toronto-Dominion_Bank_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sofi": {
+    "source": "https://commons.wikimedia.org/wiki/File:SoFi_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/16/SoFi_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ally": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ally_Financial.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/0/00/Ally_Financial.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "schwab": {
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Schwab_Corporation_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Charles_Schwab_Corporation_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "citizens": {
+    "source": "https://commons.wikimedia.org/wiki/File:Citizens_Financial_Group_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Citizens_Financial_Group_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}

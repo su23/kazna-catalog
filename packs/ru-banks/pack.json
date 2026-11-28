@@ -1,6 +1,6 @@
 {
   "id": "ru-banks",
-  "version": 12,
+  "version": 13,
   "type": "banks",
   "name": {
     "en": "Russian Banks",
@@ -181,12 +181,13 @@
     },
     {
       "key": "finstarbank",
-      "name": {"en": "Finstar Bank", "ru": "Финстар Банк"},
+      "name": {"en": "Fincorp Bank", "ru": "Финкорп Банк"},
       "logo": "https://catalog.kazna.app/packs/ru-banks/logos/finstarbank.png",
       "countries": ["RU"],
-      "website": "https://online.finstarbank.ru",
-      "card_background": "solid:#3F5198",
-      "accent_color": "#3F5198"
+      "website": "https://www.fincorpbank.ru",
+      "card_background": "solid:#335AA5",
+      "accent_color": "#14A653",
+      "aliases": ["Финкорп", "Финстар Банк", "Finstar Bank", "Финстар", "СИАБ", "Банк СИАБ", "SIAB"]
     },
     {
       "key": "realistbank",
@@ -463,6 +464,31 @@
     {"key": "avtotorgbank", "name": {"en": "Avtotorgbank", "ru": "Автоторгбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/avtotorgbank.png", "countries": ["RU"], "website": "https://www.avtotorgbank.ru", "card_background": "solid:#A6CE39", "accent_color": "#4C5C65", "aliases": ["АТБ Банк"]},
     {"key": "vlbb", "name": {"en": "Vladbusinessbank", "ru": "Владбизнесбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/vlbb.png", "countries": ["RU"], "website": "https://www.vlbb.ru", "card_background": "solid:#9D235A", "accent_color": "#9D235A", "aliases": ["ВЛББ", "VLBB"]},
     {"key": "vologzhanin", "name": {"en": "Bank Vologzhanin", "ru": "Банк «Вологжанин»"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/vologzhanin.png", "countries": ["RU"], "website": "https://bankvl.ru", "card_background": "solid:#00A54F", "accent_color": "#FFAE00", "aliases": ["Вологжанин"]},
-    {"key": "snezhinsky", "name": {"en": "Bank Snezhinsky", "ru": "Банк «Снежинский»"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/snezhinsky.png", "countries": ["RU"], "website": "https://www.snbank.ru", "card_background": "solid:#0164A9", "accent_color": "#1E89BE", "aliases": ["Снежинский"]}
+    {"key": "snezhinsky", "name": {"en": "Bank Snezhinsky", "ru": "Банк «Снежинский»"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/snezhinsky.png", "countries": ["RU"], "website": "https://www.snbank.ru", "card_background": "solid:#0164A9", "accent_color": "#1E89BE", "aliases": ["Снежинский"]},
+    {"key": "atb", "name": {"en": "Asian-Pacific Bank", "ru": "Азиатско-Тихоокеанский Банк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/atb.png", "countries": ["RU"], "website": "https://www.atb.su", "card_background": "solid:#ED4E27", "accent_color": "#282F37", "aliases": ["АТБ", "ATB", "Asia-Pacific Bank"]},
+    {"key": "ipb", "name": {"en": "Interprogressbank", "ru": "Интерпрогрессбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/ipb.png", "countries": ["RU"], "website": "https://ipb.ru", "card_background": "solid:#F47321", "accent_color": "#0A1E32", "aliases": ["Банк ИПБ", "ИПБ", "IPB"]},
+    {"key": "pervouralskbank", "name": {"en": "Pervouralskbank", "ru": "Первоуральскбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/pervouralskbank.png", "countries": ["RU"], "website": "https://pervbank.ru", "card_background": "solid:#F35F2F", "accent_color": "#F35F2F", "aliases": ["ПБ", "Первоуральск банк", "Pervbank"]},
+    {"key": "alefbank", "name": {"en": "Alef-Bank", "ru": "Алеф-Банк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/alefbank.png", "countries": ["RU"], "website": "https://alefbank.ru", "card_background": "solid:#0763B2", "accent_color": "#0763B2", "aliases": ["Алеф Банк", "АКБ Алеф-Банк", "Alef Bank"]},
+    {"key": "kontur-bank", "name": {"en": "Kontur.Bank", "ru": "Контур.Банк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/kontur-bank.png", "countries": ["RU"], "website": "https://kontur.ru/bank", "card_background": "solid:#517CFC", "accent_color": "#517CFC", "aliases": ["Банк Екатеринбург", "Bank Ekaterinburg", "Контур Банк", "EMB"]},
+    {"key": "tenderbank", "name": {"en": "Tender-Bank", "ru": "Тендер-Банк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/tenderbank.png", "countries": ["RU"], "website": "https://tenderbank.ru", "card_background": "solid:#F26321", "accent_color": "#1F4662", "aliases": ["АКБ Тендер-Банк", "Tender Bank", "Тендербанк"]},
+    {"key": "kubantorgbank", "name": {"en": "Kubantorgbank", "ru": "Кубаньторгбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/kubantorgbank.png", "countries": ["RU"], "website": "https://bktb.ru", "card_background": "solid:#67082A", "accent_color": "#FBA71B", "aliases": ["КТБ", "Кубанский торговый банк", "Kuban Trade Bank"]},
+    {"key": "ketovsky", "name": {"en": "Ketovsky Bank", "ru": "Банк «Кетовский»"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/ketovsky.png", "countries": ["RU"], "website": "https://bank-45.ru", "card_background": "solid:#393186", "accent_color": "#393186", "aliases": ["Кетовский", "КБ Кетовский", "Кетовский коммерческий банк"]},
+    {"key": "rusnarbank", "name": {"en": "Rusnarbank", "ru": "Руснарбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/rusnarbank.png", "countries": ["RU"], "website": "https://www.rusnarbank.ru", "card_background": "solid:#0999D5", "accent_color": "#0999D5", "aliases": ["Русский народный банк", "RNB"]},
+    {"key": "bstbank", "name": {"en": "BST-Bank", "ru": "БСТ-Банк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/bstbank.png", "countries": ["RU"], "website": "http://bstbank.ru", "card_background": "solid:#006633", "accent_color": "#93BC18", "aliases": ["БСТ", "Банк Семейных Традиций", "BST Bank"]},
+    {"key": "gorbank", "name": {"en": "Gorbank", "ru": "Горбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/gorbank.png", "countries": ["RU"], "website": "https://www.gorbank.spb.ru", "card_background": "solid:#231F20", "accent_color": "#B6985E", "aliases": ["Петербургский городской банк", "Petersburg City Bank"]},
+    {"key": "rbabank", "name": {"en": "RBA Bank", "ru": "РБА Банк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/rbabank.png", "countries": ["RU"], "website": "https://rbabank.ru", "card_background": "solid:#2E3590", "accent_color": "#F7931F", "aliases": ["КБ РБА", "РБА"]},
+    {"key": "dolinsk", "name": {"en": "Dolinsk Bank", "ru": "Долинск Банк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/dolinsk.png", "countries": ["RU"], "website": "https://dolinskbank.ru", "card_background": "solid:#00263F", "accent_color": "#49C6BB", "aliases": ["КБ Долинск", "Долинск", "Dolinsk"]},
+    {"key": "zhivago", "name": {"en": "Zhivago Bank", "ru": "Живаго Банк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/zhivago.png", "countries": ["RU"], "website": "https://www.zhivagobank.ru", "card_background": "solid:#F39314", "accent_color": "#F39314", "aliases": ["Живаго"]},
+    {"key": "donkombank", "name": {"en": "Donkombank", "ru": "Донкомбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/donkombank.png", "countries": ["RU"], "website": "https://doncombank.ru", "card_background": "solid:#2C9F3F", "accent_color": "#2C9F3F", "aliases": ["ДКБ", "Донской коммерческий банк"]},
+    {"key": "nipbank", "name": {"en": "Natsinvestprombank", "ru": "Нацинвестпромбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/nipbank.png", "countries": ["RU"], "website": "https://nipbank.ru", "card_background": "solid:#0063AB", "accent_color": "#F19000", "aliases": ["НИПБ", "Национальный инвестиционно-промышленный банк", "NIPBank"]},
+    {"key": "yarinterbank", "name": {"en": "Yarinterbank", "ru": "Яринтербанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/yarinterbank.png", "countries": ["RU"], "website": "https://yarinterbank.ru", "card_background": "solid:#1971D0", "accent_color": "#3B50A1", "aliases": ["ИКБР Яринтербанк"]},
+    {"key": "intesa-ru", "name": {"en": "Banca Intesa (Russia)", "ru": "Банк Интеза"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/intesa-ru.png", "countries": ["RU"], "website": "https://www.bancaintesa.ru", "card_background": "solid:#0B4A35", "accent_color": "#0B4A35", "brand": "intesa", "aliases": ["Intesa Sanpaolo"]},
+    {"key": "lanta-bank", "name": {"en": "Lanta-Bank", "ru": "Ланта-Банк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/lanta-bank.png", "countries": ["RU"], "website": "https://lanta.ru", "card_background": "solid:#A60133", "accent_color": "#FAB800", "aliases": ["Ланта", "АКБ «Ланта-Банк»", "Lanta Bank"]},
+    {"key": "akibank", "name": {"en": "Akibank", "ru": "Акибанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/akibank.png", "countries": ["RU"], "website": "https://www.akibank.ru", "card_background": "solid:#113F72", "accent_color": "#BB9434", "aliases": ["ПАО «АКИБАНК»"]},
+    {"key": "bank-stavr", "name": {"en": "Bank Stavr", "ru": "Банк Ставр"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/bank-stavr.png", "countries": ["RU"], "website": "https://bankstavr.ru", "card_background": "solid:#7B112F", "accent_color": "#7B112F", "aliases": ["Ставр", "Ставрополье", "Банк «Ставрополье»", "Ставропольпромстройбанк", "ПАО «Банк Ставр»", "Stavropolye"]},
+    {"key": "econombank", "name": {"en": "Econombank", "ru": "Экономбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/econombank.png", "countries": ["RU"], "website": "https://econombank.ru", "card_background": "solid:#1E4588", "accent_color": "#1E4588", "aliases": ["АО «Экономбанк»", "Эконом Банк"]},
+    {"key": "kamkombank", "name": {"en": "Kamkombank", "ru": "Камкомбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/kamkombank.png", "countries": ["RU"], "website": "https://www.kamkombank.ru", "card_background": "solid:#009846", "accent_color": "#009846", "aliases": ["Камский коммерческий банк", "Kama Commercial Bank"]},
+    {"key": "sibsotsbank", "name": {"en": "Sibsotsbank", "ru": "Сибсоцбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/sibsotsbank.png", "countries": ["RU"], "website": "https://www.sibsoc.ru", "card_background": "solid:#393185", "accent_color": "#393185", "aliases": ["Сибирский социальный банк", "Sibsocbank"]},
+    {"key": "altaikapitalbank", "name": {"en": "Altaikapitalbank", "ru": "Алтайкапиталбанк"}, "logo": "https://catalog.kazna.app/packs/ru-banks/logos/altaikapitalbank.png", "countries": ["RU"], "website": "https://capitalbank.ru", "card_background": "solid:#93462F", "accent_color": "#93462F", "aliases": ["КБ «Алтайкапиталбанк»", "Altaykapitalbank", "Капиталбанк"]}
   ]
 }

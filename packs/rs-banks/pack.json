@@ -1,13 +1,13 @@
 {
   "id": "rs-banks",
-  "version": 2,
+  "version": 3,
   "type": "banks",
   "name": {
     "en": "Serbian Banks",
     "ru": "Банки Сербии"
   },
   "banks": [
-    {"key": "intesa-rs", "name": {"en": "Banca Intesa", "ru": "Банка Интеза"}, "logo": "https://catalog.kazna.app/packs/rs-banks/logos/intesa-rs.png", "countries": ["RS"], "website": "https://www.bancaintesa.rs", "card_background": "solid:#0B4A35", "accent_color": "#0B4A35", "aliases": ["Banka Intesa", "Intesa Sanpaolo"]},
+    {"key": "intesa-rs", "name": {"en": "Banca Intesa", "ru": "Банка Интеза"}, "logo": "https://catalog.kazna.app/packs/rs-banks/logos/intesa-rs.png", "countries": ["RS"], "website": "https://www.bancaintesa.rs", "card_background": "solid:#0B4A35", "accent_color": "#0B4A35", "brand": "intesa", "aliases": ["Banka Intesa", "Intesa Sanpaolo"]},
     {"key": "raiffeisen-rs", "name": {"en": "Raiffeisen banka", "ru": "Райффайзен банк"}, "logo": "https://catalog.kazna.app/packs/rs-banks/logos/raiffeisen-rs.png", "countries": ["RS"], "website": "https://www.raiffeisenbank.rs", "card_background": "solid:#FFDD00", "accent_color": "#FFDD00", "brand": "raiffeisen", "aliases": ["Райфајзен"]},
     {"key": "otpbank-rs", "name": {"en": "OTP banka", "ru": "ОТП банка"}, "logo": "https://catalog.kazna.app/packs/rs-banks/logos/otpbank-rs.png", "countries": ["RS"], "website": "https://www.otpbanka.rs", "card_background": "solid:#009A44", "accent_color": "#009A44", "brand": "otpbank", "aliases": ["OTP Srbija"]},
     {"key": "unicredit-rs", "name": {"en": "UniCredit Bank", "ru": "ЮниКредит Банк"}, "logo": "https://catalog.kazna.app/packs/rs-banks/logos/unicredit-rs.png", "countries": ["RS"], "website": "https://www.unicreditbank.rs", "card_background": "solid:#CC0000", "accent_color": "#CC0000", "brand": "unicredit"},

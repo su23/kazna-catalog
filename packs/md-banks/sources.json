@@ -1,0 +1,74 @@
+{
+  "maib": {
+    "source": "https://www.maib.md/images/logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "micb": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/79/c2/f279c284-61f7-a663-dcd1-f6e15eef7d8c/AppIcon-0-0-1x_U007emarketing-0-11-0-P3-0-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "victoriabank": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/26/88/b92688e7-e2f0-9de1-0afa-24a9c68af290/AppIcon-0-0-1x_U007emarketing-0-11-0-0-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "otpbank-md": {
+    "source": null,
+    "kind": "copy",
+    "licence": "Trademark",
+    "note": "same logo file as ru-banks/otpbank",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "fincombank": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/cf/eb/52cfebc3-6909-5749-0ed1-1cd3dfce3d50/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "procredit-md": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_ProCredit_Bank.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "Public domain; trademark",
+    "note": "same logo file as ge-banks/procredit-ge; symbol cropped from the wordmark",
+    "fetched": "2026-10-08",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "eximbank-md": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/aa/48/b0aa489e-34c5-3361-9ea2-b7bb8adb44cf/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "energbank": {
+    "source": "https://www.energbank.com/favicon.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "comertbank": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/96/cc/36/96cc36dc-d1ea-6d8c-c36c-4d62e309816e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "eurocreditbank": {
+    "source": "https://www.ecb.md/images/common/logo_m.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}

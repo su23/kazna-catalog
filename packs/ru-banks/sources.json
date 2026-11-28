@@ -564,5 +564,192 @@
     "note": "symbol cropped from a small (216x57) logo, upscaled; no app, no SVG",
     "fetched": "2026-11-03",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "finstarbank": {
+    "source": "https://finstarbank.ru/images/logo.svg?v=4",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "note": "Fincorp Bank (renamed from Finstar Bank on 2026-11-23); the same file is at https://www.fincorpbank.ru/images/logo.svg?v=4. Two-leaf symbol only (the last two paths), wordmark dropped",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "atb": {
+    "source": "https://www.atb.su/local/templates/dt_private/img/svgs/icon_logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ipb": {
+    "source": "https://ipb.ru/bitrix/templates/ipb/images/logo.png",
+    "kind": "bank site PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "pervouralskbank": {
+    "source": "https://static.rustore.ru/apk/2063564765/content/ICON/98ab1d88-2bf4-45a0-83d5-fb2f94b11323.png",
+    "kind": "RuStore icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "alefbank": {
+    "source": "https://alefbank.ru/i/logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "note": "the site SVG only wraps a 284x64 PNG; the embedded PNG was used, central symbol only",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "kontur-bank": {
+    "source": "https://static.rustore.ru/2026/11/23/41/apk/2063793987/content/ICON/41c4fd8a-0f9e-4b6d-860d-75da15c0078e.jpg",
+    "kind": "RuStore icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tenderbank": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/40/0c/ac400c81-f726-6d26-9f7a-f0edd9c43b83/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "kubantorgbank": {
+    "source": "https://static.rustore.ru/2026/2/4/71/apk/2063692395/content/ICON/a8f19f8a-d2f2-43f8-bc7e-376dd8de926e.png",
+    "kind": "RuStore icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ketovsky": {
+    "source": "https://static.rustore.ru/apk/222963135/content/ICON/c3f18803-d6e6-4825-9524-b869343a861b.png",
+    "kind": "RuStore icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "rusnarbank": {
+    "source": "https://www.rusnarbank.ru/",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "note": "inline SVG in the page header",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bstbank": {
+    "source": "http://bstbank.ru/bitrix/templates/main/images/up-logo.png",
+    "kind": "bank site PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "gorbank": {
+    "source": "https://www.gorbank.spb.ru/",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "note": "inline SVG in the page header",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "rbabank": {
+    "source": "https://rbabank.ru/local/templates/rba/images/logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "dolinsk": {
+    "source": "https://dolinskbank.ru/local/templates/dolinsk/img/header-logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "zhivago": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/81/4f/a2814f4e-b882-b8f1-5467-67b76eba8851/appicon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "donkombank": {
+    "source": "https://static.rustore.ru/apk/2063550077/content/ICON/f2dc3479-fed3-4ca0-a3b3-69514f03969c.png",
+    "kind": "RuStore icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "nipbank": {
+    "source": "https://nipbank.ru/bitrix/templates/nipbank_v1.2/img/logo-md.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "yarinterbank": {
+    "source": "https://yarinterbank.ru/_img/logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "intesa-ru": {
+    "source": "https://commons.wikimedia.org/wiki/File:Intesa Sanpaolo - logo (Italy, 2007-).svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "Public domain; trademark",
+    "note": "same logo file as rs-banks/intesa-rs; Intesa Sanpaolo symbol",
+    "fetched": "2026-10-30",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lanta-bank": {
+    "source": "https://static.rustore.ru/apk/2063529027/content/ICON/77ee675d-5539-4b33-95a4-35a9d95afcc2.jpg",
+    "kind": "RuStore icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "akibank": {
+    "source": "https://www.akibank.ru/local/templates/.default/static/img/logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bank-stavr": {
+    "source": "https://bankstavr.ru/export/images/design/logo-head.png",
+    "kind": "bank site PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "econombank": {
+    "source": "https://econombank.ru/inc/theme/econom/images/header-logo.png",
+    "kind": "bank site PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "kamkombank": {
+    "source": "https://static.rustore.ru/2026/2/17/72/apk/2063648269/content/ICON/27ac13be-1649-4c5c-bf6d-3c0b56c6f1c9.png",
+    "kind": "RuStore icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sibsotsbank": {
+    "source": "https://www.sibsoc.ru/assets/images/logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "altaikapitalbank": {
+    "source": "https://capitalbank.ru/wp-content/uploads/2020/01/logo-capitalbank-shapka-new1.png",
+    "kind": "bank site PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

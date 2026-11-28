@@ -1,0 +1,23 @@
+{
+  "id": "es-banks",
+  "version": 1,
+  "type": "banks",
+  "name": {
+    "en": "Spanish Banks",
+    "ru": "Банки Испании"
+  },
+  "banks": [
+    {"key": "caixabank", "name": {"en": "CaixaBank", "ru": "КайшаБанк"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/caixabank.png", "countries": ["ES"], "website": "https://www.caixabank.es", "card_background": "solid:#009AD8", "accent_color": "#F4C00E", "aliases": ["La Caixa", "Caixa", "Bankia", "imagin", "CaixaBank Now"]},
+    {"key": "bbva", "name": {"en": "BBVA", "ru": "BBVA"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/bbva.png", "countries": ["ES"], "website": "https://www.bbva.es", "card_background": "solid:#001391", "accent_color": "#5BBEFF", "aliases": ["Banco Bilbao Vizcaya Argentaria", "BBVA España", "ББВА"]},
+    {"key": "sabadell", "name": {"en": "Banco Sabadell", "ru": "Банк Сабадель"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/sabadell.png", "countries": ["ES"], "website": "https://www.bancsabadell.com", "card_background": "solid:#006DFF", "accent_color": "#0051DB", "aliases": ["Sabadell", "BS", "Banc Sabadell", "SabadellAtlántico", "CAM"]},
+    {"key": "caja-rural", "name": {"en": "Caja Rural", "ru": "Каха Рураль"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/caja-rural.png", "countries": ["ES"], "website": "https://www.ruralvia.com", "card_background": "solid:#007A53", "accent_color": "#007A53", "aliases": ["Grupo Caja Rural", "Cajas Rurales", "Ruralvía", "Caja Rural de Navarra", "Globalcaja", "Caja Rural del Sur", "Eurocaja Rural", "Caja Rural de Jaén"]},
+    {"key": "unicaja", "name": {"en": "Unicaja", "ru": "Уникаха"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/unicaja.png", "countries": ["ES"], "website": "https://www.unicajabanco.es", "card_background": "solid:#005265", "accent_color": "#2BD124", "aliases": ["Unicaja Banco", "Liberbank", "Cajastur", "Caja España-Duero"]},
+    {"key": "cajamar", "name": {"en": "Cajamar", "ru": "Кахамар"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/cajamar.png", "countries": ["ES"], "website": "https://www.cajamar.es", "card_background": "solid:#067988", "accent_color": "#067988", "aliases": ["Grupo Cooperativo Cajamar", "Cajamar Caja Rural", "GCC"]},
+    {"key": "abanca", "name": {"en": "Abanca", "ru": "Абанка"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/abanca.png", "countries": ["ES"], "website": "https://www.abanca.com", "card_background": "solid:#5B87DA", "accent_color": "#4F76BD", "aliases": ["NCG Banco", "Novagalicia", "Bankoa", "Targobank España"]},
+    {"key": "bankinter", "name": {"en": "Bankinter", "ru": "Банкинтер"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/bankinter.png", "countries": ["ES"], "website": "https://www.bankinter.com", "card_background": "solid:#F76900", "accent_color": "#F76900", "aliases": ["Bankinter SA", "EVO Banco", "EVO"]},
+    {"key": "kutxabank", "name": {"en": "Kutxabank", "ru": "Кучабанк"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/kutxabank.png", "countries": ["ES"], "website": "https://portal.kutxabank.es", "card_background": "solid:#E30613", "accent_color": "#1D1D1B", "aliases": ["Kutxa", "BBK", "Vital Kutxa", "CajaSur"]},
+    {"key": "openbank", "name": {"en": "Openbank", "ru": "Опенбанк"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/openbank.png", "countries": ["ES"], "website": "https://www.openbank.es", "card_background": "solid:#000000", "accent_color": "#FF6473", "aliases": ["Open Bank", "Openbank by Santander", "Open Bank S.A."]},
+    {"key": "ibercaja", "name": {"en": "Ibercaja", "ru": "Иберкаха"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/ibercaja.png", "countries": ["ES"], "website": "https://www.ibercaja.es", "card_background": "solid:#0168FF", "accent_color": "#FF4747", "aliases": ["Ibercaja Banco", "Caja de Ahorros de Zaragoza, Aragón y Rioja", "CAI"]},
+    {"key": "laboral-kutxa", "name": {"en": "Laboral Kutxa", "ru": "Лабораль Куча"}, "logo": "https://catalog.kazna.app/packs/es-banks/logos/laboral-kutxa.png", "countries": ["ES"], "website": "https://www.laboralkutxa.com", "card_background": "solid:#51284F", "accent_color": "#84BD00", "aliases": ["Caja Laboral", "Caja Laboral Popular", "Ipar Kutxa"]}
+  ]
+}

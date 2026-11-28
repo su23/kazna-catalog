@@ -1,0 +1,95 @@
+{
+  "caixabank": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_CaixaBank.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Logo_CaixaBank.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bbva": {
+    "source": "https://commons.wikimedia.org/wiki/File:BBVA_2019.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/0/05/BBVA_2019.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sabadell": {
+    "source": "https://commons.wikimedia.org/wiki/File:BSabadell_Logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/2/2d/BSabadell_Logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "caja-rural": {
+    "source": "https://commons.wikimedia.org/wiki/File:Caja_Rural.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/83/Caja_Rural.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "unicaja": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/d4/ed/71d4edab-a355-716f-4eed-ea50515aa6f8/Unicaja_App_Icon_Produccion-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "cajamar": {
+    "source": "https://www.cajamar.es/frontend/img/cajamar/logo.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "abanca": {
+    "source": "https://commons.wikimedia.org/wiki/File:Abanca_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/95/Abanca_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bankinter": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bankinter.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Bankinter.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "kutxabank": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nuevo_Logo_Kutxabank.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/16/Nuevo_Logo_Kutxabank.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "openbank": {
+    "source": "https://www.santander.de/content/dam/openbank/logos/header-logo-vpm.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ibercaja": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ibercaja-logo-2025.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Ibercaja-logo-2025.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "laboral-kutxa": {
+    "source": "https://www.laboralkutxa.com/es/",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "note": "inline SVG in the page header",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}

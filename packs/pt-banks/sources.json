@@ -1,0 +1,80 @@
+{
+  "cgd": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_of_Caixa_Geral_de_Depósitos.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_of_Caixa_Geral_de_Dep%C3%B3sitos.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "millennium-bcp": {
+    "source": "https://commons.wikimedia.org/wiki/File:Millennium_bcp_2024_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/1/10/Millennium_bcp_2024_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "santander-pt": {
+    "source": null,
+    "kind": "copy",
+    "licence": "Trademark",
+    "note": "same logo file as global-banks/santander",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "novobanco": {
+    "source": "https://commons.wikimedia.org/wiki/File:Novobanco_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/2/26/Novobanco_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bpi": {
+    "source": "https://commons.wikimedia.org/wiki/File:BPI_wordmark.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/9/9d/BPI_wordmark.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "credito-agricola": {
+    "source": "https://www.creditoagricola.pt/-/media/cabullet/logo-folha.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "montepio": {
+    "source": "https://commons.wikimedia.org/wiki/File:Banco_Montepio_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Banco_Montepio_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "activobank": {
+    "source": "https://www.activobank.pt/_layouts/15/AB/img/logos/logo_activobank.svg",
+    "kind": "bank site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "banco-ctt": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/cc/f6/49ccf6cf-03b5-f8c7-086f-6fa00b791f45/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "full-bleed app icon tile",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bankinter-pt": {
+    "source": "https://commons.wikimedia.org/wiki/File:Bankinter.svg",
+    "kind": "Wikimedia Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Bankinter.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-28",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}
