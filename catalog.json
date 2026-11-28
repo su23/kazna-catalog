@@ -1545,7 +1545,7 @@
     {
       "id": "global-fashion",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Fashion & Sport Brands",
         "ru": "Одежда и спорт"

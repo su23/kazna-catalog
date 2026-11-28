@@ -169,7 +169,7 @@
     "source": "https://img.abercrombie.com/is/image/anf/anf-favicon-196.png",
     "kind": "brand site PNG",
     "licence": "Trademark",
-    "note": "A&F monogram (the brand no longer uses the moose); white background removed",
+    "note": "A&F monogram (the brand no longer uses the moose); white background removed, alpha recomputed from the ink so no light fringe is left",
     "fetched": "2026-11-28",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   },
