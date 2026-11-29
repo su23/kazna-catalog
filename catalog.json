@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "base_url": "https://catalog.kazna.app",
   "packs": [
     {
@@ -159,7 +159,7 @@
     {
       "id": "ru-banks",
       "type": "banks",
-      "version": 13,
+      "version": 14,
       "name": {
         "en": "Russian Banks",
         "ru": "Банки России"
@@ -598,7 +598,7 @@
     {
       "id": "ru-fashion",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Russian Clothing & Sport",
         "ru": "Одежда и спорт"
@@ -1545,7 +1545,7 @@
     {
       "id": "global-fashion",
       "type": "payees",
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "Fashion & Sport Brands",
         "ru": "Одежда и спорт"
@@ -1918,7 +1918,7 @@
     {
       "id": "tj-banks",
       "type": "banks",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Tajik Banks",
         "ru": "Банки Таджикистана"
@@ -1943,7 +1943,7 @@
     {
       "id": "md-banks",
       "type": "banks",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Moldovan Banks",
         "ru": "Банки Молдовы"
@@ -1968,7 +1968,7 @@
     {
       "id": "de-banks",
       "type": "banks",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "German Banks",
         "ru": "Банки Германии"
@@ -1993,7 +1993,7 @@
     {
       "id": "es-banks",
       "type": "banks",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Spanish Banks",
         "ru": "Банки Испании"
@@ -2018,7 +2018,7 @@
     {
       "id": "pt-banks",
       "type": "banks",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Portuguese Banks",
         "ru": "Банки Португалии"
@@ -2043,7 +2043,7 @@
     {
       "id": "us-banks",
       "type": "banks",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "US Banks",
         "ru": "Банки США"

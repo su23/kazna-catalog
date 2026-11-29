@@ -97,7 +97,7 @@
     "kind": "Wikimedia Commons SVG",
     "file": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Stradivarius_logo_2017.svg",
     "licence": "Trademark; see the Commons file page",
-    "note": "treble-clef S symbol only",
+    "note": "treble clef only, the wordmark's \"s\" removed from the ring",
     "fetched": "2026-11-28",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   },
@@ -501,7 +501,7 @@
     "kind": "Wikimedia Commons SVG",
     "file": "https://upload.wikimedia.org/wikipedia/commons/5/53/MIZUNO_logo.svg",
     "licence": "Trademark; see the Commons file page",
-    "note": "RunBird symbol only",
+    "note": "RunBird symbol only, cut where the wordmark begins",
     "fetched": "2026-11-28",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   },
@@ -555,7 +555,7 @@
     "source": "https://www.footlocker.com/images/FL/logo.svg",
     "kind": "brand site SVG",
     "licence": "Trademark",
-    "note": "referee figure only; tiny (R) removed",
+    "note": "referee figure only; tiny (R) and the white box behind the wordmark removed",
     "fetched": "2026-11-28",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   },
