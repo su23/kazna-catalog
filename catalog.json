@@ -400,17 +400,17 @@
     {
       "id": "ru-cafes",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Russian Cafés & Fast Food",
         "ru": "Кафе и фастфуд"
       },
       "description": {
-        "en": "Fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 4 more",
-        "ru": "Фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 4"
+        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 36 more",
+        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 36"
       },
       "tags": ["russia", "food", "cafes"],
-      "entity_count": 8,
+      "entity_count": 40,
       "pack_url": "https://catalog.kazna.app/packs/ru-cafes/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-cafes/logos/vkusno-i-tochka.png",
@@ -1347,17 +1347,17 @@
     {
       "id": "fast-food",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Fast Food & Coffee",
         "ru": "Фастфуд и кофейни"
       },
       "description": {
-        "en": "Fast food and coffee chains worldwide — McDonald's, KFC, Burger King, Starbucks and 10 more",
-        "ru": "Сети фастфуда и кофеен по всему миру — Макдоналдс, КФС, Бургер Кинг, Старбакс и ещё 10"
+        "en": "Restaurants, fast food and coffee chains worldwide — McDonald's, KFC, Burger King, Starbucks and 45 more",
+        "ru": "Сети ресторанов, фастфуда и кофеен по всему миру — Макдоналдс, КФС, Бургер Кинг, Старбакс и ещё 45"
       },
       "tags": ["global", "food", "cafes"],
-      "entity_count": 14,
+      "entity_count": 49,
       "pack_url": "https://catalog.kazna.app/packs/fast-food/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/fast-food/logos/mcdonalds.png",
@@ -1655,17 +1655,17 @@
     {
       "id": "us-retail",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "USA: Shops & Services",
         "ru": "США: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, pharmacies, food, fuel and telecoms in the USA — Walmart, Target, Costco, Kroger and 14 more",
-        "ru": "Магазины, аптеки, еда, заправки и связь США — Walmart, Target, Costco, Kroger и ещё 14"
+        "en": "Shops, pharmacies, food, fuel and telecoms in the USA — Walmart, Target, Costco, Kroger and 20 more",
+        "ru": "Магазины, аптеки, еда, заправки и связь США — Walmart, Target, Costco, Kroger и ещё 20"
       },
       "tags": ["usa", "retail", "telecom"],
-      "entity_count": 18,
+      "entity_count": 24,
       "pack_url": "https://catalog.kazna.app/packs/us-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/us-retail/logos/walmart.png",
@@ -1699,17 +1699,17 @@
     {
       "id": "de-retail",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Germany: Shops & Services",
         "ru": "Германия: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, drugstores, transport, fuel and telecoms in Germany — Rewe, Edeka, Lidl, Aldi Süd and 15 more",
-        "ru": "Магазины, дрогерии, транспорт, заправки и связь Германии — Rewe, Edeka, Lidl, Aldi Süd и ещё 15"
+        "en": "Shops, drugstores, transport, fuel and telecoms in Germany — Rewe, Edeka, Lidl, Aldi Süd and 18 more",
+        "ru": "Магазины, дрогерии, транспорт, заправки и связь Германии — Rewe, Edeka, Lidl, Aldi Süd и ещё 18"
       },
       "tags": ["germany", "retail", "telecom"],
-      "entity_count": 19,
+      "entity_count": 22,
       "pack_url": "https://catalog.kazna.app/packs/de-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/de-retail/logos/rewe.png",
@@ -1721,17 +1721,17 @@
     {
       "id": "fr-retail",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "France: Shops & Services",
         "ru": "Франция: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, electronics, transport, fuel and telecoms in France — E.Leclerc, Carrefour, Intermarché, Auchan and 13 more",
-        "ru": "Магазины, электроника, транспорт, заправки и связь Франции — E.Leclerc, Карфур, Intermarché, Ашан и ещё 13"
+        "en": "Shops, electronics, transport, fuel and telecoms in France — E.Leclerc, Carrefour, Intermarché, Auchan and 16 more",
+        "ru": "Магазины, электроника, транспорт, заправки и связь Франции — E.Leclerc, Карфур, Intermarché, Ашан и ещё 16"
       },
       "tags": ["france", "retail", "telecom"],
-      "entity_count": 17,
+      "entity_count": 20,
       "pack_url": "https://catalog.kazna.app/packs/fr-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/fr-retail/logos/leclerc.png",
@@ -1743,17 +1743,17 @@
     {
       "id": "es-retail",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Spain: Shops & Services",
         "ru": "Испания: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, transport, fuel, telecoms and food in Spain — Mercadona, Carrefour, Dia, Alcampo and 8 more",
-        "ru": "Магазины, транспорт, заправки, связь и еда Испании — Mercadona, Карфур, Dia, Alcampo и ещё 8"
+        "en": "Shops, transport, fuel, telecoms and food in Spain — Mercadona, Carrefour, Dia, Alcampo and 11 more",
+        "ru": "Магазины, транспорт, заправки, связь и еда Испании — Mercadona, Карфур, Dia, Alcampo и ещё 11"
       },
       "tags": ["spain", "retail", "telecom"],
-      "entity_count": 12,
+      "entity_count": 15,
       "pack_url": "https://catalog.kazna.app/packs/es-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/es-retail/logos/mercadona.png",

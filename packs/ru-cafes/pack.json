@@ -1,6 +1,6 @@
 {
   "id": "ru-cafes",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Russian Cafés & Fast Food",
@@ -62,6 +62,260 @@
       "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/stars-coffee.png",
       "mcc": [5814, 5812],
       "website": "https://stars-coffee.ru"
+    },
+    {
+      "key": "yakitoriya",
+      "name": { "en": "Yakitoriya", "ru": "Якитория" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/yakitoriya.png",
+      "mcc": [5812, 5814],
+      "website": "https://yakitoriya.ru",
+      "aliases": ["Yakitoria"]
+    },
+    {
+      "key": "tanuki",
+      "name": { "en": "Tanuki", "ru": "Тануки" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/tanuki.png",
+      "mcc": [5812, 5814],
+      "website": "https://tanukifamily.ru",
+      "aliases": ["Tanuki Family", "TanukiFamily", "Тануки Фэмили"]
+    },
+    {
+      "key": "il-patio",
+      "name": { "en": "IL Patio", "ru": "IL Патио" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/il-patio.png",
+      "mcc": [5812, 5814],
+      "website": "https://ilpatio.ru",
+      "aliases": ["Иль Патио", "Патио Пицца", "Patio Pizza"]
+    },
+    {
+      "key": "planeta-sushi",
+      "name": { "en": "Planeta Sushi", "ru": "Планета Суши" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/planeta-sushi.png",
+      "mcc": [5812, 5814],
+      "website": "https://planetsushi.ru",
+      "aliases": ["Planet Sushi"]
+    },
+    {
+      "key": "chaihona-1",
+      "name": { "en": "Chaihona No. 1", "ru": "Чайхона №1" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/chaihona-1.png",
+      "mcc": [5812, 5814],
+      "website": "https://chaihona1.ru",
+      "aliases": ["Чайхана №1", "Чайхона 1", "Chaihona №1", "Chaihona 1"]
+    },
+    {
+      "key": "mu-mu",
+      "name": { "en": "Mu-Mu", "ru": "Му-Му" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/mu-mu.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.cafemumu.ru",
+      "aliases": ["МуМу", "Mumu", "Кафе Му-Му"]
+    },
+    {
+      "key": "kroshka-kartoshka",
+      "name": { "en": "Kroshka Kartoshka", "ru": "Крошка Картошка" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/kroshka-kartoshka.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.kartoshka.com",
+      "aliases": ["Крошка-Картошка"]
+    },
+    {
+      "key": "kofemania",
+      "name": { "en": "Coffeemania", "ru": "Кофемания" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/kofemania.png",
+      "mcc": [5812, 5814],
+      "website": "https://coffeemania.ru",
+      "aliases": ["Kofemania", "Кофе Мания"]
+    },
+    {
+      "key": "surf-coffee",
+      "name": { "en": "Surf Coffee", "ru": "Surf Coffee" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/surf-coffee.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.surfcoffee.ru",
+      "aliases": ["Сёрф Кофе", "Серф Кофе"]
+    },
+    {
+      "key": "pravda-kofe",
+      "name": { "en": "Pravda Coffee", "ru": "Правда Кофе" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/pravda-kofe.png",
+      "mcc": [5814, 5812],
+      "website": "https://pravdacoffee.ru",
+      "aliases": ["Pravda Kofe"]
+    },
+    {
+      "key": "one-plus-coffee",
+      "name": { "en": "One Plus Coffee", "ru": "One Plus Coffee" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/one-plus-coffee.png",
+      "mcc": [5814, 5812],
+      "website": "https://onepluscoffee.com",
+      "aliases": ["One+", "Ван Прайс Кофе", "Ван Плюс Кофе"]
+    },
+    {
+      "key": "drinkit",
+      "name": { "en": "Drinkit", "ru": "Дринкит" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/drinkit.png",
+      "mcc": [5814, 5812],
+      "website": "https://drinkit.ru",
+      "aliases": ["Дринк ит"]
+    },
+    {
+      "key": "coffee-like",
+      "name": { "en": "Coffee Like", "ru": "Кофелайк" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/coffee-like.png",
+      "mcc": [5814, 5812],
+      "website": "https://coffee-like.com",
+      "aliases": ["Кофе Лайк", "Coffeelike"]
+    },
+    {
+      "key": "skuratov",
+      "name": { "en": "Skuratov Coffee", "ru": "Skuratov Coffee" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/skuratov.png",
+      "mcc": [5814, 5812],
+      "website": "https://skuratovcoffee.ru",
+      "aliases": ["Скуратов Кофе"]
+    },
+    {
+      "key": "double-b",
+      "name": { "en": "Double B", "ru": "Даблби" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/double-b.png",
+      "mcc": [5814, 5812],
+      "website": "https://double-b.ru",
+      "aliases": ["Дабл Би", "Double B Coffee & Tea", "Даблби Кофе"]
+    },
+    {
+      "key": "anderson",
+      "name": { "en": "AnderSon", "ru": "АндерСон" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/anderson.png",
+      "mcc": [5812, 5814],
+      "website": "https://cafe-anderson.ru",
+      "aliases": ["Кафе Андерсон"]
+    },
+    {
+      "key": "black-star-burger",
+      "name": { "en": "Black Star Burger", "ru": "Black Star Burger" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/black-star-burger.png",
+      "mcc": [5814, 5812],
+      "website": "https://blackstarburger.ru",
+      "aliases": ["Блэк Стар Бургер"]
+    },
+    {
+      "key": "burger-heroes",
+      "name": { "en": "Burger Heroes", "ru": "Burger Heroes" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/burger-heroes.png",
+      "mcc": [5814, 5812],
+      "website": "https://burgerheroes.ru",
+      "aliases": ["Бургер Хироус", "Бургер Хиросс"]
+    },
+    {
+      "key": "sushi-wok",
+      "name": { "en": "Sushi Wok", "ru": "Суши Wok" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/sushi-wok.png",
+      "mcc": [5814, 5812],
+      "website": "https://sushiwok.ru",
+      "aliases": ["Суши Вок", "СушиВок", "SushiWok"]
+    },
+    {
+      "key": "sushi-master",
+      "name": { "en": "Sushi Master", "ru": "Суши Мастер" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/sushi-master.png",
+      "mcc": [5814, 5812],
+      "website": "https://sushi-master.ru",
+      "aliases": ["СушиМастер", "Sushi-Master"]
+    },
+    {
+      "key": "yobidoyobi",
+      "name": { "en": "YobiDoYobi", "ru": "ЁбиДоЁби" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/yobidoyobi.png",
+      "mcc": [5814, 5812],
+      "website": "https://yobidoyobi.ru",
+      "aliases": ["Ёби", "Ебидоеби", "Йобидойоби"]
+    },
+    {
+      "key": "pizzasushiwok",
+      "name": { "en": "PizzaSushiWok", "ru": "ПиццаСушиВок" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/pizzasushiwok.png",
+      "mcc": [5814, 5812],
+      "website": "https://pizzasushiwok.ru",
+      "aliases": ["Пицца Суши Вок", "Pizza Sushi Wok"]
+    },
+    {
+      "key": "tokyo-city",
+      "name": { "en": "Tokyo City", "ru": "Токио-City" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/tokyo-city.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.tokyo-city.ru",
+      "aliases": ["Токио Сити", "Tokyo-City"]
+    },
+    {
+      "key": "evraziya",
+      "name": { "en": "Evrasia", "ru": "Евразия" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/evraziya.png",
+      "mcc": [5812, 5814],
+      "website": "https://evrasia.rest",
+      "aliases": ["Evraziya"]
+    },
+    {
+      "key": "bushe",
+      "name": { "en": "Bushe", "ru": "Буше" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/bushe.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://bushe.ru"
+    },
+    {
+      "key": "volkonsky",
+      "name": { "en": "Wolkonsky", "ru": "Волконский" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/volkonsky.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://wolkonsky.com",
+      "aliases": ["Volkonsky"]
+    },
+    {
+      "key": "vilka-lozhka",
+      "name": { "en": "Vilka Lozhka", "ru": "Вилка Ложка" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/vilka-lozhka.png",
+      "mcc": [5812, 5814],
+      "website": "https://vilka-lozhka.ru",
+      "aliases": ["Вилка-Ложка"]
+    },
+    {
+      "key": "farfor",
+      "name": { "en": "Farfor", "ru": "Фарфор" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/farfor.png",
+      "mcc": [5814, 5812],
+      "website": "https://farfor.ru"
+    },
+    {
+      "key": "mybox",
+      "name": { "en": "MYBOX", "ru": "MYBOX" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/mybox.png",
+      "mcc": [5814, 5812],
+      "website": "https://mybox.ru",
+      "aliases": ["Майбокс", "Май Бокс", "My Box"]
+    },
+    {
+      "key": "shtolle",
+      "name": { "en": "Stolle", "ru": "Штолле" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/shtolle.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://www.stolle.ru",
+      "aliases": ["Shtolle", "Штоле", "Пироги Штолле"]
+    },
+    {
+      "key": "shashlykoff",
+      "name": { "en": "Shashlikoff", "ru": "Шашлыкоff" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/shashlykoff.png",
+      "mcc": [5812, 5814],
+      "website": "https://shashlikoff.com",
+      "aliases": ["Shashlykoff"]
+    },
+    {
+      "key": "subjoy",
+      "name": { "en": "Subjoy", "ru": "Subjoy" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/subjoy.png",
+      "mcc": [5814, 5812],
+      "website": "https://subjoy.ru",
+      "aliases": ["Сабджой"]
     }
   ]
 }

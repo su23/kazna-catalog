@@ -116,5 +116,27 @@
     "licence": "Public domain; trademark",
     "fetched": "2026-10-16",
     "processing": "rendered, cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "buffalo-grill": {
+    "source": "https://www.buffalo-grill.fr/themes/custom/buffalo/assets/images/logo-BG.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "white in the file, recoloured to the brand red #E00018 of the Commons version",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "flunch": {
+    "source": "https://www.flunch.fr/wp-content/uploads/2023/03/logo-flunch-resize.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "quick": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/6d/1d/116d1d0e-5edd-78d6-679a-11cb822b9484/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

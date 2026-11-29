@@ -1,6 +1,6 @@
 {
   "id": "de-retail",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Germany: Shops & Services",
@@ -139,6 +139,36 @@
       "logo": "https://catalog.kazna.app/packs/de-retail/logos/shell.png",
       "mcc": [5541, 5542],
       "website": "https://www.shell.com"
+    },
+    {
+      "key": "hans-im-glueck",
+      "name": { "en": "HANS IM GLÜCK", "ru": "HANS IM GLÜCK" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/hans-im-glueck.png",
+      "mcc": [5812, 5814],
+      "website": "https://hansimglueck-burgergrill.de",
+      "countries": ["DE", "AT", "CH", "NL"],
+      "category": "cafes",
+      "aliases": ["Hans im Glueck", "Hans im Glück Burgergrill", "Ганс им Глюк"]
+    },
+    {
+      "key": "block-house",
+      "name": { "en": "BLOCK HOUSE", "ru": "BLOCK HOUSE" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/block-house.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.block-house.de",
+      "countries": ["DE"],
+      "category": "cafes",
+      "aliases": ["Blockhouse", "Блок Хаус", "Block House Steakhouse"]
+    },
+    {
+      "key": "backwerk",
+      "name": { "en": "BackWerk", "ru": "BackWerk" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/backwerk.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://back-werk.de",
+      "countries": ["DE", "AT", "CH", "NL"],
+      "category": "cafes",
+      "aliases": ["Back Werk", "Back-Werk", "Бэкверк"]
     }
   ]
 }

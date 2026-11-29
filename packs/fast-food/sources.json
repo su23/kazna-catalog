@@ -95,5 +95,272 @@
     "note": "square logo, red box kept",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "taco-bell": {
+    "source": "https://www.yum.com/wps/portal/yumbrands/Yumbrands/company/our-brands/taco-bell",
+    "kind": "brand owner site inline SVG",
+    "licence": "Trademark",
+    "note": "bell only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "jollibee": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/3c/4d/5b3c4d78-14eb-7aca-9cbb-490f59244eb6/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "shake-shack": {
+    "source": "https://www.shakeshack.com.hk/media/fatl21p4/finalbrand_logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "burger only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "nandos": {
+    "source": "https://www.nandos.com/",
+    "kind": "brand site inline SVG",
+    "licence": "Trademark",
+    "note": "Barci cockerel",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "carls-jr": {
+    "source": "https://commons.wikimedia.org/wiki/File:Carl%27s_Jr._logo_(2022).svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Carl%27s_Jr._logo_%282022%29.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "smiling star only: the wordmark paths removed from the SVG",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "little-caesars": {
+    "source": "https://cdn.prod.website-files.com/6841a06ecb060236b88d7255/6841a15b877fdf795f48d246_Little%20caesars.svg",
+    "kind": "owner site SVG",
+    "licence": "Trademark",
+    "note": "mascot only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "krispy-kreme": {
+    "source": "https://www.krispykreme.co.uk/static/version1794816420/frontend/Gene/framework/en_GB/images/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "cinnabon": {
+    "source": "https://images.ctfassets.net/zqt8tllj2cy0/14K7cuiTkI5288ZMsjDfvK/f258d3fc340348b1bfb9df8e4005e919/cin-brand-logo-desktop.png",
+    "kind": "brand site PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "auntie-annes": {
+    "source": "https://images.ctfassets.net/zqt8tllj2cy0/1B822MZTM5jOy6UOs2aIuW/241057456b46c9d621efa60e91cea9b7/AA_Desktop_Logo_.png",
+    "kind": "brand site PNG",
+    "licence": "Trademark",
+    "note": "pretzel only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "baskin-robbins": {
+    "source": "https://www.baskinrobbins.com/etc/designs/br/images/header/br-logo-desktop-r.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "BR monogram only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "dairy-queen": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dairy_Queen_logo.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Dairy_Queen_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "white ground removed",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "wingstop": {
+    "source": "https://wingstop.ae/wp-content/uploads/2025/07/Wingstop-Logo-scaled.png",
+    "kind": "brand site PNG (UAE)",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "panda-express": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/4e/a0/ca4ea04f-2060-1db0-61a7-2358ed158238/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "tgi-fridays": {
+    "source": "https://tgifridays.com/wp-content/uploads/2022/01/Fridays_logo.png",
+    "kind": "brand site PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "hard-rock-cafe": {
+    "source": "https://commons.wikimedia.org/wiki/File:Hard_Rock_Cafe_Logo.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Hard_Rock_Cafe_Logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "pf-changs": {
+    "source": "https://commons.wikimedia.org/wiki/File:P.F._Chang%27s_logo.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/87/P.F._Chang%27s_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "texas-chicken": {
+    "source": "https://texaschicken.com/content/images/Texas-logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "cheesecake-factory": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/d4/0d/42d40d40-9bf4-66e1-ca33-5ebdf04a8b44/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "wagamama": {
+    "source": "https://commons.wikimedia.org/wiki/File:Wagamama-Logo.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/88/Wagamama-Logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "pizza-express": {
+    "source": "https://www.pizzaexpress.com/media/pizza-express-favicon.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "itsu": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/d4/bd/39d4bdcc-d819-67f6-5c86-ee626bcd897f/AppIcon-0-0-1x_U007emarketing-0-4-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "the white ground is kept: the large wing is white",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "leon": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2e/67/56/2e6756e2-b232-7d50-178b-4d2bcd7ea5b9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "vapiano": {
+    "source": "https://vapiano.com/wp-content/themes/loonar-wp-2025/dist/assets/images/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "nordsee": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nordsee_Logo_2024.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Nordsee_Logo_2024.svg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "fish symbol only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "le-pain-quotidien": {
+    "source": "https://commons.wikimedia.org/wiki/File:LPQ_Primary_logo_Fullcolor_600x600px.jpg",
+    "kind": "Commons JPG 600x600",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/bc/LPQ_Primary_logo_Fullcolor_600x600px.jpg",
+    "licence": "Trademark; see the Commons file page",
+    "note": "white ground removed",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "paul": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e4/aa/59/e4aa5961-831d-fd3d-5845-52a2ca6b4dcf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "caffe-nero": {
+    "source": "https://www.caffenero.com/assets/img/brand/caffenero-logo_black.png",
+    "kind": "brand site PNG 250x90",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "gloria-jeans-coffees": {
+    "source": "https://images.squarespace-cdn.com/content/v1/671b20e158c106048e71c8e8/a93dec91-3ca9-405e-bcbf-d37ba1329db1/Gloria+Jeans+Logo.png",
+    "kind": "brand site PNG 800x227",
+    "licence": "Trademark",
+    "note": "white in the file, recoloured black",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "max-burgers": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Max_%28Restaurant%29_logo.svg",
+    "kind": "Commons SVG",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sbarro": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sbarro_LLC_logo.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sbarro_LLC_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "haidilao": {
+    "source": "https://www.haidilao.com/static/img/logo_en.d046b51a.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "Hi circle only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "luckin-coffee": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/ee/82/36ee8240-4da1-0007-8159-ae1f5f2de632/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "mixue": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/00/a2/b000a2cd-26db-5329-6ea8-123f21eba141/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "simit-sarayi": {
+    "source": "https://www.simitsarayi.com/assets/img/logo.png",
+    "kind": "brand site PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "losteria": {
+    "source": "https://commons.wikimedia.org/wiki/File:L%E2%80%99Osteria_logo.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/c/c6/L%E2%80%99Osteria_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

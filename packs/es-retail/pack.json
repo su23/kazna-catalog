@@ -1,6 +1,6 @@
 {
   "id": "es-retail",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Spain: Shops & Services",
@@ -90,6 +90,36 @@
       "logo": "https://catalog.kazna.app/packs/es-retail/logos/telepizza.png",
       "mcc": [5814, 5812],
       "website": "https://www.telepizza.es"
+    },
+    {
+      "key": "100-montaditos",
+      "name": { "en": "100 Montaditos", "ru": "100 Montaditos" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/100-montaditos.png",
+      "mcc": [5814, 5812],
+      "website": "https://spain.100montaditos.com",
+      "countries": ["ES", "PT", "US"],
+      "category": "cafes",
+      "aliases": ["Cien Montaditos", "Cervecería 100 Montaditos"]
+    },
+    {
+      "key": "vips",
+      "name": { "en": "VIPS", "ru": "VIPS" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/vips.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.vips.es",
+      "countries": ["ES"],
+      "category": "cafes",
+      "aliases": ["Vips restaurante", "Випс"]
+    },
+    {
+      "key": "fosters-hollywood",
+      "name": { "en": "Foster's Hollywood", "ru": "Foster's Hollywood" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/fosters-hollywood.png",
+      "mcc": [5812, 5814],
+      "website": "https://fostershollywood.es",
+      "countries": ["ES"],
+      "category": "cafes",
+      "aliases": ["Fosters Hollywood", "Фостерс Голливуд"]
     }
   ]
 }

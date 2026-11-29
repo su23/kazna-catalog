@@ -58,5 +58,249 @@
     "note": "cream wordmark drawn in the site header brown #573821",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "yakitoriya": {
+    "source": "https://static.yakitoriya.ru/static/build/img/svg/yaki_logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "crane roundel only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tanuki": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/66/10/456610ec-36fa-ef82-6087-35a2980d41d3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "il-patio": {
+    "source": "https://ilpatio.ru/wa-data/public/site/themes/ilpatio/img/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "the year 1993 dropped",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "planeta-sushi": {
+    "source": "https://planetsushi.ru/wa-data/public/site/themes/planetsushi/img/logo-home.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "symbol only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "chaihona-1": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/ba/21/03ba21b3-cebd-7b67-b0eb-bf4077b34abc/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "mu-mu": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/44/bf/8444bf04-d1ef-f92a-9bb1-31e7f1b648bd/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "white app-icon ground removed; the stacked version reads better than the wide one on the site",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "kroshka-kartoshka": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/bc/df/6ebcdf16-d16e-610f-5cae-5d68f0d824d0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "white app-icon ground removed",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "kofemania": {
+    "source": "https://coffeemania.ru/img/navmenu/coffeemania-logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "surf-coffee": {
+    "source": "https://static.tildacdn.com/tild6231-3832-4264-b835-643330333337/Frame_369.png",
+    "kind": "brand site apple-touch-icon PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "pravda-kofe": {
+    "source": "https://pravdacoffee.ru/wp-content/uploads/2021/05/logo_coffee-1.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "one-plus-coffee": {
+    "source": "https://onepluscoffee.com/_next/static/media/logo-new.8fea8222.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "One Price Coffee until autumn 2026",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "drinkit": {
+    "source": "https://drinkit.ru/wp-content/themes/rocket-71443c_1777471285/images/Vector.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "white in the file, recoloured to the blue #1028A0 of the site icon",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "coffee-like": {
+    "source": "https://coffee-like.com/apple-touch-icon.png",
+    "kind": "brand site apple-touch-icon PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "skuratov": {
+    "source": "https://skuratovcoffee.ru/",
+    "kind": "brand site inline SVG",
+    "licence": "Trademark",
+    "note": "white in the page, recoloured black",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "double-b": {
+    "source": "https://static.tildacdn.com/tild3662-3633-4138-a539-303038613339/_.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "symbol only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "anderson": {
+    "source": "https://static.tildacdn.com/tild3637-6530-4639-b465-313164626232/_-06.png",
+    "kind": "brand site header logo PNG",
+    "licence": "Trademark",
+    "note": "tagline dropped",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "black-star-burger": {
+    "source": "https://blackstarburger.ru/wp-content/themes/tsumugi-child/img/logo-column.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "burger symbol only, white in the file, recoloured black",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "burger-heroes": {
+    "source": "https://burgerheroes.ru/res/img/menu_logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "white in the file, recoloured black",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sushi-wok": {
+    "source": "https://storage.yandexcloud.net/sushiwok-web-storage-prod/42e3e1d5-084d-4f04-baf2-ff7f695f0ae0/3ea7fd5c-80c7-47b2-812b-6f849a02d56a/web/safari-pinned-tab.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sushi-master": {
+    "source": "https://venus-img-sm-ru.snet.su/VENUS/WEB/A79C5050-1EE7-11EB-9B6E-05B5FC40DF2A/1779096960629_%D0%BB%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF%D0%A1%D0%9C.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "round symbol only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "yobidoyobi": {
+    "source": "https://storage.yandexcloud.net/yobiweb-storage-prod/42e3e1d5-084d-4f04-baf2-ff7f695f0ae0/e9bf70c9-f9b4-4a03-9cdc-7e03bb03dcec/web/apple-touch-icon.png",
+    "kind": "brand site icon PNG",
+    "licence": "Trademark",
+    "note": "the Ё letter of the 2026 identity",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "pizzasushiwok": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/c7/21/d5c72162-1a3a-f18b-ec32-ad7233e0820a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "rounded white app-icon ground removed",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tokyo-city": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/89/66/94896650-bd28-0fe8-fceb-7686e8474dde/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "evraziya": {
+    "source": "https://evrasia.rest/local/templates/eurasia/img/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "tagline dropped",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bushe": {
+    "source": "https://bushe.ru/icons/apple-touch-icon-180x180.png",
+    "kind": "brand site icon PNG",
+    "licence": "Trademark",
+    "note": "the white disc removed",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "volkonsky": {
+    "source": "https://wolkonsky.com/img/favicon/apple-touch-icon.png",
+    "kind": "brand site icon PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "vilka-lozhka": {
+    "source": "https://vilka-lozhka.ru/bitrix/templates/vilka_lojka/images/header__logo2.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "tomato symbol only",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "farfor": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/46/13/44461391-e2d2-41da-b416-f765a3cdb6a9/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "mybox": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/b3/f3/69b3f332-3ae6-3b08-41a7-e1bbc9c3ce14/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "note": "white app-icon ground removed",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "shtolle": {
+    "source": "https://www.stolle.ru/apple-touch-icon-180x180.png",
+    "kind": "brand site icon PNG",
+    "licence": "Trademark",
+    "note": "transparent tile corners filled",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "shashlykoff": {
+    "source": "https://static.rustore.ru/2025/12/20/31/apk/2063680571/content/ICON/623cf5e3-1fc0-432f-8834-489e398c46ae.jpeg",
+    "kind": "RuStore icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "subjoy": {
+    "source": "https://subjoy.ru/bitrix/templates/subjoy/favicon/apple-touch-icon.png",
+    "kind": "brand site icon PNG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

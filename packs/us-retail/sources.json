@@ -127,5 +127,52 @@
     "note": "the press kit PNG refuses scripted downloads; the same 2022 wordmark",
     "fetched": "2026-10-16",
     "processing": "rendered; cropped to the T with its digits; fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "panera-bread": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fe/81/b7/fe81b70c-038e-1848-732d-6c890b4ba6e4/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "in-n-out": {
+    "source": "https://commons.wikimedia.org/wiki/File:InNOut_2021_logo.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/8/8c/InNOut_2021_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "arbys": {
+    "source": "https://commons.wikimedia.org/wiki/File:Arby%27s_logo.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Arby%27s_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "olive-garden": {
+    "source": "https://www.darden.com/wp-content/uploads/2026/10/OG_Logo_withDescriptor_Blk-Green.svg",
+    "kind": "owner site SVG",
+    "licence": "Trademark",
+    "note": "ITALIAN KITCHEN descriptor dropped",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "dennys": {
+    "source": "https://commons.wikimedia.org/wiki/File:Denny%27s_Logo_06.2022.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Denny%27s_Logo_06.2022.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ihop": {
+    "source": "https://commons.wikimedia.org/wiki/File:IHOP_logo.svg",
+    "kind": "Commons SVG",
+    "file": "https://upload.wikimedia.org/wikipedia/commons/a/ad/IHOP_logo.svg",
+    "licence": "Trademark; see the Commons file page",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }
