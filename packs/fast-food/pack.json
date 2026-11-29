@@ -1,6 +1,6 @@
 {
   "id": "fast-food",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Fast Food & Coffee",
@@ -104,6 +104,291 @@
       "logo": "https://catalog.kazna.app/packs/fast-food/logos/five-guys.png",
       "mcc": [5814,  5812],
       "website": "https://www.fiveguys.com"
+    },
+    {
+      "key": "taco-bell",
+      "name": { "en": "Taco Bell", "ru": "Тако Белл" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/taco-bell.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.tacobell.com",
+      "aliases": ["TacoBell"]
+    },
+    {
+      "key": "jollibee",
+      "name": { "en": "Jollibee", "ru": "Джоллиби" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/jollibee.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.jollibee.com.ph",
+      "aliases": ["Джолиби"]
+    },
+    {
+      "key": "shake-shack",
+      "name": { "en": "Shake Shack", "ru": "Шейк Шак" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/shake-shack.png",
+      "mcc": [5814, 5812],
+      "website": "https://shakeshack.com",
+      "aliases": ["Шейк Шэк", "ShakeShack"]
+    },
+    {
+      "key": "nandos",
+      "name": { "en": "Nando's", "ru": "Нандос" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/nandos.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.nandos.com",
+      "aliases": ["Nandos"]
+    },
+    {
+      "key": "carls-jr",
+      "name": { "en": "Carl's Jr.", "ru": "Карлс Джуниор" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/carls-jr.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.carlsjr.com",
+      "aliases": ["Carls Jr", "Карлс Джуниорс"]
+    },
+    {
+      "key": "little-caesars",
+      "name": { "en": "Little Caesars", "ru": "Литл Сизарс" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/little-caesars.png",
+      "mcc": [5814, 5812],
+      "website": "https://littlecaesars.com",
+      "aliases": ["Little Caesars Pizza", "Литтл Сизарс", "Little Caesar's"]
+    },
+    {
+      "key": "krispy-kreme",
+      "name": { "en": "Krispy Kreme", "ru": "Криспи Крим" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/krispy-kreme.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://www.krispykreme.com",
+      "aliases": ["Krispy Kreme Doughnuts"]
+    },
+    {
+      "key": "cinnabon",
+      "name": { "en": "Cinnabon", "ru": "Синнабон" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/cinnabon.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://www.cinnabon.com",
+      "aliases": ["Синабон", "Cinabon"]
+    },
+    {
+      "key": "auntie-annes",
+      "name": { "en": "Auntie Anne's", "ru": "Анти Эннс" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/auntie-annes.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://www.auntieannes.com",
+      "aliases": ["Auntie Annes", "Антти Эннс"]
+    },
+    {
+      "key": "baskin-robbins",
+      "name": { "en": "Baskin-Robbins", "ru": "Баскин Роббинс" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/baskin-robbins.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.baskinrobbins.com",
+      "aliases": ["Баскин Робинс", "Baskin Robbins"]
+    },
+    {
+      "key": "dairy-queen",
+      "name": { "en": "Dairy Queen", "ru": "Дейри Куин" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/dairy-queen.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.dairyqueen.com",
+      "aliases": ["DQ", "Дэйри Квин"]
+    },
+    {
+      "key": "wingstop",
+      "name": { "en": "Wingstop", "ru": "Вингстоп" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/wingstop.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.wingstop.com",
+      "aliases": ["Wing Stop", "Уингстоп"]
+    },
+    {
+      "key": "panda-express",
+      "name": { "en": "Panda Express", "ru": "Панда Экспресс" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/panda-express.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.pandaexpress.com"
+    },
+    {
+      "key": "tgi-fridays",
+      "name": { "en": "TGI Fridays", "ru": "TGI Fridays" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/tgi-fridays.png",
+      "mcc": [5812, 5814],
+      "website": "https://tgifridays.com",
+      "aliases": ["Фрайдис", "Ти Джи Ай Фрайдис", "T.G.I. Friday's", "TGIF", "Fridays"]
+    },
+    {
+      "key": "hard-rock-cafe",
+      "name": { "en": "Hard Rock Cafe", "ru": "Хард Рок Кафе" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/hard-rock-cafe.png",
+      "mcc": [5812, 5814],
+      "website": "https://cafe.hardrock.com",
+      "aliases": ["Hard Rock"]
+    },
+    {
+      "key": "pf-changs",
+      "name": { "en": "P.F. Chang's", "ru": "P.F. Chang's" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/pf-changs.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.pfchangs.com",
+      "aliases": ["PF Changs", "П.Ф. Чангс", "Пи Эф Чангс"]
+    },
+    {
+      "key": "texas-chicken",
+      "name": { "en": "Texas Chicken", "ru": "Texas Chicken" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/texas-chicken.png",
+      "mcc": [5814, 5812],
+      "website": "https://texaschicken.com",
+      "aliases": ["Техас Чикен", "Church's Chicken", "Church's Texas Chicken", "Черчс Чикен"]
+    },
+    {
+      "key": "cheesecake-factory",
+      "name": { "en": "The Cheesecake Factory", "ru": "The Cheesecake Factory" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/cheesecake-factory.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.thecheesecakefactory.com",
+      "aliases": ["Cheesecake Factory", "Чизкейк Фэктори", "Чизкейк Фактори"]
+    },
+    {
+      "key": "wagamama",
+      "name": { "en": "wagamama", "ru": "wagamama" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/wagamama.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.wagamama.com",
+      "aliases": ["Вагамама", "Wagamama restaurant"]
+    },
+    {
+      "key": "pizza-express",
+      "name": { "en": "PizzaExpress", "ru": "PizzaExpress" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/pizza-express.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.pizzaexpress.com",
+      "aliases": ["Pizza Express", "Пицца Экспресс", "ПиццаЭкспресс", "Pizza Marzano"]
+    },
+    {
+      "key": "itsu",
+      "name": { "en": "itsu", "ru": "itsu" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/itsu.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.itsu.com",
+      "countries": ["GB", "FR", "BE"],
+      "aliases": ["Итсу", "Ицу"]
+    },
+    {
+      "key": "leon",
+      "name": { "en": "LEON", "ru": "LEON" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/leon.png",
+      "mcc": [5814, 5812],
+      "website": "https://leon.co",
+      "countries": ["GB"],
+      "aliases": ["Leon restaurants"]
+    },
+    {
+      "key": "vapiano",
+      "name": { "en": "Vapiano", "ru": "Вапиано" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/vapiano.png",
+      "mcc": [5812, 5814],
+      "website": "https://vapiano.com",
+      "aliases": ["Вапьяно", "VAPIANO Piccolo"]
+    },
+    {
+      "key": "nordsee",
+      "name": { "en": "NORDSEE", "ru": "Нордзее" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/nordsee.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.nordsee.com",
+      "countries": ["DE", "AT"],
+      "aliases": ["Нордзе"]
+    },
+    {
+      "key": "le-pain-quotidien",
+      "name": { "en": "Le Pain Quotidien", "ru": "Le Pain Quotidien" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/le-pain-quotidien.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://www.lepainquotidien.com",
+      "aliases": ["LPQ", "Ле Пен Котидьен"]
+    },
+    {
+      "key": "paul",
+      "name": { "en": "PAUL", "ru": "PAUL" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/paul.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://www.paul-bakeries.com",
+      "aliases": ["Пауль", "Paul Bakery", "Boulangerie Paul", "Paul 1889"]
+    },
+    {
+      "key": "caffe-nero",
+      "name": { "en": "Caffè Nero", "ru": "Caffè Nero" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/caffe-nero.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.caffenero.com",
+      "aliases": ["Caffe Nero", "Cafe Nero", "Кафе Неро", "Каффе Неро"]
+    },
+    {
+      "key": "gloria-jeans-coffees",
+      "name": { "en": "Gloria Jean's Coffees", "ru": "Gloria Jean's Coffees" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/gloria-jeans-coffees.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.gloriajeans.com.au",
+      "aliases": ["Gloria Jeans Coffee", "Глория Джинс кофе"]
+    },
+    {
+      "key": "max-burgers",
+      "name": { "en": "MAX Burgers", "ru": "MAX Burgers" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/max-burgers.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.max.se",
+      "countries": ["SE", "NO", "DK", "PL"],
+      "aliases": ["Max Hamburgare", "MAX Premium Burgers", "Макс бургерс"]
+    },
+    {
+      "key": "sbarro",
+      "name": { "en": "Sbarro", "ru": "Сбарро" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/sbarro.png",
+      "mcc": [5814, 5812],
+      "website": "https://sbarro.com",
+      "aliases": ["Sbarro Pizza"]
+    },
+    {
+      "key": "haidilao",
+      "name": { "en": "Haidilao", "ru": "Хайдилао" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/haidilao.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.haidilao.com",
+      "aliases": ["海底捞", "Hai Di Lao", "Haidilao Hot Pot", "Хайдилао хого"]
+    },
+    {
+      "key": "luckin-coffee",
+      "name": { "en": "Luckin Coffee", "ru": "Luckin Coffee" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/luckin-coffee.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.luckincoffee.com",
+      "countries": ["CN", "HK", "SG", "MY", "US"],
+      "aliases": ["瑞幸咖啡", "瑞幸", "Лакин Кофе", "Luckin"]
+    },
+    {
+      "key": "mixue",
+      "name": { "en": "MIXUE", "ru": "MIXUE" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/mixue.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.mxbc.com",
+      "aliases": ["蜜雪冰城", "Mixue Ice Cream & Tea", "Mixue Bingcheng", "Миксюэ", "Мисюэ"]
+    },
+    {
+      "key": "simit-sarayi",
+      "name": { "en": "Simit Sarayı", "ru": "Simit Sarayı" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/simit-sarayi.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://www.simitsarayi.com",
+      "aliases": ["Simit Sarayi", "Симит Сарайы", "Симит Сарай"]
+    },
+    {
+      "key": "losteria",
+      "name": { "en": "L'Osteria", "ru": "L'Osteria" },
+      "logo": "https://catalog.kazna.app/packs/fast-food/logos/losteria.png",
+      "mcc": [5812, 5814],
+      "website": "https://losteria.net",
+      "countries": ["DE", "AT", "CH", "GB", "FR", "NL", "CZ", "LU", "PL", "ES", "DK"],
+      "aliases": ["LOsteria", "L Osteria", "Лостерия", "L'Osteria Pizza e Pasta"]
     }
   ]
 }

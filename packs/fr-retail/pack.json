@@ -1,6 +1,6 @@
 {
   "id": "fr-retail",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "France: Shops & Services",
@@ -125,6 +125,36 @@
       "logo": "https://catalog.kazna.app/packs/fr-retail/logos/free-fr.png",
       "mcc": [4814, 4812, 4899],
       "website": "https://www.free.fr"
+    },
+    {
+      "key": "buffalo-grill",
+      "name": { "en": "Buffalo Grill", "ru": "Буффало Гриль" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/buffalo-grill.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.buffalo-grill.fr",
+      "countries": ["FR"],
+      "category": "cafes",
+      "aliases": ["Buffalo-Grill"]
+    },
+    {
+      "key": "flunch",
+      "name": { "en": "flunch", "ru": "flunch" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/flunch.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.flunch.fr",
+      "countries": ["FR"],
+      "category": "cafes",
+      "aliases": ["Флёнш"]
+    },
+    {
+      "key": "quick",
+      "name": { "en": "Quick", "ru": "Quick" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/quick.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.quick.fr",
+      "countries": ["FR", "BE", "LU"],
+      "category": "cafes",
+      "aliases": ["Quick Burger", "Квик"]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "us-retail",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "USA: Shops & Services",
@@ -132,6 +132,66 @@
       "logo": "https://catalog.kazna.app/packs/us-retail/logos/t-mobile.png",
       "mcc": [4814, 4812],
       "website": "https://www.t-mobile.com"
+    },
+    {
+      "key": "panera-bread",
+      "name": { "en": "Panera Bread", "ru": "Panera Bread" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/panera-bread.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.panerabread.com",
+      "countries": ["US", "CA"],
+      "category": "cafes",
+      "aliases": ["Panera", "Панера", "Панера Бред"]
+    },
+    {
+      "key": "in-n-out",
+      "name": { "en": "In-N-Out Burger", "ru": "In-N-Out Burger" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/in-n-out.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.in-n-out.com",
+      "countries": ["US"],
+      "category": "cafes",
+      "aliases": ["In-N-Out", "In N Out", "Ин-н-Аут"]
+    },
+    {
+      "key": "arbys",
+      "name": { "en": "Arby's", "ru": "Arby's" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/arbys.png",
+      "mcc": [5814, 5812],
+      "website": "https://www.arbys.com",
+      "countries": ["US", "CA", "MX"],
+      "category": "cafes",
+      "aliases": ["Arbys", "Арбис"]
+    },
+    {
+      "key": "olive-garden",
+      "name": { "en": "Olive Garden", "ru": "Olive Garden" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/olive-garden.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.olivegarden.com",
+      "countries": ["US", "CA"],
+      "category": "cafes",
+      "aliases": ["Олив Гарден", "Olive Garden Italian Kitchen"]
+    },
+    {
+      "key": "dennys",
+      "name": { "en": "Denny's", "ru": "Denny's" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/dennys.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.dennys.com",
+      "countries": ["US", "CA", "CR", "SV", "GT", "HN", "ID", "MX", "NZ", "PH", "AE", "GB"],
+      "category": "cafes",
+      "aliases": ["Dennys", "Деннис", "Денни'с"]
+    },
+    {
+      "key": "ihop",
+      "name": { "en": "IHOP", "ru": "IHOP" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/ihop.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.ihop.com",
+      "countries": ["US", "CA", "MX"],
+      "category": "cafes",
+      "aliases": ["International House of Pancakes", "АйХоп"]
     }
   ]
 }

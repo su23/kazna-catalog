@@ -135,5 +135,28 @@
     "note": "the 2012 pecten, a data: URI in the header logo's CSS background",
     "fetched": "2026-10-16",
     "processing": "rendered, cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "hans-im-glueck": {
+    "source": "https://hansimglueck-burgergrill.de/typo3conf/ext/hig_site/Resources/Public/img/logo-shape.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "Hans and the goose symbol",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "block-house": {
+    "source": "https://www.block-gruppe.de/fileadmin/Block_Gruppe/Bilder/Startseite/Logos/logo-block-house.svg",
+    "kind": "owner site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "backwerk": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/9d/BackWerk_logo.svg",
+    "kind": "Commons SVG",
+    "licence": "Trademark; see the Commons file page",
+    "note": "old brown in the file, recoloured to the current black",
+    "fetched": "2026-11-29",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }
