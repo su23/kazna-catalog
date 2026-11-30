@@ -188,7 +188,7 @@ What the v2 index adds to the packs. It overrides anything a pack.json says, and
 |---|---|
 | `meta/categories.json` | The brand categories: `id`, `rank`, `icon` (a short id the app maps to its own glyph), `color` (`#RRGGBB`) and `n`, names in en, ru, de, es and fr. |
 | `meta/packs.json` | **Every** pack: `rank`, `countries` (`[]` means international) and, for payee packs, the `category` its entries get unless they say otherwise. The build fails on a pack that is missing. |
-| `meta/entities.json` | Overrides by key: `category`, `countries`, `aliases`, `pick: true` (suggest, never link by name), `full_bleed: true` (a tile the app can't detect), and the names below: `name`, `former`, `translit: true`. An override for a key no pack has fails the build. A key that is both a bank and a brand (paypal) gets the override in both files, except `former` and `translit`, which are for brands only. |
+| `meta/entities.json` | Overrides by key: `category`, `countries`, `aliases`, `pick: true` (suggest, never link by name), `full_bleed: true` (a tile the app can't detect), `listed_with` (brands only: a payee pack the brand is listed after, see Brands below), and the names below: `name`, `former`, `translit: true`. An override for a key no pack has fails the build. A key that is both a bank and a brand (paypal) gets the override in both files, except `former` and `translit`, which are for brands only. |
 | `meta/regions.json` | `reserve` currencies, currency → country `regions` overrides, and short `country_names`. |
 | `meta/renamed.json` | Old key → the key that replaced it, a key of the same kind. Entries are never removed. |
 
@@ -244,7 +244,7 @@ banks.json also has `reserve`, `regions` and `country_names` from `meta/regions.
 | `ac` | Accent colour | `accent_color` |
 | `x` | `1`: closed | `closed` |
 
-**Brands**, one per payee key, ordered by category rank, then pack rank, then their order in the pack:
+**Brands**, one per payee key, ordered by category rank, then pack rank, then their order in the pack. A brand with `listed_with` in `meta/entities.json` comes after that pack's entries instead: the app lists a country's brands in index order, so a chain of several countries whose pack ranks early (Luckin Coffee, in `fast-food`) would otherwise come before the country's own (Chick-fil-A, in `us-retail`).
 
 | Field | Meaning | From |
 |---|---|---|
