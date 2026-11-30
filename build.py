@@ -395,10 +395,12 @@ def load_pack_meta(packs, categories):
 # name: names by language, merged over the pack's in the index only (pack.json, and so every build
 # that reads packs, keeps its own). former: the names a brand went by before a rebrand (`o`).
 # translit: true marks a name override as a Latinisation of names written in another script.
-ENTITY_FIELDS = ("category", "countries", "aliases", "pick", "full_bleed", "name", "former", "translit")
+# listed_with: the payee pack whose entries the brand comes after in the index, for a brand of
+# several countries whose own pack ranks before the packs of the countries it is a guest in.
+ENTITY_FIELDS = ("category", "countries", "aliases", "pick", "full_bleed", "name", "former", "translit", "listed_with")
 
 
-def load_entity_meta(banks_by_key, brand_keys, categories):
+def load_entity_meta(banks_by_key, brand_keys, categories, payee_pack_ids):
     data = load_json(META_DIR / "entities.json")
     overrides = {}
     if data is None:
@@ -453,6 +455,13 @@ def load_entity_meta(banks_by_key, brand_keys, categories):
                 ok = False
             if "name" not in item:
                 error(f"{where}: translit: true marks a name override as a Latinisation, and there is no name")
+                ok = False
+        if "listed_with" in item:
+            if not is_brand:
+                error(f"{where}: listed_with is for brands, and this key is a bank")
+                ok = False
+            elif not isinstance(item["listed_with"], str) or item["listed_with"] not in payee_pack_ids:
+                error(f"{where}: listed_with {item['listed_with']!r} is not a payee pack")
                 ok = False
         if is_bank and is_brand and set(item) & {"countries", "aliases", "full_bleed", "name"}:
             warn(f"{where}: the key is both a bank and a brand, so this applies to both")
@@ -640,6 +649,7 @@ def check_bank_groups(banks):
 def build_brands(payee_packs, overrides, categories, logos, international_why=None):
     """The brand entries in index order. `international_why`, when given, gets each international
     brand's key mapped to what made it international, for the lost-countries warning."""
+    ranks = {pack.id: pack.rank for pack in payee_packs}
     copies = {}
     for pack in payee_packs:
         for position, entity in enumerate(pack.entities):
@@ -737,7 +747,10 @@ def build_brands(payee_packs, overrides, categories, logos, international_why=No
             entry["f"] = 1
         if override.get("pick") or first.get("match") == "pick":
             entry["pick"] = 1
-        brands.append(((categories[category]["rank"], first_pack.rank, position), entry))
+        # Its own pack's place, or after every entry of the pack it is listed with.
+        listed_with = override.get("listed_with")
+        place = (ranks[listed_with], 1, first_pack.rank, position) if listed_with else (first_pack.rank, 0, 0, position)
+        brands.append(((categories[category]["rank"], *place), entry))
 
     brands.sort(key=lambda item: item[0])
     return [entry for _, entry in brands]
@@ -1140,7 +1153,7 @@ def resolve():
                       "a bank key must be in one pack only")
             banks_by_key.setdefault(entity["key"], pack.id)
     brand_keys = {entity["key"] for pack in payee_packs for entity in pack.entities}
-    overrides = load_entity_meta(banks_by_key, brand_keys, categories)
+    overrides = load_entity_meta(banks_by_key, brand_keys, categories, {pack.id for pack in payee_packs})
     if errors:
         return None, "meta/entities.json or the bank keys have errors, so the index was not built."
 
