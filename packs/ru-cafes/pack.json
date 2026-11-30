@@ -1,6 +1,6 @@
 {
   "id": "ru-cafes",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Russian Cafés & Fast Food",
@@ -102,6 +102,14 @@
       "mcc": [5812, 5814],
       "website": "https://chaihona1.ru",
       "aliases": ["Чайхана №1", "Чайхона 1", "Chaihona №1", "Chaihona 1"]
+    },
+    {
+      "key": "vasilchuki",
+      "name": { "en": "Vasilchuki Chaihona No. 1", "ru": "Васильчуки Чайхона №1" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/vasilchuki.png",
+      "mcc": [5812, 5814],
+      "website": "https://chaihona.ru",
+      "aliases": ["Васильчуки", "Vasilchuki", "Vasilchuki Chaihona №1", "Васильчуки Чайхона 1"]
     },
     {
       "key": "mu-mu",
@@ -316,6 +324,21 @@
       "mcc": [5814, 5812],
       "website": "https://subjoy.ru",
       "aliases": ["Сабджой"]
+    },
+    {
+      "key": "sbw",
+      "name": { "en": "SBW", "ru": "SBW" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/sbw.png",
+      "mcc": [5814, 5812],
+      "website": "https://sbw.ru"
+    },
+    {
+      "key": "brandice",
+      "name": { "en": "BRandICE", "ru": "BRandICE" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/brandice.png",
+      "mcc": [5814, 5812],
+      "website": "https://brand-ice.ru",
+      "aliases": ["Brand Ice", "Брендайс"]
     }
   ]
 }

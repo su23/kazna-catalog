@@ -302,5 +302,26 @@
     "licence": "Trademark",
     "fetched": "2026-11-29",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "brandice": {
+    "source": "https://brand-ice.ru/local/templates/baskinrobbins/img/logo.svg",
+    "kind": "brand site header logo SVG",
+    "licence": "Trademark",
+    "fetched": "2026-11-30",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sbw": {
+    "source": "https://apps.apple.com/ru/app/id6827526862",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-30",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "vasilchuki": {
+    "source": "https://apps.apple.com/ru/app/vasilchuki/id950612326",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-11-30",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }
