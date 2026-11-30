@@ -113,6 +113,7 @@
 {"a":["Иль Патио","Патио Пицца","Patio Pizza"],"c":["RU"],"g":"cafes","h":"443874a5cc09951e","k":"il-patio","m":[5812,5814],"n":{"en":"IL Patio","ru":"IL Патио"},"p":"ru-cafes","w":"ilpatio.ru"},
 {"a":["Planet Sushi"],"c":["RU"],"g":"cafes","h":"78e397a2146999bb","k":"planeta-sushi","m":[5812,5814],"n":{"en":"Planeta Sushi","ru":"Планета Суши"},"p":"ru-cafes","w":"planetsushi.ru"},
 {"a":["Чайхана №1","Чайхона 1","Chaihona №1","Chaihona 1"],"c":["RU"],"g":"cafes","h":"f4407e4a220aa3c9","k":"chaihona-1","m":[5812,5814],"n":{"en":"Chaihona No. 1","ru":"Чайхона №1"},"p":"ru-cafes","w":"chaihona1.ru"},
+{"a":["Васильчуки","Vasilchuki","Vasilchuki Chaihona №1","Васильчуки Чайхона 1"],"c":["RU"],"g":"cafes","h":"a5a26920ca89a9a6","k":"vasilchuki","m":[5812,5814],"n":{"en":"Vasilchuki Chaihona No. 1","ru":"Васильчуки Чайхона №1"},"p":"ru-cafes","w":"chaihona.ru"},
 {"a":["МуМу","Mumu","Кафе Му-Му"],"c":["RU"],"g":"cafes","h":"855e8cc8953510a4","k":"mu-mu","m":[5812,5814],"n":{"en":"Mu-Mu","ru":"Му-Му"},"p":"ru-cafes","w":"www.cafemumu.ru"},
 {"a":["Крошка-Картошка"],"c":["RU"],"g":"cafes","h":"2aaa92cfa210957a","k":"kroshka-kartoshka","m":[5814,5812],"n":{"en":"Kroshka Kartoshka","ru":"Крошка Картошка"},"p":"ru-cafes","w":"www.kartoshka.com"},
 {"a":["Kofemania","Кофе Мания"],"c":["RU"],"g":"cafes","h":"1884f88b012dc235","k":"kofemania","m":[5812,5814],"n":{"en":"Coffeemania","ru":"Кофемания"},"p":"ru-cafes","w":"coffeemania.ru"},
@@ -140,6 +141,8 @@
 {"a":["Shtolle","Штоле","Пироги Штолле"],"c":["RU"],"g":"cafes","h":"b0c0e18b482f80b9","k":"shtolle","m":[5462,5814,5812],"n":{"en":"Stolle","ru":"Штолле"},"p":"ru-cafes","w":"www.stolle.ru"},
 {"a":["Shashlykoff"],"c":["RU"],"g":"cafes","h":"7124222fd9a307eb","k":"shashlykoff","m":[5812,5814],"n":{"en":"Shashlikoff","ru":"Шашлыкоff"},"p":"ru-cafes","w":"shashlikoff.com"},
 {"a":["Сабджой"],"c":["RU"],"g":"cafes","h":"f9d2439eb10b3ccf","k":"subjoy","m":[5814,5812],"n":{"en":"Subjoy","ru":"Subjoy"},"p":"ru-cafes","w":"subjoy.ru"},
+{"c":["RU"],"g":"cafes","h":"8ca6e75728991243","k":"sbw","m":[5814,5812],"n":{"en":"SBW","ru":"SBW"},"p":"ru-cafes","w":"sbw.ru"},
+{"a":["Brand Ice","Брендайс"],"c":["RU"],"g":"cafes","h":"a58c4a3298e2baa4","k":"brandice","m":[5814,5812],"n":{"en":"BRandICE","ru":"BRandICE"},"p":"ru-cafes","w":"brand-ice.ru"},
 {"g":"cafes","h":"72616abd70dfa0ab","k":"mcdonalds","m":[5814],"n":{"en":"McDonald's","ru":"Макдоналдс"},"p":"global-brands","ps":["global-brands","fast-food"],"w":"mcdonalds.com"},
 {"g":"cafes","h":"518f50011ebb7658","k":"kfc","m":[5814],"n":{"en":"KFC","ru":"KFC"},"p":"global-brands","ps":["global-brands","fast-food"],"r":["КФС"],"t":["КФС"],"w":"kfc.com"},
 {"g":"cafes","h":"7ade53d1819342a2","k":"burger-king","m":[5814],"n":{"en":"Burger King","ru":"Бургер Кинг"},"p":"global-brands","ps":["global-brands","fast-food"],"w":"burgerking.com"},
@@ -956,6 +959,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"5aa59f0ba16a9c99",
-"updated":"2026-11-29"
+"rev":"9b81e3d9ac246634",
+"updated":"2026-11-30"
 }
