@@ -1,6 +1,6 @@
 {
   "id": "gb-retail",
-  "version": 4,
+  "version": 5,
   "type": "payees",
   "name": {
     "en": "UK: Shops & Services",
@@ -274,6 +274,116 @@
       "aliases": ["thortful.com"],
       "countries": ["GB"],
       "category": "gifts"
+    },
+    {
+      "key": "h-samuel",
+      "name": { "en": "H.Samuel", "ru": "H.Samuel" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/h-samuel.png",
+      "mcc": [5944],
+      "website": "https://www.hsamuel.co.uk",
+      "aliases": ["H Samuel", "H. Samuel", "HSamuel", "hsamuel.co.uk"],
+      "countries": ["GB"],
+      "category": "jewelry"
+    },
+    {
+      "key": "ernest-jones",
+      "name": { "en": "Ernest Jones", "ru": "Ernest Jones" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/ernest-jones.png",
+      "mcc": [5944],
+      "website": "https://www.ernestjones.co.uk",
+      "aliases": ["ErnestJones", "ernestjones.co.uk"],
+      "countries": ["GB"],
+      "category": "jewelry"
+    },
+    {
+      "key": "goldsmiths",
+      "name": { "en": "Goldsmiths", "ru": "Goldsmiths" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/goldsmiths.png",
+      "mcc": [5944],
+      "website": "https://www.goldsmiths.co.uk",
+      "aliases": ["Goldsmiths Jewellers", "goldsmiths.co.uk"],
+      "countries": ["GB"],
+      "category": "jewelry"
+    },
+    {
+      "key": "beaverbrooks",
+      "name": { "en": "Beaverbrooks", "ru": "Beaverbrooks" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/beaverbrooks.png",
+      "mcc": [5944],
+      "website": "https://www.beaverbrooks.co.uk",
+      "aliases": ["Beaverbrooks the Jewellers", "beaverbrooks.co.uk"],
+      "countries": ["GB"],
+      "category": "jewelry"
+    },
+    {
+      "key": "warren-james",
+      "name": { "en": "Warren James", "ru": "Warren James" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/warren-james.png",
+      "mcc": [5944],
+      "website": "https://www.warrenjames.co.uk",
+      "aliases": ["Warren James Jewellers", "warrenjames.co.uk"],
+      "countries": ["GB"],
+      "category": "jewelry"
+    },
+    {
+      "key": "vision-express",
+      "name": { "en": "Vision Express", "ru": "Vision Express" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/vision-express.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.visionexpress.com",
+      "aliases": ["visionexpress", "vision express opticians"],
+      "countries": ["GB", "IE"],
+      "category": "optics"
+    },
+    {
+      "key": "optical-express",
+      "name": { "en": "Optical Express", "ru": "Optical Express" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/optical-express.png",
+      "mcc": [8043, 8011],
+      "website": "https://www.opticalexpress.co.uk",
+      "aliases": ["opticalexpress"],
+      "countries": ["GB", "IE"],
+      "category": "optics"
+    },
+    {
+      "key": "checkatrade",
+      "name": { "en": "Checkatrade", "ru": "Checkatrade" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/checkatrade.png",
+      "mcc": [7299, 1520],
+      "website": "https://www.checkatrade.com",
+      "aliases": ["Check a Trade", "Checkatrade.com"],
+      "countries": ["GB"],
+      "category": "services"
+    },
+    {
+      "key": "timpson",
+      "name": { "en": "Timpson", "ru": "Timpson" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/timpson.png",
+      "mcc": [7251, 7699, 7395],
+      "website": "https://www.timpson.co.uk",
+      "aliases": ["Timpsons", "Timpson Ltd"],
+      "countries": ["GB"],
+      "category": "services"
+    },
+    {
+      "key": "johnsons-cleaners",
+      "name": { "en": "Johnsons The Cleaners", "ru": "Johnsons The Cleaners" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/johnsons-cleaners.png",
+      "mcc": [7216, 7211],
+      "website": "https://www.johnsoncleaners.com",
+      "aliases": ["Johnsons Cleaners", "Johnsons Dry Cleaners", "Johnson Cleaners"],
+      "countries": ["GB"],
+      "category": "services"
+    },
+    {
+      "key": "mybuilder",
+      "name": { "en": "MyBuilder", "ru": "MyBuilder" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/mybuilder.png",
+      "mcc": [7299, 1520],
+      "website": "https://www.mybuilder.com",
+      "aliases": ["My Builder", "MyBuilder.com"],
+      "countries": ["GB"],
+      "category": "services"
     }
   ]
 }

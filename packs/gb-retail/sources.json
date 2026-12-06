@@ -226,5 +226,82 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "h-samuel": {
+    "source": "https://images-aka.hsamuel.co.uk/ico/hsamuel-logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ernest-jones": {
+    "source": "https://images-aka.ernestjones.co.uk/ico/ernestjones-logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "goldsmiths": {
+    "source": "https://www.goldsmiths.co.uk/favicon/Goldsmiths-UK/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "beaverbrooks": {
+    "source": "https://www.beaverbrooks.co.uk/images/favicons/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "warren-james": {
+    "source": "https://www.warrenjames.co.uk/_assets/images/structure/logos/Warren-James-logo-split.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "vision-express": {
+    "source": "https://gv-brxm.imgix.net/binaries/_ht_1670599181067/content/gallery/gb-visionexpress/logos/seo_logo.jpg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "optical-express": {
+    "source": "https://www.opticalexpress.co.uk/other/favicons/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "checkatrade": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/6a/86/d26a8681-5d1e-148a-230b-4d38ee60948b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "timpson": {
+    "source": "https://www.timpson-group.co.uk/wp-content/uploads/2015/11/cropped-apple-icon-touch-300x300.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "johnsons-cleaners": {
+    "source": "https://www.johnsoncleaners.com/static/version1793278745/frontend/Johnson/default/en_GB/Magento_Theme/512x512-favicon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "mybuilder": {
+    "source": "https://www.mybuilder.com/logos/MyBuilder/dark.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

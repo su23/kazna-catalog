@@ -1,6 +1,6 @@
 {
   "id": "de-retail",
-  "version": 5,
+  "version": 6,
   "type": "payees",
   "name": {
     "en": "Germany: Shops & Services",
@@ -249,6 +249,66 @@
       "aliases": ["Wunsch-Gutschein", "Wunsch Gutschein"],
       "countries": ["DE", "AT"],
       "category": "gifts"
+    },
+    {
+      "key": "christ",
+      "name": { "en": "CHRIST", "ru": "CHRIST" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/christ.png",
+      "mcc": [5944],
+      "website": "https://www.christ.de",
+      "aliases": ["Christ Juweliere", "Christ Juweliere und Uhrmacher", "christ.de"],
+      "countries": ["DE"],
+      "category": "jewelry"
+    },
+    {
+      "key": "fielmann",
+      "name": { "en": "Fielmann", "ru": "Fielmann" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/fielmann.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.fielmann.de",
+      "aliases": ["fielmann ag", "fielmann optik"],
+      "countries": ["DE", "AT", "CH", "PL", "IT", "ES", "CZ", "SI", "LU"],
+      "category": "optics"
+    },
+    {
+      "key": "apollo-optik",
+      "name": { "en": "Apollo-Optik", "ru": "Apollo-Optik" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/apollo-optik.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.apollo.de",
+      "aliases": ["apollo optik", "apollo.de"],
+      "countries": ["DE"],
+      "category": "optics"
+    },
+    {
+      "key": "mister-spex",
+      "name": { "en": "Mister Spex", "ru": "Mister Spex" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/mister-spex.png",
+      "mcc": [5999, 8043],
+      "website": "https://www.misterspex.de",
+      "aliases": ["misterspex", "mister spex se"],
+      "countries": ["DE", "AT", "CH"],
+      "category": "optics"
+    },
+    {
+      "key": "krass-optik",
+      "name": { "en": "Krass Optik", "ru": "Krass Optik" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/krass-optik.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.krass-optik.com",
+      "aliases": ["krass-optik"],
+      "countries": ["DE"],
+      "category": "optics"
+    },
+    {
+      "key": "myhammer",
+      "name": { "en": "MyHammer", "ru": "MyHammer" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/myhammer.png",
+      "mcc": [7299, 1520],
+      "website": "https://www.my-hammer.de",
+      "aliases": ["My Hammer", "MyHammer.de", "My-Hammer"],
+      "countries": ["DE", "AT"],
+      "category": "services"
     }
   ]
 }

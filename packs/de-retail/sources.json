@@ -214,5 +214,47 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "christ": {
+    "source": "https://shop-cdn-prd.christ.de/_ui/christ-favicon/apple-touch-icon-180x180.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "fielmann": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/ff/9d/b7ff9d3a-d6da-cab7-ebe6-1a3ab8facf59/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "apollo-optik": {
+    "source": "https://gv-brxm.imgix.net/binaries/_ht_1701700352137/content/gallery/de-apollo/logos/de-apollo-logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mister-spex": {
+    "source": "https://d26hhearhq0yio.cloudfront.net/content/misterspex/logos/msx-logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "krass-optik": {
+    "source": "https://www.krass-optik.com/cdn/shop/files/Krass-Logo_RGB_rot_ohne_Claim.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "myhammer": {
+    "source": "https://www.my-hammer.de/logos/MyHammer/dark.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

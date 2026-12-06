@@ -1,0 +1,83 @@
+{
+  "id": "ru-services",
+  "version": 1,
+  "type": "payees",
+  "name": {
+    "en": "Home Services",
+    "ru": "Бытовые услуги"
+  },
+  "payees": [
+    {
+      "key": "qlean",
+      "name": { "en": "Qlean", "ru": "Qlean" },
+      "logo": "https://catalog.kazna.app/packs/ru-services/logos/qlean.png",
+      "mcc": [7349, 7299],
+      "website": "https://qlean.ru",
+      "aliases": ["Qlean.ru", "Клин.ру", "KLIN.RU"]
+    },
+    {
+      "key": "diana-dryclean",
+      "name": { "en": "Diana Dry Cleaning", "ru": "Диана" },
+      "logo": "https://catalog.kazna.app/packs/ru-services/logos/diana-dryclean.png",
+      "mcc": [7216, 7211],
+      "website": "https://dryclean.ru",
+      "aliases": ["Химчистка Диана", "Диана химчистка", "Объединение Диана"]
+    },
+    {
+      "key": "lotos-dryclean",
+      "name": { "en": "Lotos Dry Cleaning", "ru": "Лотос" },
+      "logo": "https://catalog.kazna.app/packs/ru-services/logos/lotos-dryclean.png",
+      "mcc": [7216, 7211],
+      "website": "https://lotos-team.ru",
+      "aliases": ["Химчистка Лотос", "Лотос химчистка"]
+    },
+    {
+      "key": "pedant",
+      "name": { "en": "Pedant.ru", "ru": "Pedant.ru" },
+      "logo": "https://catalog.kazna.app/packs/ru-services/logos/pedant.png",
+      "mcc": [7622, 7379, 7631],
+      "website": "https://pedant.ru",
+      "aliases": ["Педант", "Педант.ру", "Pedant"]
+    },
+    {
+      "key": "gruzovichkof",
+      "name": { "en": "GruzovichkoF", "ru": "Грузовичкоф" },
+      "logo": "https://catalog.kazna.app/packs/ru-services/logos/gruzovichkof.png",
+      "mcc": [4214, 7299],
+      "website": "https://gruzovichkof.ru",
+      "aliases": ["Грузовичков"]
+    },
+    {
+      "key": "gazelkin",
+      "name": { "en": "Gazelkin", "ru": "Газелькин" },
+      "logo": "https://catalog.kazna.app/packs/ru-services/logos/gazelkin.png",
+      "mcc": [4214],
+      "website": "https://gazelkin.ru",
+      "aliases": ["Газелькин Групп"]
+    },
+    {
+      "key": "yandex-ispolniteli",
+      "name": { "en": "Yandex Ispolniteli", "ru": "Яндекс Исполнители" },
+      "logo": "https://catalog.kazna.app/packs/ru-services/logos/yandex-ispolniteli.png",
+      "mcc": [7299, 7349],
+      "website": "https://uslugi.yandex.ru",
+      "aliases": ["Яндекс Услуги", "Yandex Uslugi", "Yandex Services"]
+    },
+    {
+      "key": "airo",
+      "name": { "en": "Airo", "ru": "Airo" },
+      "logo": "https://catalog.kazna.app/packs/ru-services/logos/airo.png",
+      "mcc": [7216, 7349],
+      "website": "https://airo.ru",
+      "aliases": ["Айро", "Airo.ru"]
+    },
+    {
+      "key": "lavanderia",
+      "name": { "en": "Lavanderia", "ru": "Лавандерия" },
+      "logo": "https://catalog.kazna.app/packs/ru-services/logos/lavanderia.png",
+      "mcc": [7216, 7211],
+      "website": "https://www.lavanderya.ru",
+      "aliases": ["Лавандерия химчистка"]
+    }
+  ]
+}

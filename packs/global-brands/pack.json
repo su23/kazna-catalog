@@ -1,6 +1,6 @@
 {
   "id": "global-brands",
-  "version": 4,
+  "version": 5,
   "type": "payees",
   "name": {
     "en": "Global Brands",
@@ -321,6 +321,96 @@
       "aliases": ["Bloom and Wild", "Bloom&Wild", "BloomandWild"],
       "countries": ["GB", "IE", "DE", "AT"],
       "category": "gifts"
+    },
+    {
+      "key": "tous",
+      "name": { "en": "TOUS", "ru": "TOUS" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/tous.png",
+      "mcc": [5944],
+      "website": "https://www.tous.com",
+      "aliases": ["Tous Joyería", "Tous Jewelry", "tous.com"],
+      "countries": ["ES", "MX", "US", "CO", "PT", "FR", "PE", "CL"],
+      "category": "jewelry"
+    },
+    {
+      "key": "tiffany",
+      "name": { "en": "Tiffany & Co.", "ru": "Tiffany & Co." },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/tiffany.png",
+      "mcc": [5944],
+      "website": "https://www.tiffany.com",
+      "aliases": ["Tiffany", "Tiffany and Co", "Tiffany & Co", "Тиффани"],
+      "countries": ["US", "GB", "FR", "DE", "IT", "JP", "CN", "AE", "ES"],
+      "category": "jewelry"
+    },
+    {
+      "key": "cartier",
+      "name": { "en": "Cartier", "ru": "Cartier" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/cartier.png",
+      "mcc": [5944],
+      "website": "https://www.cartier.com",
+      "aliases": ["Картье", "Cartier Boutique"],
+      "countries": ["FR", "US", "GB", "DE", "IT", "ES", "CH", "JP", "CN", "AE"],
+      "category": "jewelry"
+    },
+    {
+      "key": "swatch",
+      "name": { "en": "Swatch", "ru": "Swatch" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/swatch.png",
+      "mcc": [5944],
+      "website": "https://www.swatch.com",
+      "aliases": ["Свотч", "Swatch Store", "swatch.com"],
+      "countries": ["CH", "US", "GB", "DE", "FR", "ES", "IT", "AE", "TR", "CN"],
+      "category": "jewelry"
+    },
+    {
+      "key": "thomas-sabo",
+      "name": { "en": "Thomas Sabo", "ru": "Thomas Sabo" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/thomas-sabo.png",
+      "mcc": [5944],
+      "website": "https://www.thomassabo.com",
+      "aliases": ["Томас Сабо", "thomassabo.com"],
+      "countries": ["DE", "AT", "GB", "FR", "ES", "US", "AE"],
+      "category": "jewelry"
+    },
+    {
+      "key": "specsavers",
+      "name": { "en": "Specsavers", "ru": "Specsavers" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/specsavers.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.specsavers.co.uk",
+      "aliases": ["specsavers opticians", "spec savers"],
+      "countries": ["GB", "IE", "NL", "NO", "SE", "DK", "FI", "ES", "AU", "NZ", "CA"],
+      "category": "optics"
+    },
+    {
+      "key": "taskrabbit",
+      "name": { "en": "Taskrabbit", "ru": "Taskrabbit" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/taskrabbit.png",
+      "mcc": [7299],
+      "website": "https://www.taskrabbit.com",
+      "aliases": ["Task Rabbit"],
+      "countries": ["US", "CA", "GB", "FR", "DE", "ES", "IT", "PT"],
+      "category": "services"
+    },
+    {
+      "key": "helpling",
+      "name": { "en": "Helpling", "ru": "Helpling" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/helpling.png",
+      "mcc": [7349, 7299],
+      "website": "https://www.helpling.de",
+      "aliases": ["Helpling.de", "Helpling.fr"],
+      "countries": ["DE", "FR", "CH", "SG"],
+      "category": "services"
+    },
+    {
+      "key": "5asec",
+      "name": { "en": "5àsec", "ru": "5àsec" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/5asec.png",
+      "mcc": [7216, 7211],
+      "website": "https://www.5asec.com",
+      "aliases": ["5asec", "5 a sec", "5 à sec", "Pressing 5àsec", "Tintorería 5àsec"],
+      "countries": ["FR", "ES", "PT", "CH", "LU", "GR", "HU", "RO", "RS", "GE", "AE", "SA", "EG", "BR", "AR", "CL"],
+      "category": "services"
     }
   ]
 }

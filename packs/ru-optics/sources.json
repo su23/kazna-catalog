@@ -1,0 +1,65 @@
+{
+  "schastlivyy-vzglyad": {
+    "source": "https://happylook.ru/apple-touch-icon.png?v=3",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "eyekraft": {
+    "source": "https://eyekraft.ru/favicon.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ochkarik": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/aa/b2/45aab2e0-39de-8e5c-8b69-24ba533181e9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "optic-city": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/f7/ba/16f7ba99-eae4-c988-61ed-a776613b423e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lensmaster": {
+    "source": "https://www.lensmaster.ru/local/templates/main/images/logo/lensmaster/logo2024.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "optimist-optika": {
+    "source": "https://optimistoptica.ru/bitrix/images/favicons/apple-touch-icon-180x180.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "optika-favorit": {
+    "source": "https://www.optika-favorit.ru/local/templates/2026/images/logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ochkov-net": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/9a/e9/7e/9ae97e1f-7a53-e60b-0661-5f1789dd495c/AppIcon-0-1x_U007emarketing-0-9-0-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "netoptika": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/42/cb/b842cb27-2b22-e01a-4c6e-2894e99da647/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}

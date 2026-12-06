@@ -1,6 +1,6 @@
 {
   "id": "tr-retail",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Turkey: Shops & Services",
@@ -132,6 +132,16 @@
       "logo": "https://catalog.kazna.app/packs/tr-retail/logos/bitaksi.png",
       "mcc": [4121],
       "website": "https://www.bitaksi.com"
+    },
+    {
+      "key": "atasay",
+      "name": { "en": "Atasay", "ru": "Atasay" },
+      "logo": "https://catalog.kazna.app/packs/tr-retail/logos/atasay.png",
+      "mcc": [5944],
+      "website": "https://www.atasay.com",
+      "aliases": ["Atasay Kuyumculuk", "Atasay Mücevher", "atasay.com"],
+      "countries": ["TR", "AE", "IQ"],
+      "category": "jewelry"
     }
   ]
 }

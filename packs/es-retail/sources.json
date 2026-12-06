@@ -131,5 +131,40 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "aristocrazy": {
+    "source": "https://www.aristocrazy.com/cdn/shop/files/new-logo-black-svg.svg?v=1757412732",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "multiopticas": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo-multiopticas.svg (PNG render 960px)",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "opticalia": {
+    "source": "https://d1g24otydi80tq.cloudfront.net/static/icons/logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "federopticos": {
+    "source": "https://www.federopticos.com/wp-content/themes/federopticos/assets/img/logo-federopticos-negro.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "habitissimo": {
+    "source": "https://www.habitissimo.es/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

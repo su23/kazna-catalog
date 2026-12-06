@@ -1,0 +1,83 @@
+{
+  "id": "ru-optics",
+  "version": 1,
+  "type": "payees",
+  "name": {
+    "en": "Optics",
+    "ru": "Оптика"
+  },
+  "payees": [
+    {
+      "key": "schastlivyy-vzglyad",
+      "name": { "en": "Schastlivy Vzglyad", "ru": "Счастливый взгляд" },
+      "logo": "https://catalog.kazna.app/packs/ru-optics/logos/schastlivyy-vzglyad.png",
+      "mcc": [8043, 5999],
+      "website": "https://happylook.ru",
+      "aliases": ["счастливый взгляд оптика", "happylook", "happy look", "хэппи лук"]
+    },
+    {
+      "key": "eyekraft",
+      "name": { "en": "Eyekraft", "ru": "Айкрафт" },
+      "logo": "https://catalog.kazna.app/packs/ru-optics/logos/eyekraft.png",
+      "mcc": [8043, 5999],
+      "website": "https://eyekraft.ru",
+      "aliases": ["айкрафт оптика", "айкрафт прайм", "aykraft"]
+    },
+    {
+      "key": "ochkarik",
+      "name": { "en": "Ochkarik", "ru": "Очкарик" },
+      "logo": "https://catalog.kazna.app/packs/ru-optics/logos/ochkarik.png",
+      "mcc": [8043, 5999],
+      "website": "https://ochkarik.ru",
+      "aliases": ["очкарик оптика", "ochkarik.ru", "оптик-вижн"]
+    },
+    {
+      "key": "optic-city",
+      "name": { "en": "Optic City", "ru": "Оптик Сити" },
+      "logo": "https://catalog.kazna.app/packs/ru-optics/logos/optic-city.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.optic-city.ru",
+      "aliases": ["optic-city", "оптиксити"]
+    },
+    {
+      "key": "lensmaster",
+      "name": { "en": "Linzmaster", "ru": "Линзмастер" },
+      "logo": "https://catalog.kazna.app/packs/ru-optics/logos/lensmaster.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.lensmaster.ru",
+      "aliases": ["lensmaster", "линз мастер", "линзмастер оптика"]
+    },
+    {
+      "key": "optimist-optika",
+      "name": { "en": "Optimist Optika", "ru": "Оптимист Оптика" },
+      "logo": "https://catalog.kazna.app/packs/ru-optics/logos/optimist-optika.png",
+      "mcc": [8043, 5999],
+      "website": "https://optimistoptica.ru",
+      "aliases": ["optimist optica", "optimistoptica"]
+    },
+    {
+      "key": "optika-favorit",
+      "name": { "en": "Optika Favorit", "ru": "Оптика Фаворит" },
+      "logo": "https://catalog.kazna.app/packs/ru-optics/logos/optika-favorit.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.optika-favorit.ru",
+      "aliases": ["фаворит оптика"]
+    },
+    {
+      "key": "ochkov-net",
+      "name": { "en": "Ochkov.net", "ru": "Очков.нет" },
+      "logo": "https://catalog.kazna.app/packs/ru-optics/logos/ochkov-net.png",
+      "mcc": [5999, 8043],
+      "website": "https://www.ochkov.net",
+      "aliases": ["очков нет", "очковнет", "ochkov net", "очков.net"]
+    },
+    {
+      "key": "netoptika",
+      "name": { "en": "NetOptika", "ru": "НетОптика" },
+      "logo": "https://catalog.kazna.app/packs/ru-optics/logos/netoptika.png",
+      "mcc": [5999, 8043],
+      "website": "https://www.netoptika.ru",
+      "aliases": ["net optika", "netoptika.ru"]
+    }
+  ]
+}
