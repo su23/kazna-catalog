@@ -1,0 +1,91 @@
+{
+  "id": "ru-jewelry",
+  "version": 1,
+  "type": "payees",
+  "name": {
+    "en": "Jewellery & Watches",
+    "ru": "Ювелирные украшения и часы"
+  },
+  "payees": [
+    {
+      "key": "sokolov",
+      "name": { "en": "SOKOLOV", "ru": "SOKOLOV" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/sokolov.png",
+      "mcc": [5944],
+      "website": "https://sokolov.ru",
+      "aliases": ["Соколов", "Sokolov.ru"]
+    },
+    {
+      "key": "585-zolotoy",
+      "name": { "en": "585 Zolotoy", "ru": "585 Золотой" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/585-zolotoy.png",
+      "mcc": [5944, 6012],
+      "website": "https://www.585zolotoy.ru",
+      "aliases": ["585*Золотой", "Золотой 585", "585zolotoy"]
+    },
+    {
+      "key": "585gold",
+      "name": { "en": "585GOLD", "ru": "585GOLD" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/585gold.png",
+      "mcc": [5944],
+      "website": "https://zoloto585.ru",
+      "aliases": ["585 GOLD", "zoloto585"]
+    },
+    {
+      "key": "sunlight",
+      "name": { "en": "SUNLIGHT", "ru": "SUNLIGHT" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/sunlight.png",
+      "mcc": [5944],
+      "website": "https://sunlight.net",
+      "aliases": ["Санлайт", "Sunlight.net", "Санлайт ювелир"]
+    },
+    {
+      "key": "adamas",
+      "name": { "en": "ADAMAS", "ru": "ADAMAS" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/adamas.png",
+      "mcc": [5944],
+      "website": "https://adamas.ru",
+      "aliases": ["Адамас", "Adamas.ru"]
+    },
+    {
+      "key": "miuz",
+      "name": { "en": "MIUZ Diamonds", "ru": "MIUZ Diamonds" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/miuz.png",
+      "mcc": [5944],
+      "website": "https://miuz.ru",
+      "aliases": ["Московский ювелирный завод", "МЮЗ", "MIUZ", "Moscow Jewelry Factory", "Мьюз"]
+    },
+    {
+      "key": "almaz-holding",
+      "name": { "en": "Almaz Holding", "ru": "Алмаз Холдинг" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/almaz-holding.png",
+      "mcc": [5944],
+      "website": "https://almazholding.ru",
+      "aliases": ["Алмаз-Холдинг", "Almaz-Holding", "almazholding"]
+    },
+    {
+      "key": "linii-lyubvi",
+      "name": { "en": "Lines of Love", "ru": "Линии Любви" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/linii-lyubvi.png",
+      "mcc": [5944],
+      "website": "https://liniilubvi.ru",
+      "aliases": ["Linii Lyubvi", "Linii Lubvi", "liniilubvi"]
+    },
+    {
+      "key": "alltime",
+      "name": { "en": "AllTime", "ru": "AllTime" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/alltime.png",
+      "mcc": [5944],
+      "website": "https://www.alltime.ru",
+      "aliases": ["AllTime.ru", "Олл Тайм", "Оллтайм"]
+    },
+    {
+      "key": "bestwatch",
+      "name": { "en": "Bestwatch", "ru": "Bestwatch" },
+      "logo": "https://catalog.kazna.app/packs/ru-jewelry/logos/bestwatch.png",
+      "mcc": [5944],
+      "website": "https://www.bestwatch.ru",
+      "aliases": ["BestWatch.ru", "Бествотч", "Бест Вотч"]
+    }
+  ]
+}

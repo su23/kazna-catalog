@@ -1,6 +1,6 @@
 {
   "id": "es-retail",
-  "version": 5,
+  "version": 6,
   "type": "payees",
   "name": {
     "en": "Spain: Shops & Services",
@@ -149,6 +149,56 @@
       "aliases": ["The Colvin Co", "Colvin Flores", "Колвин"],
       "countries": ["ES", "IT", "PT"],
       "category": "gifts"
+    },
+    {
+      "key": "aristocrazy",
+      "name": { "en": "Aristocrazy", "ru": "Aristocrazy" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/aristocrazy.png",
+      "mcc": [5944],
+      "website": "https://www.aristocrazy.com",
+      "aliases": ["Aristocrazy Joyas", "aristocrazy.com"],
+      "countries": ["ES"],
+      "category": "jewelry"
+    },
+    {
+      "key": "multiopticas",
+      "name": { "en": "Multiópticas", "ru": "Multiópticas" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/multiopticas.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.multiopticas.com",
+      "aliases": ["multiopticas", "multi opticas"],
+      "countries": ["ES"],
+      "category": "optics"
+    },
+    {
+      "key": "opticalia",
+      "name": { "en": "Opticalia", "ru": "Opticalia" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/opticalia.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.opticalia.com",
+      "aliases": ["opticalia.com"],
+      "countries": ["ES", "PT"],
+      "category": "optics"
+    },
+    {
+      "key": "federopticos",
+      "name": { "en": "Federópticos", "ru": "Federópticos" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/federopticos.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.federopticos.com",
+      "aliases": ["federopticos", "feder opticos"],
+      "countries": ["ES"],
+      "category": "optics"
+    },
+    {
+      "key": "habitissimo",
+      "name": { "en": "Habitissimo", "ru": "Habitissimo" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/habitissimo.png",
+      "mcc": [7299, 1520],
+      "website": "https://www.habitissimo.es",
+      "aliases": ["habitissimo.es"],
+      "countries": ["ES"],
+      "category": "services"
     }
   ]
 }

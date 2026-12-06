@@ -1,0 +1,72 @@
+{
+  "sokolov": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/3b/9b/7b3b9ba9-8cb4-85a2-1a34-26f5a1e08f4c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "585-zolotoy": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/9d/ec/d49dec08-e35b-24ce-f709-62feb42948ee/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "585gold": {
+    "source": "https://zoloto585.ru/_nuxt/logo.CW2vRAYq.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sunlight": {
+    "source": "https://g0.sunlight.net/static/sl-front-ui/public/_nuxt/app-logo.BfaqOie5.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "adamas": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/9f/7c/a69f7ced-7cad-136d-42e3-6eb634f9495a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "miuz": {
+    "source": "https://miuz.ru/_nuxt/logo.GWqscKtU.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "almaz-holding": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/34/ab/a634aba2-5721-3ced-ecb9-39b1ccba4523/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "linii-lyubvi": {
+    "source": "https://liniilubvi.ru/_nuxt/logo.BU9dtgjx.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "alltime": {
+    "source": "https://static.alltime.ru/alltime/svg/logo.svg?1",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bestwatch": {
+    "source": "https://www.bestwatch.ru/apple-touch-icon.png?v=c82e4900",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  }
+}

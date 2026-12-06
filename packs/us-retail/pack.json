@@ -1,6 +1,6 @@
 {
   "id": "us-retail",
-  "version": 5,
+  "version": 6,
   "type": "payees",
   "name": {
     "en": "USA: Shops & Services",
@@ -331,6 +331,165 @@
       "aliases": ["Spencer Gifts", "Spencers", "Spencers Online", "SpencersOnline"],
       "countries": ["US"],
       "category": "gifts"
+    },
+    {
+      "key": "kay",
+      "name": { "en": "Kay Jewelers", "ru": "Kay Jewelers" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/kay.png",
+      "mcc": [5944],
+      "website": "https://www.kay.com",
+      "aliases": ["Kay", "Kay.com"],
+      "countries": ["US"],
+      "category": "jewelry"
+    },
+    {
+      "key": "zales",
+      "name": { "en": "Zales", "ru": "Zales" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/zales.png",
+      "mcc": [5944],
+      "website": "https://www.zales.com",
+      "aliases": ["Zales Jewelers", "Zale", "Zales.com"],
+      "countries": ["US"],
+      "category": "jewelry"
+    },
+    {
+      "key": "jared",
+      "name": { "en": "Jared", "ru": "Jared" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/jared.png",
+      "mcc": [5944],
+      "website": "https://www.jared.com",
+      "aliases": ["Jared The Galleria of Jewelry", "Jared Jewelers", "Jared.com"],
+      "countries": ["US"],
+      "category": "jewelry"
+    },
+    {
+      "key": "blue-nile",
+      "name": { "en": "Blue Nile", "ru": "Blue Nile" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/blue-nile.png",
+      "mcc": [5944, 5964],
+      "website": "https://www.bluenile.com",
+      "aliases": ["BlueNile", "Blue Nile Jewelry", "bluenile.com"],
+      "countries": ["US"],
+      "category": "jewelry"
+    },
+    {
+      "key": "lenscrafters",
+      "name": { "en": "LensCrafters", "ru": "LensCrafters" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/lenscrafters.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.lenscrafters.com",
+      "aliases": ["lens crafters", "lenscrafters.com", "ленскрафтерс"],
+      "countries": ["US", "CA", "PR"],
+      "category": "optics"
+    },
+    {
+      "key": "warby-parker",
+      "name": { "en": "Warby Parker", "ru": "Warby Parker" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/warby-parker.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.warbyparker.com",
+      "aliases": ["warbyparker", "warby"],
+      "countries": ["US", "CA"],
+      "category": "optics"
+    },
+    {
+      "key": "pearle-vision",
+      "name": { "en": "Pearle Vision", "ru": "Pearle Vision" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/pearle-vision.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.pearlevision.com",
+      "aliases": ["pearle", "pearlevision"],
+      "countries": ["US", "CA", "PR"],
+      "category": "optics"
+    },
+    {
+      "key": "visionworks",
+      "name": { "en": "Visionworks", "ru": "Visionworks" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/visionworks.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.visionworks.com",
+      "aliases": ["vision works"],
+      "countries": ["US"],
+      "category": "optics"
+    },
+    {
+      "key": "americas-best",
+      "name": { "en": "America's Best", "ru": "America's Best" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/americas-best.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.americasbest.com",
+      "aliases": ["americas best", "america's best contacts & eyeglasses", "americas best contacts and eyeglasses", "americasbest"],
+      "countries": ["US"],
+      "category": "optics"
+    },
+    {
+      "key": "1-800-contacts",
+      "name": { "en": "1-800 Contacts", "ru": "1-800 Contacts" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/1-800-contacts.png",
+      "mcc": [5999, 8043],
+      "website": "https://www.1800contacts.com",
+      "aliases": ["1800contacts", "1 800 contacts", "1-800contacts", "1800 contacts"],
+      "countries": ["US"],
+      "category": "optics"
+    },
+    {
+      "key": "angi",
+      "name": { "en": "Angi", "ru": "Angi" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/angi.png",
+      "mcc": [7299, 1520],
+      "website": "https://www.angi.com",
+      "aliases": ["Angie's List", "Angies List", "HomeAdvisor", "Angi Services"],
+      "countries": ["US"],
+      "category": "services"
+    },
+    {
+      "key": "thumbtack",
+      "name": { "en": "Thumbtack", "ru": "Thumbtack" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/thumbtack.png",
+      "mcc": [7299],
+      "website": "https://www.thumbtack.com",
+      "countries": ["US"],
+      "category": "services"
+    },
+    {
+      "key": "u-haul",
+      "name": { "en": "U-Haul", "ru": "U-Haul" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/u-haul.png",
+      "mcc": [7513, 4225, 7299],
+      "website": "https://www.uhaul.com",
+      "aliases": ["UHaul", "U Haul"],
+      "countries": ["US", "CA"],
+      "category": "services"
+    },
+    {
+      "key": "two-men-and-a-truck",
+      "name": { "en": "Two Men and a Truck", "ru": "Two Men and a Truck" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/two-men-and-a-truck.png",
+      "mcc": [4214],
+      "website": "https://twomenandatruck.com",
+      "aliases": ["Two Men & a Truck", "TMT Movers"],
+      "countries": ["US", "CA"],
+      "category": "services"
+    },
+    {
+      "key": "tide-cleaners",
+      "name": { "en": "Tide Cleaners", "ru": "Tide Cleaners" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/tide-cleaners.png",
+      "mcc": [7216, 7211],
+      "website": "https://www.tidecleaners.com",
+      "aliases": ["Tide Dry Cleaners", "Tide Services"],
+      "countries": ["US"],
+      "category": "services"
+    },
+    {
+      "key": "handy",
+      "name": { "en": "Handy", "ru": "Handy" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/handy.png",
+      "mcc": [7349, 7299],
+      "website": "https://www.handy.com",
+      "aliases": ["Handy.com", "Handybook"],
+      "countries": ["US", "CA"],
+      "category": "services"
     }
   ]
 }

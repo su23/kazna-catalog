@@ -273,5 +273,117 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "kay": {
+    "source": "https://images-aka.kay.com/ico/kay-logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "zales": {
+    "source": "https://images-aka.zales.com/ico/zales-logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "jared": {
+    "source": "https://images-aka.jared.com/ico/jared-logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "blue-nile": {
+    "source": "https://ecommo--ion.bluenile.com/bn-main/logo.6b793.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lenscrafters": {
+    "source": "https://www.lenscrafters.com/ (inline SVG #new-main-logo, read from web.archive.org snapshot 2026-10-23)",
+    "kind": "brand site logo (Wayback Machine copy)",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "warby-parker": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/da/87/c9da87a4-7db5-ca3b-3bec-bca85066a56f/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "pearle-vision": {
+    "source": "https://www.pearlevision.com/images/navigation/logo.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "visionworks": {
+    "source": "https://www.visionworks.com/on/demandware.static/Sites-siteUS-Site/-/default/dwb3933c3d/images/favicons/vw-favicon-250x250.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "americas-best": {
+    "source": "https://www.americasbest.com/media_15add3c83098ab1d216e492fd21783c9f4029f62c.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "1-800-contacts": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/d6/a3/64d6a3da-e8f6-ae95-3082-18b0665b4a78/appIconProd26-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "angi": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/5c/95/cf5c95db-86f9-034f-a28d-0125cb572f11/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "thumbtack": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/30/62/d9306216-6f36-ca4a-1201-df1c9cf0e613/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "u-haul": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/86/86/6a8686f1-9546-e53a-2037-a11e05fffd6d/app-icon-panel-logo-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "two-men-and-a-truck": {
+    "source": "https://twomenandatruck.com/themes/custom/tmt_theme/img/icons/icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "tide-cleaners": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/aa/1a/2eaa1a1d-0bf6-6cb4-3006-2a4e83b116ac/AppIcon-0-0-1x_U007ephone-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "handy": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/a3/97/caa39722-3791-d235-d237-f2fa43591d3b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

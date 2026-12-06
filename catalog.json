@@ -137,7 +137,7 @@
     {
       "id": "global-brands",
       "type": "payees",
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "Global Brands",
         "ru": "Мировые бренды"
@@ -147,7 +147,7 @@
         "ru": "Мировые потребительские бренды — Амазон, Эппл, Гугл, Нетфликс, Макдоналдс, ИКЕА и другие"
       },
       "tags": ["global", "retail", "tech", "food"],
-      "entity_count": 38,
+      "entity_count": 47,
       "pack_url": "https://catalog.kazna.app/packs/global-brands/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/global-brands/logos/amazon.png",
@@ -618,6 +618,28 @@
       ]
     },
     {
+      "id": "ru-jewelry",
+      "type": "payees",
+      "version": 1,
+      "name": {
+        "en": "Jewellery & Watches",
+        "ru": "Ювелирные украшения и часы"
+      },
+      "description": {
+        "en": "Jewellery chains and watch shops in Russia — SOKOLOV, 585 Zolotoy, 585GOLD, SUNLIGHT and 6 more",
+        "ru": "Ювелирные сети и магазины часов — SOKOLOV, 585 Золотой, 585GOLD, SUNLIGHT и ещё 6"
+      },
+      "tags": ["russia", "jewelry", "retail"],
+      "entity_count": 10,
+      "pack_url": "https://catalog.kazna.app/packs/ru-jewelry/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/ru-jewelry/logos/sokolov.png",
+        "https://catalog.kazna.app/packs/ru-jewelry/logos/585-zolotoy.png",
+        "https://catalog.kazna.app/packs/ru-jewelry/logos/585gold.png",
+        "https://catalog.kazna.app/packs/ru-jewelry/logos/sunlight.png"
+      ]
+    },
+    {
       "id": "ru-beauty",
       "type": "payees",
       "version": 1,
@@ -681,6 +703,28 @@
         "https://catalog.kazna.app/packs/ru-health/logos/gemotest.png",
         "https://catalog.kazna.app/packs/ru-health/logos/helix.png",
         "https://catalog.kazna.app/packs/ru-health/logos/medsi.png"
+      ]
+    },
+    {
+      "id": "ru-optics",
+      "type": "payees",
+      "version": 1,
+      "name": {
+        "en": "Optics",
+        "ru": "Оптика"
+      },
+      "description": {
+        "en": "Optician chains and contact-lens shops in Russia — Schastlivy Vzglyad, Eyekraft, Ochkarik, Optic City and 5 more",
+        "ru": "Салоны оптики и магазины контактных линз — Счастливый взгляд, Айкрафт, Очкарик, Оптик Сити и ещё 5"
+      },
+      "tags": ["russia", "optics", "health"],
+      "entity_count": 9,
+      "pack_url": "https://catalog.kazna.app/packs/ru-optics/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/ru-optics/logos/schastlivyy-vzglyad.png",
+        "https://catalog.kazna.app/packs/ru-optics/logos/eyekraft.png",
+        "https://catalog.kazna.app/packs/ru-optics/logos/ochkarik.png",
+        "https://catalog.kazna.app/packs/ru-optics/logos/optic-city.png"
       ]
     },
     {
@@ -1105,17 +1149,17 @@
     {
       "id": "tr-retail",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Turkey: Shops & Services",
         "ru": "Турция: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, delivery, telecoms, fuel and transport in Turkey — Migros, BİM, A101, ŞOK and 14 more",
-        "ru": "Магазины, доставка, связь, заправки и транспорт Турции — Мигрос, БИМ, A101, ШОК и ещё 14"
+        "en": "Shops, delivery, telecoms, fuel and transport in Turkey — Migros, BİM, A101, ŞOK and 15 more",
+        "ru": "Магазины, доставка, связь, заправки и транспорт Турции — Мигрос, БИМ, A101, ШОК и ещё 15"
       },
       "tags": ["turkey", "retail", "telecom"],
-      "entity_count": 18,
+      "entity_count": 19,
       "pack_url": "https://catalog.kazna.app/packs/tr-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/tr-retail/logos/migros-tr.png",
@@ -1433,6 +1477,28 @@
       ]
     },
     {
+      "id": "ru-services",
+      "type": "payees",
+      "version": 1,
+      "name": {
+        "en": "Home Services",
+        "ru": "Бытовые услуги"
+      },
+      "description": {
+        "en": "Cleaning, dry cleaning, repairs and movers in Russia — Qlean, Diana Dry Cleaning, Lotos Dry Cleaning, Pedant.ru and 5 more",
+        "ru": "Уборка, химчистки, ремонт и грузоперевозки — Qlean, Диана, Лотос, Pedant.ru и ещё 5"
+      },
+      "tags": ["russia", "services"],
+      "entity_count": 9,
+      "pack_url": "https://catalog.kazna.app/packs/ru-services/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/ru-services/logos/qlean.png",
+        "https://catalog.kazna.app/packs/ru-services/logos/diana-dryclean.png",
+        "https://catalog.kazna.app/packs/ru-services/logos/lotos-dryclean.png",
+        "https://catalog.kazna.app/packs/ru-services/logos/pedant.png"
+      ]
+    },
+    {
       "id": "antivirus",
       "type": "payees",
       "version": 1,
@@ -1677,17 +1743,17 @@
     {
       "id": "us-retail",
       "type": "payees",
-      "version": 5,
+      "version": 6,
       "name": {
         "en": "USA: Shops & Services",
         "ru": "США: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, pharmacies, food, fuel, telecoms, insurance, post and flowers in the USA — Walmart, Target, Costco, Kroger and 34 more",
-        "ru": "Магазины, аптеки, еда, заправки, связь, страхование, почта и цветы США — Walmart, Target, Costco, Kroger и ещё 34"
+        "en": "Shops, pharmacies, food, fuel, telecoms, insurance, post and flowers in the USA — Walmart, Target, Costco, Kroger and 50 more",
+        "ru": "Магазины, аптеки, еда, заправки, связь, страхование, почта и цветы США — Walmart, Target, Costco, Kroger и ещё 50"
       },
       "tags": ["usa", "retail", "telecom"],
-      "entity_count": 38,
+      "entity_count": 54,
       "pack_url": "https://catalog.kazna.app/packs/us-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/us-retail/logos/walmart.png",
@@ -1699,17 +1765,17 @@
     {
       "id": "gb-retail",
       "type": "payees",
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "UK: Shops & Services",
         "ru": "Великобритания: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 28 more",
-        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 28"
+        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 39 more",
+        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 39"
       },
       "tags": ["uk", "retail", "telecom"],
-      "entity_count": 32,
+      "entity_count": 43,
       "pack_url": "https://catalog.kazna.app/packs/gb-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/gb-retail/logos/tesco.png",
@@ -1721,17 +1787,17 @@
     {
       "id": "de-retail",
       "type": "payees",
-      "version": 5,
+      "version": 6,
       "name": {
         "en": "Germany: Shops & Services",
         "ru": "Германия: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, drugstores, transport, fuel, telecoms, parcels and flowers in Germany — Rewe, Edeka, Lidl, Aldi Süd and 26 more",
-        "ru": "Магазины, дрогерии, транспорт, заправки, связь, посылки и цветы Германии — Rewe, Edeka, Lidl, Aldi Süd и ещё 26"
+        "en": "Shops, drugstores, transport, fuel, telecoms, parcels and flowers in Germany — Rewe, Edeka, Lidl, Aldi Süd and 32 more",
+        "ru": "Магазины, дрогерии, транспорт, заправки, связь, посылки и цветы Германии — Rewe, Edeka, Lidl, Aldi Süd и ещё 32"
       },
       "tags": ["germany", "retail", "telecom"],
-      "entity_count": 30,
+      "entity_count": 36,
       "pack_url": "https://catalog.kazna.app/packs/de-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/de-retail/logos/rewe.png",
@@ -1743,17 +1809,17 @@
     {
       "id": "fr-retail",
       "type": "payees",
-      "version": 5,
+      "version": 6,
       "name": {
         "en": "France: Shops & Services",
         "ru": "Франция: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, electronics, transport, fuel, telecoms, post and flowers in France — E.Leclerc, Carrefour, Intermarché, Auchan and 24 more",
-        "ru": "Магазины, электроника, транспорт, заправки, связь, почта и цветы Франции — E.Leclerc, Карфур, Intermarché, Ашан и ещё 24"
+        "en": "Shops, electronics, transport, fuel, telecoms, post and flowers in France — E.Leclerc, Carrefour, Intermarché, Auchan and 35 more",
+        "ru": "Магазины, электроника, транспорт, заправки, связь, почта и цветы Франции — E.Leclerc, Карфур, Intermarché, Ашан и ещё 35"
       },
       "tags": ["france", "retail", "telecom"],
-      "entity_count": 28,
+      "entity_count": 39,
       "pack_url": "https://catalog.kazna.app/packs/fr-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/fr-retail/logos/leclerc.png",
@@ -1765,17 +1831,17 @@
     {
       "id": "es-retail",
       "type": "payees",
-      "version": 5,
+      "version": 6,
       "name": {
         "en": "Spain: Shops & Services",
         "ru": "Испания: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, transport, fuel, telecoms, food, post and flowers in Spain — Mercadona, Carrefour, Dia, Alcampo and 14 more",
-        "ru": "Магазины, транспорт, заправки, связь, еда, почта и цветы Испании — Mercadona, Карфур, Dia, Alcampo и ещё 14"
+        "en": "Shops, transport, fuel, telecoms, food, post and flowers in Spain — Mercadona, Carrefour, Dia, Alcampo and 19 more",
+        "ru": "Магазины, транспорт, заправки, связь, еда, почта и цветы Испании — Mercadona, Карфур, Dia, Alcampo и ещё 19"
       },
       "tags": ["spain", "retail", "telecom"],
-      "entity_count": 18,
+      "entity_count": 23,
       "pack_url": "https://catalog.kazna.app/packs/es-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/es-retail/logos/mercadona.png",

@@ -130,5 +130,12 @@
     "licence": "Trademark",
     "fetched": "2026-10-09",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "atasay": {
+    "source": "https://29d9a0f8.cdn.akinoncloud.com/static_omnishop/atasay446/img/logo-desktop.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

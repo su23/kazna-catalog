@@ -1,6 +1,6 @@
 {
   "id": "fr-retail",
-  "version": 5,
+  "version": 6,
   "type": "payees",
   "name": {
     "en": "France: Shops & Services",
@@ -235,6 +235,115 @@
       "aliases": ["Bergamotte.fr"],
       "countries": ["FR"],
       "category": "gifts"
+    },
+    {
+      "key": "histoire-dor",
+      "name": { "en": "Histoire d'Or", "ru": "Histoire d'Or" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/histoire-dor.png",
+      "mcc": [5944],
+      "website": "https://www.histoiredor.com",
+      "aliases": ["Histoire dOr", "Histoire d Or", "histoiredor.com"],
+      "countries": ["FR"],
+      "category": "jewelry"
+    },
+    {
+      "key": "julien-dorcel",
+      "name": { "en": "Julien d'Orcel", "ru": "Julien d'Orcel" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/julien-dorcel.png",
+      "mcc": [5944],
+      "website": "https://www.juliendorcel.com",
+      "aliases": ["Julien dOrcel", "Julien d Orcel", "juliendorcel.com"],
+      "countries": ["FR"],
+      "category": "jewelry"
+    },
+    {
+      "key": "agatha",
+      "name": { "en": "Agatha Paris", "ru": "Agatha Paris" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/agatha.png",
+      "mcc": [5944],
+      "website": "https://www.agatha.fr",
+      "aliases": ["Agatha", "agatha.fr"],
+      "countries": ["FR"],
+      "category": "jewelry"
+    },
+    {
+      "key": "afflelou",
+      "name": { "en": "Alain Afflelou", "ru": "Alain Afflelou" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/afflelou.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.afflelou.com",
+      "aliases": ["afflelou", "alain afflelou opticien"],
+      "countries": ["FR", "ES", "BE", "CH", "PT", "LU"],
+      "category": "optics"
+    },
+    {
+      "key": "optic-2000",
+      "name": { "en": "Optic 2000", "ru": "Optic 2000" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/optic-2000.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.optic2000.com",
+      "aliases": ["optic2000", "optic 2000 opticien"],
+      "countries": ["FR", "CH"],
+      "category": "optics"
+    },
+    {
+      "key": "krys",
+      "name": { "en": "Krys", "ru": "Krys" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/krys.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.krys.com",
+      "aliases": ["krys opticien", "krys.com"],
+      "countries": ["FR"],
+      "category": "optics"
+    },
+    {
+      "key": "grand-optical",
+      "name": { "en": "GrandOptical", "ru": "GrandOptical" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/grand-optical.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.grandoptical.com",
+      "aliases": ["grand optical", "grandoptical.com"],
+      "countries": ["FR"],
+      "category": "optics"
+    },
+    {
+      "key": "generale-optique",
+      "name": { "en": "Générale d'Optique", "ru": "Générale d'Optique" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/generale-optique.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.generale-optique.com",
+      "aliases": ["generale d'optique", "generale optique", "générale optique"],
+      "countries": ["FR"],
+      "category": "optics"
+    },
+    {
+      "key": "atol",
+      "name": { "en": "Atol", "ru": "Atol" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/atol.png",
+      "mcc": [8043, 5999],
+      "website": "https://www.atol.fr",
+      "aliases": ["atol les opticiens", "atol mon opticien", "opticiens atol"],
+      "countries": ["FR"],
+      "category": "optics"
+    },
+    {
+      "key": "wecasa",
+      "name": { "en": "Wecasa", "ru": "Wecasa" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/wecasa.png",
+      "mcc": [7349, 7299, 7230],
+      "website": "https://www.wecasa.fr",
+      "countries": ["FR", "GB"],
+      "category": "services"
+    },
+    {
+      "key": "yoojo",
+      "name": { "en": "Yoojo", "ru": "Yoojo" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/yoojo.png",
+      "mcc": [7299, 7349],
+      "website": "https://yoojo.fr",
+      "aliases": ["Yoojo.fr"],
+      "countries": ["FR"],
+      "category": "services"
     }
   ]
 }

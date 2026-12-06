@@ -1,0 +1,65 @@
+{
+  "qlean": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/ca/83/9eca83e2-4f5b-cf80-1733-e4c44a0e0b0a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "diana-dryclean": {
+    "source": "https://dryclean.ru/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lotos-dryclean": {
+    "source": "https://lotos-team.ru/templates/assets/imgs/logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "pedant": {
+    "source": "https://pedant.ru/images/logotype/desktop.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "gruzovichkof": {
+    "source": "https://gruzovichkof.ru/favicon/favicon.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "gazelkin": {
+    "source": "https://gazelkin.ru/shared-header/84174d78c4ae0924f88266af589dd2c2e8c9dfb4/assets/shared-brand/logo-icon.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "yandex-ispolniteli": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/4f/ca/d94fcaae-c492-2b1d-6aa9-26f1807c5837/ClientsAppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "airo": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/7b/45/bf7b4545-a874-22c0-2260-75749d3ec588/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "lavanderia": {
+    "source": "https://www.lavanderya.ru/local/templates/lavanderia/images/logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}
