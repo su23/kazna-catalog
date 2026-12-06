@@ -1,6 +1,6 @@
 {
   "id": "us-retail",
-  "version": 4,
+  "version": 5,
   "type": "payees",
   "name": {
     "en": "USA: Shops & Services",
@@ -231,6 +231,106 @@
       "aliases": ["US Postal Service", "United States Postal Service", "US Post"],
       "countries": ["US"],
       "category": "parcels"
+    },
+    {
+      "key": "1-800-flowers",
+      "name": { "en": "1-800-Flowers", "ru": "1-800-Flowers" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/1-800-flowers.png",
+      "mcc": [5992, 5193, 5969],
+      "website": "https://www.1800flowers.com",
+      "aliases": ["1800Flowers", "1800 Flowers", "1-800-Flowers.com", "1800flowers.com"],
+      "countries": ["US"],
+      "category": "gifts"
+    },
+    {
+      "key": "ftd",
+      "name": { "en": "FTD", "ru": "FTD" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/ftd.png",
+      "mcc": [5992, 5193],
+      "website": "https://www.ftd.com",
+      "aliases": ["FTD.com", "FTD Flowers", "Florists Transworld Delivery", "FTD Florist"],
+      "countries": ["US"],
+      "category": "gifts"
+    },
+    {
+      "key": "teleflora",
+      "name": { "en": "Teleflora", "ru": "Teleflora" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/teleflora.png",
+      "mcc": [5992, 5193],
+      "website": "https://www.teleflora.com",
+      "aliases": ["Teleflora.com"],
+      "countries": ["US"],
+      "category": "gifts"
+    },
+    {
+      "key": "proflowers",
+      "name": { "en": "ProFlowers", "ru": "ProFlowers" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/proflowers.png",
+      "mcc": [5992, 5193],
+      "website": "https://www.proflowers.com",
+      "aliases": ["Pro Flowers", "ProFlowers.com"],
+      "countries": ["US"],
+      "category": "gifts"
+    },
+    {
+      "key": "the-bouqs",
+      "name": { "en": "The Bouqs Co.", "ru": "The Bouqs Co." },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/the-bouqs.png",
+      "mcc": [5992, 5193],
+      "website": "https://bouqs.com",
+      "aliases": ["Bouqs", "The Bouqs", "Bouqs.com", "Bouqs Co"],
+      "countries": ["US"],
+      "category": "gifts"
+    },
+    {
+      "key": "edible-arrangements",
+      "name": { "en": "Edible Arrangements", "ru": "Edible Arrangements" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/edible-arrangements.png",
+      "mcc": [5992, 5441, 5947],
+      "website": "https://www.edible.com",
+      "aliases": ["Edible", "Edible.com", "EdibleArrangements"],
+      "countries": ["US"],
+      "category": "gifts"
+    },
+    {
+      "key": "hallmark",
+      "name": { "en": "Hallmark", "ru": "Hallmark" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/hallmark.png",
+      "mcc": [5947, 5943],
+      "website": "https://www.hallmark.com",
+      "aliases": ["Hallmark Gold Crown", "Hallmark Store", "Hallmark Cards"],
+      "countries": ["US"],
+      "category": "gifts"
+    },
+    {
+      "key": "harry-and-david",
+      "name": { "en": "Harry & David", "ru": "Harry & David" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/harry-and-david.png",
+      "mcc": [5947, 5499, 5969],
+      "website": "https://www.harryanddavid.com",
+      "aliases": ["Harry and David", "HarryandDavid", "Harry & David Stores"],
+      "countries": ["US"],
+      "category": "gifts"
+    },
+    {
+      "key": "sharis-berries",
+      "name": { "en": "Shari's Berries", "ru": "Shari's Berries" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/sharis-berries.png",
+      "mcc": [5992, 5441, 5969],
+      "website": "https://www.berries.com",
+      "aliases": ["Sharis Berries", "Berries.com", "Shari s Berries"],
+      "countries": ["US"],
+      "category": "gifts"
+    },
+    {
+      "key": "spencers",
+      "name": { "en": "Spencer's", "ru": "Spencer's" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/spencers.png",
+      "mcc": [5947, 5699],
+      "website": "https://www.spencersonline.com",
+      "aliases": ["Spencer Gifts", "Spencers", "Spencers Online", "SpencersOnline"],
+      "countries": ["US"],
+      "category": "gifts"
     }
   ]
 }

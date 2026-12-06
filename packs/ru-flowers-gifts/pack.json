@@ -1,0 +1,91 @@
+{
+  "id": "ru-flowers-gifts",
+  "version": 1,
+  "type": "payees",
+  "name": {
+    "en": "Flowers & Gifts",
+    "ru": "Цветы и подарки"
+  },
+  "payees": [
+    {
+      "key": "flowwow",
+      "name": { "en": "Flowwow", "ru": "Flowwow" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/flowwow.png",
+      "mcc": [5992, 5947, 5399],
+      "website": "https://flowwow.com",
+      "aliases": ["Флаувау", "Флаувоу", "Flowwow.com"]
+    },
+    {
+      "key": "yandex-tsvety",
+      "name": { "en": "Yandex Flowers", "ru": "Яндекс Цветы" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/yandex-tsvety.png",
+      "mcc": [5992, 5399],
+      "website": "https://flowers.yandex.ru",
+      "aliases": ["Яндекс.Цветы", "Yandex Tsvety"]
+    },
+    {
+      "key": "florist-ru",
+      "name": { "en": "Florist.ru", "ru": "Флорист.ру" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/florist-ru.png",
+      "mcc": [5992],
+      "website": "https://www.florist.ru",
+      "aliases": ["Флорист ру", "Florist"]
+    },
+    {
+      "key": "flor2u",
+      "name": { "en": "Flor2U", "ru": "Flor2U" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/flor2u.png",
+      "mcc": [5992],
+      "website": "https://flor2u.ru",
+      "aliases": ["Flor2U.ru", "Флор2ю", "Флор ту ю", "Flor2you"]
+    },
+    {
+      "key": "azalianow",
+      "name": { "en": "AzaliaNow", "ru": "AzaliaNow" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/azalianow.png",
+      "mcc": [5992],
+      "website": "https://azalianow.ru",
+      "aliases": ["Азалия Нау", "AzaliaNow.ru", "Azalia Now"]
+    },
+    {
+      "key": "russkiy-buket",
+      "name": { "en": "Russky Buket", "ru": "Русский Букет" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/russkiy-buket.png",
+      "mcc": [5992],
+      "website": "https://rus-buket.ru",
+      "aliases": ["Russkiy Buket", "Rus-buket", "Rus Buket"]
+    },
+    {
+      "key": "cvetov",
+      "name": { "en": "Tsvetov.ru", "ru": "Цветов.ру" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/cvetov.png",
+      "mcc": [5992],
+      "website": "https://cvetov.com",
+      "aliases": ["Цветов ру", "Cvetov.com", "Cvetov", "Tsvetov"]
+    },
+    {
+      "key": "giftery",
+      "name": { "en": "Giftery", "ru": "Giftery" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/giftery.png",
+      "mcc": [5947, 5999],
+      "website": "https://www.giftery.ru",
+      "aliases": ["Гифтери", "Giftery.ru"]
+    },
+    {
+      "key": "xpresent",
+      "name": { "en": "Xpresent", "ru": "Xpresent" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/xpresent.png",
+      "mcc": [5947, 7999],
+      "website": "https://xpresent.ru",
+      "aliases": ["Икспрезент", "XPresent.ru", "Экспрезент"]
+    },
+    {
+      "key": "mosigra",
+      "name": { "en": "Mosigra", "ru": "Мосигра" },
+      "logo": "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/mosigra.png",
+      "mcc": [5945, 5947],
+      "website": "https://www.mosigra.ru",
+      "aliases": ["Мосигра.ру"]
+    }
+  ]
+}

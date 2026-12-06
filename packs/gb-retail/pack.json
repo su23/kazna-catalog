@@ -1,6 +1,6 @@
 {
   "id": "gb-retail",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "UK: Shops & Services",
@@ -164,6 +164,116 @@
       "website": "https://www.evri.com",
       "countries": ["GB"],
       "category": "parcels"
+    },
+    {
+      "key": "moonpig",
+      "name": { "en": "Moonpig", "ru": "Moonpig" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/moonpig.png",
+      "mcc": [5947, 5943, 5992],
+      "website": "https://www.moonpig.com",
+      "aliases": ["Moonpig.com", "Moon Pig"],
+      "countries": ["GB", "IE"],
+      "category": "gifts"
+    },
+    {
+      "key": "funky-pigeon",
+      "name": { "en": "Funky Pigeon", "ru": "Funky Pigeon" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/funky-pigeon.png",
+      "mcc": [5947, 5943],
+      "website": "https://www.funkypigeon.com",
+      "aliases": ["FunkyPigeon", "Funkypigeon.com"],
+      "countries": ["GB"],
+      "category": "gifts"
+    },
+    {
+      "key": "card-factory",
+      "name": { "en": "Card Factory", "ru": "Card Factory" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/card-factory.png",
+      "mcc": [5947, 5943],
+      "website": "https://www.cardfactory.co.uk",
+      "aliases": ["cardfactory", "Card Factory UK", "Cardfactory.co.uk"],
+      "countries": ["GB", "IE"],
+      "category": "gifts"
+    },
+    {
+      "key": "clintons",
+      "name": { "en": "Clintons", "ru": "Clintons" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/clintons.png",
+      "mcc": [5947, 5943],
+      "website": "https://www.clintonscards.co.uk",
+      "aliases": ["Clinton Cards", "Clintons Cards", "ClintonsCards"],
+      "countries": ["GB"],
+      "category": "gifts"
+    },
+    {
+      "key": "serenata-flowers",
+      "name": { "en": "Serenata Flowers", "ru": "Serenata Flowers" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/serenata-flowers.png",
+      "mcc": [5992, 5193],
+      "website": "https://www.serenataflowers.com",
+      "aliases": ["SerenataFlowers", "Serenata Flowers UK"],
+      "countries": ["GB"],
+      "category": "gifts"
+    },
+    {
+      "key": "prestige-flowers",
+      "name": { "en": "Prestige Flowers", "ru": "Prestige Flowers" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/prestige-flowers.png",
+      "mcc": [5992, 5193],
+      "website": "https://www.prestigeflowers.co.uk",
+      "aliases": ["PrestigeFlowers", "Prestige Flowers UK"],
+      "countries": ["GB"],
+      "category": "gifts"
+    },
+    {
+      "key": "red-letter-days",
+      "name": { "en": "Red Letter Days", "ru": "Red Letter Days" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/red-letter-days.png",
+      "mcc": [5947, 7999],
+      "website": "https://www.redletterdays.co.uk",
+      "aliases": ["RedLetterDays", "Red Letter Day", "Red Letter Days Ltd"],
+      "countries": ["GB"],
+      "category": "gifts"
+    },
+    {
+      "key": "buyagift",
+      "name": { "en": "Buyagift", "ru": "Buyagift" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/buyagift.png",
+      "mcc": [5947, 7999],
+      "website": "https://www.buyagift.co.uk",
+      "aliases": ["Buy a Gift", "BuyAGift.co.uk", "Buyagift.com"],
+      "countries": ["GB"],
+      "category": "gifts"
+    },
+    {
+      "key": "virgin-experience-days",
+      "name": { "en": "Virgin Experience Days", "ru": "Virgin Experience Days" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/virgin-experience-days.png",
+      "mcc": [5947, 7999],
+      "website": "https://www.virginexperiencedays.co.uk",
+      "aliases": ["Virgin Experiences", "VirginExperienceDays", "Virgin Experience Day"],
+      "countries": ["GB"],
+      "category": "gifts"
+    },
+    {
+      "key": "notonthehighstreet",
+      "name": { "en": "Notonthehighstreet", "ru": "Notonthehighstreet" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/notonthehighstreet.png",
+      "mcc": [5947, 5969],
+      "website": "https://www.notonthehighstreet.com",
+      "aliases": ["NOTHS", "Not On The High Street", "notonthehighstreet.com", "Not On The High St"],
+      "countries": ["GB"],
+      "category": "gifts"
+    },
+    {
+      "key": "thortful",
+      "name": { "en": "thortful", "ru": "thortful" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/thortful.png",
+      "mcc": [5947, 5943],
+      "website": "https://www.thortful.com",
+      "aliases": ["thortful.com"],
+      "countries": ["GB"],
+      "category": "gifts"
     }
   ]
 }

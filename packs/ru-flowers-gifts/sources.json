@@ -1,0 +1,72 @@
+{
+  "flowwow": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/2b/4d/ff2b4df7-deb5-529f-427a-096aa0745028/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "yandex-tsvety": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/9e/83/6e9e838a-d310-d859-3c7a-f98a6e1f8350/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "florist-ru": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/28/b3/8c28b308-d93c-ac4e-ab1d-6df46ec114d7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "flor2u": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/43/b8/9543b88e-3c18-a016-09e8-3daf6b501b13/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "azalianow": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/eb/b7/e6ebb72a-619e-cbe5-aa2e-74c93e3c8fd2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "russkiy-buket": {
+    "source": "https://rus-buket.ru/images/logo-ru.svg?v=2",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "the flower symbol cut from the symbol+wordmark lockup, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "cvetov": {
+    "source": "https://cvetov.com/android-chrome-512x512.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "giftery": {
+    "source": "https://www.giftery.ru/img/catalog/logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "xpresent": {
+    "source": "https://xpresent.ru/application/client/theme/xpresent/img/logo_mini.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mosigra": {
+    "source": "https://www.mosigra.ru/assets/img/mosigra/mosigra-logo.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}

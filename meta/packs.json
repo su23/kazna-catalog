@@ -44,6 +44,7 @@
   "ru-home-improvement": { "rank": 290, "countries": ["RU"], "category": "home" },
   "ru-furniture":        { "rank": 300, "countries": ["RU"], "category": "home" },
   "ru-kids-pets":        { "rank": 310, "countries": ["RU"], "category": "kids-pets" },
+  "ru-flowers-gifts":    { "rank": 315, "countries": ["RU"], "category": "gifts" },
   "ru-leisure":          { "rank": 320, "countries": ["RU"], "category": "leisure" },
   "ru-education":        { "rank": 330, "countries": ["RU"], "category": "education" },
   "ru-books":            { "rank": 340, "countries": ["RU"], "category": "books" },

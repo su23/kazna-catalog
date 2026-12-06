@@ -1,6 +1,6 @@
 {
   "id": "de-retail",
-  "version": 4,
+  "version": 5,
   "type": "payees",
   "name": {
     "en": "Germany: Shops & Services",
@@ -179,6 +179,76 @@
       "aliases": ["Hermes Paket", "myHermes", "Hermes Germany"],
       "countries": ["DE"],
       "category": "parcels"
+    },
+    {
+      "key": "fleurop",
+      "name": { "en": "Fleurop", "ru": "Fleurop" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/fleurop.png",
+      "mcc": [5992],
+      "website": "https://www.fleurop.de",
+      "aliases": ["Fleurop-Interflora", "Fleurop Interflora", "Флероп"],
+      "countries": ["DE", "AT", "CH"],
+      "category": "gifts"
+    },
+    {
+      "key": "blume2000",
+      "name": { "en": "Blume2000", "ru": "Blume2000" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/blume2000.png",
+      "mcc": [5992],
+      "website": "https://www.blume2000.de",
+      "aliases": ["Blume 2000", "Блюме 2000"],
+      "countries": ["DE", "AT"],
+      "category": "gifts"
+    },
+    {
+      "key": "blumen-risse",
+      "name": { "en": "Blumen Risse", "ru": "Blumen Risse" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/blumen-risse.png",
+      "mcc": [5992, 5261],
+      "website": "https://www.blumen-risse.de",
+      "aliases": ["Blumenrisse", "Risse Blumen"],
+      "countries": ["DE"],
+      "category": "gifts"
+    },
+    {
+      "key": "jochen-schweizer",
+      "name": { "en": "Jochen Schweizer", "ru": "Jochen Schweizer" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/jochen-schweizer.png",
+      "mcc": [5947, 7999],
+      "website": "https://www.jochen-schweizer.de",
+      "aliases": ["Jochen-Schweizer", "JochenSchweizer", "Йохен Швайцер"],
+      "countries": ["DE", "AT", "CH"],
+      "category": "gifts"
+    },
+    {
+      "key": "mydays",
+      "name": { "en": "mydays", "ru": "mydays" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/mydays.png",
+      "mcc": [5947, 7999],
+      "website": "https://www.mydays.de",
+      "aliases": ["my days", "Майдейс"],
+      "countries": ["DE", "AT", "CH"],
+      "category": "gifts"
+    },
+    {
+      "key": "nanu-nana",
+      "name": { "en": "Nanu-Nana", "ru": "Nanu-Nana" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/nanu-nana.png",
+      "mcc": [5947],
+      "website": "https://www.nanu-nana.de",
+      "aliases": ["Nanu Nana", "NanuNana", "Нану-Нана"],
+      "countries": ["DE", "AT"],
+      "category": "gifts"
+    },
+    {
+      "key": "wunschgutschein",
+      "name": { "en": "Wunschgutschein", "ru": "Wunschgutschein" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/wunschgutschein.png",
+      "mcc": [5947, 5999],
+      "website": "https://www.wunschgutschein.de",
+      "aliases": ["Wunsch-Gutschein", "Wunsch Gutschein"],
+      "countries": ["DE", "AT"],
+      "category": "gifts"
     }
   ]
 }

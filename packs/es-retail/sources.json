@@ -124,5 +124,12 @@
     "licence": "Public domain; trademark",
     "fetched": "2026-12-06",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "colvin": {
+    "source": "https://www.thecolvinco.com/cdn/shop/files/favicon_colvin.png?v=1764665016",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

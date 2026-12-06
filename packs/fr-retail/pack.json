@@ -1,6 +1,6 @@
 {
   "id": "fr-retail",
-  "version": 4,
+  "version": 5,
   "type": "payees",
   "name": {
     "en": "France: Shops & Services",
@@ -175,6 +175,66 @@
       "aliases": ["Хронопост"],
       "countries": ["FR"],
       "category": "parcels"
+    },
+    {
+      "key": "aquarelle",
+      "name": { "en": "Aquarelle", "ru": "Aquarelle" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/aquarelle.png",
+      "mcc": [5992],
+      "website": "https://www.aquarelle.com",
+      "aliases": ["Aquarelle.com"],
+      "countries": ["FR", "BE", "DE", "ES", "IT", "NL", "GB"],
+      "category": "gifts"
+    },
+    {
+      "key": "monceau-fleurs",
+      "name": { "en": "Monceau Fleurs", "ru": "Monceau Fleurs" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/monceau-fleurs.png",
+      "mcc": [5992],
+      "website": "https://www.monceaufleurs.com",
+      "aliases": ["Monceau", "Монсо Флёр"],
+      "countries": ["FR", "BE"],
+      "category": "gifts"
+    },
+    {
+      "key": "au-nom-de-la-rose",
+      "name": { "en": "Au Nom de la Rose", "ru": "Au Nom de la Rose" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/au-nom-de-la-rose.png",
+      "mcc": [5992],
+      "website": "https://www.aunomdelarose.fr",
+      "aliases": ["ANDLR"],
+      "countries": ["FR", "BE"],
+      "category": "gifts"
+    },
+    {
+      "key": "florajet",
+      "name": { "en": "Florajet", "ru": "Florajet" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/florajet.png",
+      "mcc": [5992],
+      "website": "https://www.florajet.com",
+      "aliases": ["Flora Jet", "Флораджет"],
+      "countries": ["FR"],
+      "category": "gifts"
+    },
+    {
+      "key": "nature-et-decouvertes",
+      "name": { "en": "Nature & Découvertes", "ru": "Nature & Découvertes" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/nature-et-decouvertes.png",
+      "mcc": [5947, 5999],
+      "website": "https://www.natureetdecouvertes.com",
+      "aliases": ["Nature et Decouvertes", "Nature et Découvertes", "Nature & Decouvertes", "N&D"],
+      "countries": ["FR", "BE", "CH"],
+      "category": "gifts"
+    },
+    {
+      "key": "bergamotte",
+      "name": { "en": "Bergamotte", "ru": "Bergamotte" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/bergamotte.png",
+      "mcc": [5992],
+      "website": "https://www.bergamotte.fr",
+      "aliases": ["Bergamotte.fr"],
+      "countries": ["FR"],
+      "category": "gifts"
     }
   ]
 }

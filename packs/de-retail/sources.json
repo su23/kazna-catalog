@@ -165,5 +165,54 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "fleurop": {
+    "source": "https://commons.wikimedia.org/wiki/File:FLEUROP_LOGO_2019.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "blume2000": {
+    "source": "https://commons.wikimedia.org/wiki/File:BLUME2000_Logo_2024_Neu.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "blumen-risse": {
+    "source": "https://www.blumen-risse.de/_assets/8ef72a7987f428fcf85ad50c5d88812f/Images/Favicons/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "jochen-schweizer": {
+    "source": "https://www.jochen-schweizer.de/assets/JS/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "mydays": {
+    "source": "https://www.mydays.de/assets/MD/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "nanu-nana": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nanu-Nana_Logo_03.2022.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "wunschgutschein": {
+    "source": "https://www.wunschgutschein.de/cdn/shop/files/WGS_Bubble_0e1b60c1-dd69-4b3d-ba3a-ddbae2d2b363.png?v=1760592135",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }
