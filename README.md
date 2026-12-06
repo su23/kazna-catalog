@@ -262,7 +262,7 @@ banks.json also has `reserve`, `regions` and `country_names` from `meta/regions.
 
 **Logos.** `h` is the first 16 hex digits of HMAC-SHA256 with the key `kazna-logo-v1` over the PNG's bytes. The app has the same function, and it drops a logo whose bytes don't match. build.py copies each logo to `index/v2/logos/{h}.png`. A fixed logo gets a new hash, so a new URL: the CDN ignores query strings and caches for 10 minutes, so a URL must change whenever its bytes do. These copies are never edited or deleted, only added, because an older index or a snapshot bundled in an app may still point at them. build.py fails when a copy committed at `--base` is gone, even one nothing references any more.
 
-**Size budgets:** banks.json at most 120 KB raw or 30 KB gzipped, and brands.json at most 320 KB raw or 70 KB gzipped. build.py warns at 80%.
+**Size budgets:** banks.json at most 120 KB raw or 30 KB gzipped, and brands.json at most 450 KB raw or 100 KB gzipped. build.py warns at 80%.
 
 ## Checks
 
