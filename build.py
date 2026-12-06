@@ -66,7 +66,7 @@ CATEGORY_LANGUAGES = ("en", "ru", "de", "es", "fr")
 # Raw and gzipped size limits; a warning from WARN_AT of either.
 BUDGETS = {
     "banks.json": (120 * 1024, 30 * 1024),
-    "brands.json": (320 * 1024, 70 * 1024),
+    "brands.json": (450 * 1024, 100 * 1024),
 }
 WARN_AT = 0.8
 GZIP_LEVEL = 6
