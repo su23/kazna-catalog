@@ -152,5 +152,47 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "aquarelle": {
+    "source": "https://i.aquarelle.com/01/images/favicon/letterA/favicon_red-180x180.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "monceau-fleurs": {
+    "source": "https://www.monceaufleurs.com/Assets/266383/Theme/Project/Monceau/fonts/icomoon.svg (glyph \"logo\" U+E906, as used by the site header)",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "au-nom-de-la-rose": {
+    "source": "https://www.aunomdelarose.fr/ (inline SVG in the header .logo-ctn)",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "florajet": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/04/dc/4d04dc7b-f9fa-90af-206a-9c27759af849/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "nature-et-decouvertes": {
+    "source": "https://www.natureetdecouvertes.com/fstrz/r/s/cache.natureetdecouvertes.com/wwwStaticContent/static/img/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bergamotte": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Bergamotte.jpg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

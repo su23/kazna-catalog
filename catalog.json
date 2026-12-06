@@ -137,7 +137,7 @@
     {
       "id": "global-brands",
       "type": "payees",
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "Global Brands",
         "ru": "Мировые бренды"
@@ -147,7 +147,7 @@
         "ru": "Мировые потребительские бренды — Амазон, Эппл, Гугл, Нетфликс, Макдоналдс, ИКЕА и другие"
       },
       "tags": ["global", "retail", "tech", "food"],
-      "entity_count": 32,
+      "entity_count": 38,
       "pack_url": "https://catalog.kazna.app/packs/global-brands/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/global-brands/logos/amazon.png",
@@ -725,6 +725,28 @@
         "https://catalog.kazna.app/packs/ru-kids-pets/logos/zoozavr.png",
         "https://catalog.kazna.app/packs/ru-kids-pets/logos/chetyre-lapy.png",
         "https://catalog.kazna.app/packs/ru-kids-pets/logos/bethowen.png"
+      ]
+    },
+    {
+      "id": "ru-flowers-gifts",
+      "type": "payees",
+      "version": 1,
+      "name": {
+        "en": "Flowers & Gifts",
+        "ru": "Цветы и подарки"
+      },
+      "description": {
+        "en": "Flower delivery, gift certificates and gift shops in Russia — Flowwow, Yandex Flowers, Florist.ru, Flor2U and 6 more",
+        "ru": "Доставка цветов, подарочные сертификаты и магазины подарков — Flowwow, Яндекс Цветы, Флорист.ру, Flor2U и ещё 6"
+      },
+      "tags": ["russia", "flowers", "gifts", "retail"],
+      "entity_count": 10,
+      "pack_url": "https://catalog.kazna.app/packs/ru-flowers-gifts/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/flowwow.png",
+        "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/yandex-tsvety.png",
+        "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/florist-ru.png",
+        "https://catalog.kazna.app/packs/ru-flowers-gifts/logos/flor2u.png"
       ]
     },
     {
@@ -1655,17 +1677,17 @@
     {
       "id": "us-retail",
       "type": "payees",
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "USA: Shops & Services",
         "ru": "США: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, pharmacies, food, fuel, telecoms, insurance and post in the USA — Walmart, Target, Costco, Kroger and 24 more",
-        "ru": "Магазины, аптеки, еда, заправки, связь, страхование и почта США — Walmart, Target, Costco, Kroger и ещё 24"
+        "en": "Shops, pharmacies, food, fuel, telecoms, insurance, post and flowers in the USA — Walmart, Target, Costco, Kroger and 34 more",
+        "ru": "Магазины, аптеки, еда, заправки, связь, страхование, почта и цветы США — Walmart, Target, Costco, Kroger и ещё 34"
       },
       "tags": ["usa", "retail", "telecom"],
-      "entity_count": 28,
+      "entity_count": 38,
       "pack_url": "https://catalog.kazna.app/packs/us-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/us-retail/logos/walmart.png",
@@ -1677,17 +1699,17 @@
     {
       "id": "gb-retail",
       "type": "payees",
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "UK: Shops & Services",
         "ru": "Великобритания: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, pharmacies, food, transport, telecoms, insurance and post in the UK — Tesco, Sainsbury's, Asda, Morrisons and 17 more",
-        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование и почта Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 17"
+        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 28 more",
+        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 28"
       },
       "tags": ["uk", "retail", "telecom"],
-      "entity_count": 21,
+      "entity_count": 32,
       "pack_url": "https://catalog.kazna.app/packs/gb-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/gb-retail/logos/tesco.png",
@@ -1699,17 +1721,17 @@
     {
       "id": "de-retail",
       "type": "payees",
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "Germany: Shops & Services",
         "ru": "Германия: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, drugstores, transport, fuel, telecoms and parcels in Germany — Rewe, Edeka, Lidl, Aldi Süd and 19 more",
-        "ru": "Магазины, дрогерии, транспорт, заправки, связь и посылки Германии — Rewe, Edeka, Lidl, Aldi Süd и ещё 19"
+        "en": "Shops, drugstores, transport, fuel, telecoms, parcels and flowers in Germany — Rewe, Edeka, Lidl, Aldi Süd and 26 more",
+        "ru": "Магазины, дрогерии, транспорт, заправки, связь, посылки и цветы Германии — Rewe, Edeka, Lidl, Aldi Süd и ещё 26"
       },
       "tags": ["germany", "retail", "telecom"],
-      "entity_count": 23,
+      "entity_count": 30,
       "pack_url": "https://catalog.kazna.app/packs/de-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/de-retail/logos/rewe.png",
@@ -1721,17 +1743,17 @@
     {
       "id": "fr-retail",
       "type": "payees",
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "France: Shops & Services",
         "ru": "Франция: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, electronics, transport, fuel, telecoms and post in France — E.Leclerc, Carrefour, Intermarché, Auchan and 18 more",
-        "ru": "Магазины, электроника, транспорт, заправки, связь и почта Франции — E.Leclerc, Карфур, Intermarché, Ашан и ещё 18"
+        "en": "Shops, electronics, transport, fuel, telecoms, post and flowers in France — E.Leclerc, Carrefour, Intermarché, Auchan and 24 more",
+        "ru": "Магазины, электроника, транспорт, заправки, связь, почта и цветы Франции — E.Leclerc, Карфур, Intermarché, Ашан и ещё 24"
       },
       "tags": ["france", "retail", "telecom"],
-      "entity_count": 22,
+      "entity_count": 28,
       "pack_url": "https://catalog.kazna.app/packs/fr-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/fr-retail/logos/leclerc.png",
@@ -1743,17 +1765,17 @@
     {
       "id": "es-retail",
       "type": "payees",
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "Spain: Shops & Services",
         "ru": "Испания: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, transport, fuel, telecoms, food and post in Spain — Mercadona, Carrefour, Dia, Alcampo and 13 more",
-        "ru": "Магазины, транспорт, заправки, связь, еда и почта Испании — Mercadona, Карфур, Dia, Alcampo и ещё 13"
+        "en": "Shops, transport, fuel, telecoms, food, post and flowers in Spain — Mercadona, Carrefour, Dia, Alcampo and 14 more",
+        "ru": "Магазины, транспорт, заправки, связь, еда, почта и цветы Испании — Mercadona, Карфур, Dia, Alcampo и ещё 14"
       },
       "tags": ["spain", "retail", "telecom"],
-      "entity_count": 17,
+      "entity_count": 18,
       "pack_url": "https://catalog.kazna.app/packs/es-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/es-retail/logos/mercadona.png",

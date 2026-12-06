@@ -75,5 +75,47 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "interflora": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/bc/ba/48bcba11-e1fa-29cd-a1f8-1d7389bab87b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "smartbox": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/4a/54/a44a5497-413f-d908-c43b-e6f6d35cd23d/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "wonderbox": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/0f/13/d90f13f9-3f77-b1f7-8d41-d222028ed67b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "floraqueen": {
+    "source": "https://www.floraqueen.de/cdn/shop/files/floraqueen-logo_1_360x.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "euroflorist": {
+    "source": "https://commons.wikimedia.org/wiki/File:Euroflorist_logo.jpg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bloom-and-wild": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/5b/31/ba5b310f-21aa-cb16-0e70-0ae844dd4037/AppIcon_B_U0026W-0-0-1x_U007emarketing-0-8-0-0-sRGB-GLES2_U002c0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

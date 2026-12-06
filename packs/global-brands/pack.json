@@ -1,6 +1,6 @@
 {
   "id": "global-brands",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Global Brands",
@@ -261,6 +261,66 @@
       "aliases": ["Paczkomaty", "Paczkomat InPost"],
       "countries": ["PL", "GB", "FR", "IT", "ES", "PT", "BE", "NL", "LU"],
       "category": "parcels"
+    },
+    {
+      "key": "interflora",
+      "name": { "en": "Interflora", "ru": "Interflora" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/interflora.png",
+      "mcc": [5992],
+      "website": "https://www.interflora.fr",
+      "aliases": ["Интерфлора", "Interflora.fr", "Interflora.es"],
+      "countries": ["FR", "ES", "PT", "IT", "GB", "IE"],
+      "category": "gifts"
+    },
+    {
+      "key": "smartbox",
+      "name": { "en": "Smartbox", "ru": "Smartbox" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/smartbox.png",
+      "mcc": [5947, 7999],
+      "website": "https://www.smartbox.com",
+      "aliases": ["Smart Box", "Смартбокс"],
+      "countries": ["FR", "ES", "IT", "BE", "IE", "PT", "NL", "CH", "DE", "AT"],
+      "category": "gifts"
+    },
+    {
+      "key": "wonderbox",
+      "name": { "en": "Wonderbox", "ru": "Wonderbox" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/wonderbox.png",
+      "mcc": [5947, 7999],
+      "website": "https://www.wonderbox.fr",
+      "aliases": ["Wonder Box", "Вондербокс"],
+      "countries": ["FR", "ES", "IT", "BE", "NL", "CH", "PT", "DK"],
+      "category": "gifts"
+    },
+    {
+      "key": "floraqueen",
+      "name": { "en": "FloraQueen", "ru": "FloraQueen" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/floraqueen.png",
+      "mcc": [5992],
+      "website": "https://www.floraqueen.com",
+      "aliases": ["Flora Queen"],
+      "countries": ["ES", "DE", "FR", "IT", "GB", "NL", "PT"],
+      "category": "gifts"
+    },
+    {
+      "key": "euroflorist",
+      "name": { "en": "Euroflorist", "ru": "Euroflorist" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/euroflorist.png",
+      "mcc": [5992],
+      "website": "https://www.euroflorist.com",
+      "aliases": ["Евро Флорист"],
+      "countries": ["SE", "NO", "DK", "DE", "NL", "BE", "AT", "PL"],
+      "category": "gifts"
+    },
+    {
+      "key": "bloom-and-wild",
+      "name": { "en": "Bloom & Wild", "ru": "Bloom & Wild" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/bloom-and-wild.png",
+      "mcc": [5992],
+      "website": "https://www.bloomandwild.com",
+      "aliases": ["Bloom and Wild", "Bloom&Wild", "BloomandWild"],
+      "countries": ["GB", "IE", "DE", "AT"],
+      "category": "gifts"
     }
   ]
 }

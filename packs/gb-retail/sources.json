@@ -149,5 +149,82 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "moonpig": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/da/2c/1eda2c7d-29eb-9f9d-53a0-fd4460fbf680/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "funky-pigeon": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/82/ee/5982ee8b-cac0-b39f-575f-4f995b62469c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "card-factory": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9f/0f/27/9f0f277f-3db3-83ba-d0a2-340b44e6386a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "clintons": {
+    "source": "https://www.clintonscards.co.uk/wp-content/uploads/2025/07/site-icon-300x300.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "serenata-flowers": {
+    "source": "https://www.serenataflowers.com/images/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "prestige-flowers": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/0d/20/0f0d209d-a8d7-139e-2222-7fe5f3b3d125/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "red-letter-days": {
+    "source": "https://www.redletterdays.co.uk/public/redletterdays_favicons/icon.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "buyagift": {
+    "source": "https://www.buyagift.co.uk/public/buyagift_favicons/icon.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "virgin-experience-days": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/ea/ac/0ceaacfe-14fd-6385-31ac-1b12b9de0a2a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "notonthehighstreet": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/f0/54/9df05454-3b62-66f1-3696-80a809cc1acb/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "thortful": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/e3/36/ebe336fe-80ec-19ed-5339-67de7fc096c3/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

@@ -202,5 +202,76 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "1-800-flowers": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/04/fa/1204fa65-7ca3-8c65-4eb8-dd42b8e20e41/AppIcon-18F-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "ftd": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/fd/64/12fd64e8-c7ce-49e8-3d31-ba764045a53a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA",
+    "note": "FTD Inc. «Mercury HQ» app icon: the brand's Mercury man; the site SVG is cream ink that vanishes on white"
+  },
+  "teleflora": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/c1/20/7dc1206d-0716-b6a2-c1e0-5fe41c8df03b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "proflowers": {
+    "source": "https://commons.wikimedia.org/wiki/File:Proflowers_Logo.png",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "the-bouqs": {
+    "source": "https://www.google.com/s2/favicons?domain=bouqs.com&sz=256 (site icon; direct https://cdn.bouqs.com/storefront-ui/apple-touch-icon.png blocked)",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "edible-arrangements": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ee/d0/a3eed00b-348e-e133-b9af-0624f124fcbf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "hallmark": {
+    "source": "https://www.hallmark.com/on/demandware.static/Sites-hmk-onesite-Site/-/default/dw946fafb3/images/favicons/apple-icon-180x180.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "harry-and-david": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/f0/f1/bff0f129-dabb-3288-3342-e06b65ed286e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "sharis-berries": {
+    "source": "https://www.berries.com/static/favicons/BRY/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "spencers": {
+    "source": "https://spencers.scene7.com/is/image/Spencers/footer/spn-logo.svg (served as JPEG; URL found in https://web.archive.org/web/2026id_/https://www.spencersonline.com/)",
+    "kind": "brand site logo (Wayback Machine copy)",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

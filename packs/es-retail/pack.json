@@ -1,6 +1,6 @@
 {
   "id": "es-retail",
-  "version": 4,
+  "version": 5,
   "type": "payees",
   "name": {
     "en": "Spain: Shops & Services",
@@ -139,6 +139,16 @@
       "website": "https://www.seur.com",
       "countries": ["ES", "PT"],
       "category": "parcels"
+    },
+    {
+      "key": "colvin",
+      "name": { "en": "Colvin", "ru": "Colvin" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/colvin.png",
+      "mcc": [5992],
+      "website": "https://thecolvinco.com",
+      "aliases": ["The Colvin Co", "Colvin Flores", "Колвин"],
+      "countries": ["ES", "IT", "PT"],
+      "category": "gifts"
     }
   ]
 }
