@@ -53,5 +53,61 @@
     "note": "TL mark cropped",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mirage-cinema": {
+    "source": "https://www.mirage.ru/icons/apple-touch-icon-180x180.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "moskino": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/b2/5e/bc/b25ebc03-800a-31a2-d1d8-ab22efd4b315/AppIcon-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "afisha-ru": {
+    "source": "https://www.afisha.ru/android-icon-512x512.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "radario": {
+    "source": "https://static.tildacdn.com/tild3064-6633-4564-a333-366139663464/logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "quick-tickets": {
+    "source": "https://quicktickets.ru/files/images/logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ostrov-mechty": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/78/66/a17866fa-c95c-2031-1a4a-aa93aa7ecd13/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "bolshoi-theatre": {
+    "source": "https://web.archive.org/web/20250818001055id_/https://bolshoi.ru/_nuxt/img/index-logo.6342e4a.png",
+    "kind": "brand site logo (Wayback Machine copy)",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mariinsky-theatre": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/3f/b3/393fb3b4-6f2c-cd7a-04c4-11880b024b90/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

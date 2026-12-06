@@ -1,6 +1,6 @@
 {
   "id": "gb-retail",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "UK: Shops & Services",
@@ -125,6 +125,45 @@
       "logo": "https://catalog.kazna.app/packs/gb-retail/logos/bt.png",
       "mcc": [4814, 4899],
       "website": "https://www.bt.com"
+    },
+    {
+      "key": "aviva",
+      "name": { "en": "Aviva", "ru": "Aviva" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/aviva.png",
+      "mcc": [6300],
+      "website": "https://www.aviva.co.uk",
+      "aliases": ["Авива"],
+      "countries": ["GB", "IE", "CA"],
+      "category": "insurance"
+    },
+    {
+      "key": "admiral",
+      "name": { "en": "Admiral", "ru": "Admiral" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/admiral.png",
+      "mcc": [6300],
+      "website": "https://www.admiral.com",
+      "aliases": ["Admiral Insurance"],
+      "countries": ["GB"],
+      "category": "insurance"
+    },
+    {
+      "key": "royal-mail",
+      "name": { "en": "Royal Mail", "ru": "Royal Mail" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/royal-mail.png",
+      "mcc": [9402],
+      "website": "https://www.royalmail.com",
+      "aliases": ["Royal Mail Group"],
+      "countries": ["GB"],
+      "category": "parcels"
+    },
+    {
+      "key": "evri",
+      "name": { "en": "Evri", "ru": "Evri" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/evri.png",
+      "mcc": [4215],
+      "website": "https://www.evri.com",
+      "countries": ["GB"],
+      "category": "parcels"
     }
   ]
 }

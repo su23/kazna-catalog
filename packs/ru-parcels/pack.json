@@ -1,6 +1,6 @@
 {
   "id": "ru-parcels",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Parcel Delivery",
@@ -48,6 +48,46 @@
       "logo": "https://catalog.kazna.app/packs/ru-parcels/logos/pek.png",
       "mcc": [4214,  4215],
       "website": "https://pecom.ru"
+    },
+    {
+      "key": "dellin",
+      "name": { "en": "Delovye Linii", "ru": "Деловые Линии" },
+      "logo": "https://catalog.kazna.app/packs/ru-parcels/logos/dellin.png",
+      "mcc": [4214, 4215],
+      "website": "https://www.dellin.ru",
+      "aliases": ["Dellin"]
+    },
+    {
+      "key": "baikal-service",
+      "name": { "en": "Baikal Service", "ru": "Байкал Сервис" },
+      "logo": "https://catalog.kazna.app/packs/ru-parcels/logos/baikal-service.png",
+      "mcc": [4214, 4215],
+      "website": "https://www.baikalsr.ru",
+      "aliases": ["Байкал-Сервис", "ТК Байкал Сервис"]
+    },
+    {
+      "key": "kit",
+      "name": { "en": "KIT Transport Company", "ru": "КИТ" },
+      "logo": "https://catalog.kazna.app/packs/ru-parcels/logos/kit.png",
+      "mcc": [4214, 4215],
+      "website": "https://tk-kit.com",
+      "aliases": ["ТК КИТ", "KIT"]
+    },
+    {
+      "key": "energia",
+      "name": { "en": "Energia Transport Company", "ru": "ТК Энергия" },
+      "logo": "https://catalog.kazna.app/packs/ru-parcels/logos/energia.png",
+      "mcc": [4214, 4215],
+      "website": "https://nrg-tk.ru",
+      "aliases": ["nrg-tk"]
+    },
+    {
+      "key": "dostavista",
+      "name": { "en": "Dostavista", "ru": "Достависта" },
+      "logo": "https://catalog.kazna.app/packs/ru-parcels/logos/dostavista.png",
+      "mcc": [4215],
+      "website": "https://dostavista.ru",
+      "aliases": ["Borzo"]
     }
   ]
 }

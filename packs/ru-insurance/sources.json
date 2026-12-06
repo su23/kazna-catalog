@@ -54,5 +54,61 @@
     "note": "wordmark, so it is not mistaken for T-Bank",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "alfastrah": {
+    "source": "https://static.rustore.ru/apk/2063542989/content/ICON/91286ad1-537d-40f7-a22c-7394d82c9d6e.png",
+    "kind": "RuStore app icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "vsk": {
+    "source": "https://web.archive.org/web/20261124201413id_/https://www.vsk.ru/assets/icons/apple-touch-icon.png",
+    "kind": "brand site logo (Wayback Machine copy)",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "soglasie": {
+    "source": "https://www.soglasie.ru/_nuxt/icons/icon_512x512.c3b72c.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "zetta": {
+    "source": "https://commons.wikimedia.org/wiki/File:LogoZetta.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sovcombank-insurance": {
+    "source": "https://commons.wikimedia.org/wiki/File:Scb_logo_new_rus.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "the round symbol cut from the parent Sovcombank lockup, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "energogarant": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/b9/5a/6bb95a8c-601f-75c9-eed0-ce3c83c7af74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "maks": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/64/91/98/6491989c-6398-dad4-dc33-3789ece8972b/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "absolut-insurance": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/32/bc/2632bc1d-652d-5b90-ed2c-88980cb91fac/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

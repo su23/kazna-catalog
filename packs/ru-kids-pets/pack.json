@@ -1,6 +1,6 @@
 {
   "id": "ru-kids-pets",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Russian Kids & Pet Stores",
@@ -41,6 +41,53 @@
       "logo": "https://catalog.kazna.app/packs/ru-kids-pets/logos/petshop.png",
       "mcc": [5995],
       "website": "https://www.petshop.ru"
+    },
+    {
+      "key": "mokryi-nos",
+      "name": { "en": "Mokry Nos", "ru": "Мокрый нос" },
+      "logo": "https://catalog.kazna.app/packs/ru-kids-pets/logos/mokryi-nos.png",
+      "mcc": [5995],
+      "website": "https://mokryinos.ru",
+      "aliases": ["Mokryi Nos", "Mokryinos", "Мокрый нос зоомагазин"]
+    },
+    {
+      "key": "lemurrr",
+      "name": { "en": "Le'Murrr", "ru": "Ле'Муррр" },
+      "logo": "https://catalog.kazna.app/packs/ru-kids-pets/logos/lemurrr.png",
+      "mcc": [5995],
+      "website": "https://lemurrr.ru",
+      "aliases": ["Lemurrr", "Le Murrr", "Ле Муррр", "ЛеМуррр"]
+    },
+    {
+      "key": "zooopttorg",
+      "name": { "en": "ZooOptTorg", "ru": "ЗооОптТорг" },
+      "logo": "https://catalog.kazna.app/packs/ru-kids-pets/logos/zooopttorg.png",
+      "mcc": [5995],
+      "website": "https://zoopt.ru",
+      "aliases": ["ЗооОптТорг.РФ", "Зооопторг", "Zoopt", "ЗООПТ"]
+    },
+    {
+      "key": "mir-kubikov",
+      "name": { "en": "Mir Kubikov", "ru": "Мир кубиков" },
+      "logo": "https://catalog.kazna.app/packs/ru-kids-pets/logos/mir-kubikov.png",
+      "mcc": [5945],
+      "website": "https://mir-kubikov.ru"
+    },
+    {
+      "key": "playtoday",
+      "name": { "en": "PlayToday", "ru": "PlayToday" },
+      "logo": "https://catalog.kazna.app/packs/ru-kids-pets/logos/playtoday.png",
+      "mcc": [5641, 5651],
+      "website": "https://playtoday.ru",
+      "aliases": ["Play Today", "Плейтудей", "Плэйтудэй", "Плей Тудей"]
+    },
+    {
+      "key": "gulliver",
+      "name": { "en": "Gulliver", "ru": "Gulliver" },
+      "logo": "https://catalog.kazna.app/packs/ru-kids-pets/logos/gulliver.png",
+      "mcc": [5641, 5651],
+      "website": "https://www.gulliver.ru",
+      "aliases": ["Gulliver Family", "Baby Gulliver"]
     }
   ]
 }

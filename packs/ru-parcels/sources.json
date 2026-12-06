@@ -44,5 +44,40 @@
     "licence": "Trademark",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "dellin": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/34/9d/d9349da6-9025-6ee2-aff3-937bc49f6105/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "baikal-service": {
+    "source": "https://www.baikalsr.ru/favicon.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "kit": {
+    "source": "https://tk-kit.ru/images/static/kit/icons/logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "energia": {
+    "source": "https://nrg-tk.pro/local/templates/etc/img/favicons/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "dostavista": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/62/42/f362427f-0feb-3cb9-1d52-cd8d853db65b/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

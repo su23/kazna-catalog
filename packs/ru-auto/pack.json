@@ -1,6 +1,6 @@
 {
   "id": "ru-auto",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Russian Car Costs",
@@ -62,6 +62,92 @@
       "logo": "https://catalog.kazna.app/packs/ru-auto/logos/emex.png",
       "mcc": [5533],
       "website": "https://emex.ru"
+    },
+    {
+      "key": "kolesa-darom",
+      "name": { "en": "Kolesa Darom", "ru": "Колёса Даром" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/kolesa-darom.png",
+      "mcc": [5532, 7538, 5533],
+      "website": "https://www.kolesa-darom.ru",
+      "aliases": ["Колеса Даром", "Колесадаром"]
+    },
+    {
+      "key": "shinservice",
+      "name": { "en": "Shinservice", "ru": "Шинсервис" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/shinservice.png",
+      "mcc": [5532, 7538],
+      "website": "https://www.shinservice.ru",
+      "aliases": ["Шин Сервис"]
+    },
+    {
+      "key": "ivanor",
+      "name": { "en": "Ivanor", "ru": "Иванор" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/ivanor.png",
+      "mcc": [5532, 7538],
+      "website": "https://ivanor.ru"
+    },
+    {
+      "key": "4tochki",
+      "name": { "en": "4 Tochki", "ru": "4 точки" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/4tochki.png",
+      "mcc": [5532, 5533],
+      "website": "https://www.4tochki.ru",
+      "aliases": ["4точки", "4tochki", "Четыре точки"]
+    },
+    {
+      "key": "rolf",
+      "name": { "en": "Rolf", "ru": "Рольф" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/rolf.png",
+      "mcc": [5511, 7538],
+      "website": "https://www.rolf.ru",
+      "aliases": ["Rolf Group"]
+    },
+    {
+      "key": "major-auto",
+      "name": { "en": "Major Auto", "ru": "Мэйджор Авто" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/major-auto.png",
+      "mcc": [5511, 7538],
+      "website": "https://www.major-auto.ru",
+      "aliases": ["Мейджор", "Мэйджор", "Major Expert"]
+    },
+    {
+      "key": "avtomir",
+      "name": { "en": "Avtomir", "ru": "Автомир" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/avtomir.png",
+      "mcc": [5511, 7538],
+      "website": "https://avtomir.ru",
+      "aliases": ["Автомир Групп"]
+    },
+    {
+      "key": "platon",
+      "name": { "en": "Platon", "ru": "Платон" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/platon.png",
+      "mcc": [4784],
+      "website": "https://platon.ru",
+      "aliases": ["Система Платон", "РТ-Инвест Транспортные Системы", "РТИТС"]
+    },
+    {
+      "key": "autopiter",
+      "name": { "en": "Autopiter", "ru": "Автопитер" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/autopiter.png",
+      "mcc": [5533],
+      "website": "https://autopiter.ru",
+      "aliases": ["Автопитер.ру"]
+    },
+    {
+      "key": "armtek",
+      "name": { "en": "Armtek", "ru": "Армтек" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/armtek.png",
+      "mcc": [5533],
+      "website": "https://armtek.ru"
+    },
+    {
+      "key": "spb-parking",
+      "name": { "en": "St Petersburg Parking", "ru": "Парковки Санкт-Петербурга" },
+      "logo": "https://catalog.kazna.app/packs/ru-auto/logos/spb-parking.png",
+      "mcc": [7523],
+      "website": "https://parking.spb.ru",
+      "aliases": ["Парковки Петербурга", "Платная парковка СПб", "parking.spb.ru"]
     }
   ]
 }

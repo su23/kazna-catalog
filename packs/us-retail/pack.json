@@ -1,6 +1,6 @@
 {
   "id": "us-retail",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "USA: Shops & Services",
@@ -192,6 +192,45 @@
       "countries": ["US", "CA", "MX"],
       "category": "cafes",
       "aliases": ["International House of Pancakes", "АйХоп"]
+    },
+    {
+      "key": "geico",
+      "name": { "en": "GEICO", "ru": "GEICO" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/geico.png",
+      "mcc": [6300],
+      "website": "https://www.geico.com",
+      "countries": ["US"],
+      "category": "insurance"
+    },
+    {
+      "key": "state-farm",
+      "name": { "en": "State Farm", "ru": "State Farm" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/state-farm.png",
+      "mcc": [6300],
+      "website": "https://www.statefarm.com",
+      "aliases": ["StateFarm"],
+      "countries": ["US"],
+      "category": "insurance"
+    },
+    {
+      "key": "progressive",
+      "name": { "en": "Progressive", "ru": "Progressive" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/progressive.png",
+      "mcc": [6300],
+      "website": "https://www.progressive.com",
+      "aliases": ["Progressive Insurance"],
+      "countries": ["US"],
+      "category": "insurance"
+    },
+    {
+      "key": "usps",
+      "name": { "en": "USPS", "ru": "USPS" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/usps.png",
+      "mcc": [9402],
+      "website": "https://www.usps.com",
+      "aliases": ["US Postal Service", "United States Postal Service", "US Post"],
+      "countries": ["US"],
+      "category": "parcels"
     }
   ]
 }

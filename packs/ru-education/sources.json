@@ -58,5 +58,61 @@
     "licence": "Trademark",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "foxford": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/17/9e/87179e41-516b-ca36-515d-b888aa606ecd/AppIcon-0-0-1x_U007epad-0-0-85-220.jpeg/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "englex": {
+    "source": "https://englex.ru/favicon/310x310.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "stepik": {
+    "source": "https://stepik.org/static/frontend/mobile-banner/stepik_logotype_square_black.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lingualeo": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/cb/6a/d7cb6a8f-688d-24cd-13fa-abfa7dfb021e/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.jpeg/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "puzzle-english": {
+    "source": "https://puzzle-english.com/favicons/english/favicon.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "otus": {
+    "source": "https://otus.ru/_next/static/images/img/apple-touch-icon-180x180-a4721dddcfb741a7e41d52e619f3820d.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "skypro": {
+    "source": "https://static.tildacdn.com/tild6133-3031-4961-b739-666633356164/logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "hexlet": {
+    "source": "https://hexlet.io/vite/assets/icon_en-uoNgo1S3.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }
