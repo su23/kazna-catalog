@@ -1,6 +1,6 @@
 {
   "id": "de-retail",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Germany: Shops & Services",
@@ -169,6 +169,16 @@
       "countries": ["DE", "AT", "CH", "NL"],
       "category": "cafes",
       "aliases": ["Back Werk", "Back-Werk", "Бэкверк"]
+    },
+    {
+      "key": "hermes-de",
+      "name": { "en": "Hermes", "ru": "Hermes" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/hermes-de.png",
+      "mcc": [4215],
+      "website": "https://www.myhermes.de",
+      "aliases": ["Hermes Paket", "myHermes", "Hermes Germany"],
+      "countries": ["DE"],
+      "category": "parcels"
     }
   ]
 }

@@ -37,5 +37,47 @@
     "licence": "trademark",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mokryi-nos": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/90/bd/2590bdb6-ee11-f8c2-86f1-d1dc6bb65d9e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "lemurrr": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/ee/c5/b9eec5b6-ec44-72f2-fc60-0ee1383148fa/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "zooopttorg": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ad/7c/c3ad7c36-4943-6fc4-765c-ade67dacec9d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "mir-kubikov": {
+    "source": "https://static.mir-kubikov.ru/local/templates/mir-kubikov/resources/img/new-logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "the square symbol cut from the symbol+wordmark lockup, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "playtoday": {
+    "source": "https://playtoday.ru/favicon.svg?1",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "gulliver": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/9c/3a/e39c3a1f-244a-9965-5e3a-f9fb57359a4b/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

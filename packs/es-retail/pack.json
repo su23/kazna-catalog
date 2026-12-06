@@ -1,6 +1,6 @@
 {
   "id": "es-retail",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Spain: Shops & Services",
@@ -120,6 +120,25 @@
       "countries": ["ES"],
       "category": "cafes",
       "aliases": ["Fosters Hollywood", "Фостерс Голливуд"]
+    },
+    {
+      "key": "correos",
+      "name": { "en": "Correos", "ru": "Correos" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/correos.png",
+      "mcc": [9402],
+      "website": "https://www.correos.es",
+      "aliases": ["Correos España", "Correos Express"],
+      "countries": ["ES"],
+      "category": "parcels"
+    },
+    {
+      "key": "seur",
+      "name": { "en": "SEUR", "ru": "SEUR" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/seur.png",
+      "mcc": [4215],
+      "website": "https://www.seur.com",
+      "countries": ["ES", "PT"],
+      "category": "parcels"
     }
   ]
 }

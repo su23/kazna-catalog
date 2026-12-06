@@ -1,6 +1,6 @@
 {
   "id": "ru-insurance",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Russian Insurance",
@@ -55,6 +55,69 @@
       "logo": "https://catalog.kazna.app/packs/ru-insurance/logos/t-insurance.png",
       "mcc": [6300],
       "website": "https://www.tbank.ru/insurance/"
+    },
+    {
+      "key": "alfastrah",
+      "name": { "en": "AlfaStrakhovanie", "ru": "АльфаСтрахование" },
+      "logo": "https://catalog.kazna.app/packs/ru-insurance/logos/alfastrah.png",
+      "mcc": [6300],
+      "website": "https://www.alfastrah.ru",
+      "aliases": ["Альфа Страхование", "AlfaStrah"]
+    },
+    {
+      "key": "vsk",
+      "name": { "en": "VSK", "ru": "ВСК" },
+      "logo": "https://catalog.kazna.app/packs/ru-insurance/logos/vsk.png",
+      "mcc": [6300],
+      "website": "https://www.vsk.ru",
+      "aliases": ["ВСК Страхование", "САО ВСК", "VSK Insurance"]
+    },
+    {
+      "key": "soglasie",
+      "name": { "en": "Soglasie Insurance", "ru": "Согласие" },
+      "logo": "https://catalog.kazna.app/packs/ru-insurance/logos/soglasie.png",
+      "mcc": [6300],
+      "website": "https://www.soglasie.ru",
+      "aliases": ["СК Согласие", "Согласие Страхование", "Soglasie"]
+    },
+    {
+      "key": "zetta",
+      "name": { "en": "Zetta Insurance", "ru": "Зетта Страхование" },
+      "logo": "https://catalog.kazna.app/packs/ru-insurance/logos/zetta.png",
+      "mcc": [6300],
+      "website": "https://www.zettains.ru",
+      "aliases": ["Зетта", "Zetta"]
+    },
+    {
+      "key": "sovcombank-insurance",
+      "name": { "en": "Sovcombank Insurance", "ru": "Совкомбанк Страхование" },
+      "logo": "https://catalog.kazna.app/packs/ru-insurance/logos/sovcombank-insurance.png",
+      "mcc": [6300],
+      "website": "https://sovcomins.ru",
+      "aliases": ["Sovcomins"]
+    },
+    {
+      "key": "energogarant",
+      "name": { "en": "Energogarant", "ru": "Энергогарант" },
+      "logo": "https://catalog.kazna.app/packs/ru-insurance/logos/energogarant.png",
+      "mcc": [6300],
+      "website": "https://www.energogarant.ru",
+      "aliases": ["САК Энергогарант"]
+    },
+    {
+      "key": "maks",
+      "name": { "en": "MAKS Insurance", "ru": "МАКС" },
+      "logo": "https://catalog.kazna.app/packs/ru-insurance/logos/maks.png",
+      "mcc": [6300],
+      "website": "https://www.makc.ru",
+      "aliases": ["СК МАКС", "МАКС Страхование", "MAKS"]
+    },
+    {
+      "key": "absolut-insurance",
+      "name": { "en": "Absolut Insurance", "ru": "Абсолют Страхование" },
+      "logo": "https://catalog.kazna.app/packs/ru-insurance/logos/absolut-insurance.png",
+      "mcc": [6300],
+      "website": "https://www.absolutins.ru"
     }
   ]
 }

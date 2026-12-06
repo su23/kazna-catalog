@@ -1,6 +1,6 @@
 {
   "id": "fr-retail",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "France: Shops & Services",
@@ -155,6 +155,26 @@
       "countries": ["FR", "BE", "LU"],
       "category": "cafes",
       "aliases": ["Quick Burger", "Квик"]
+    },
+    {
+      "key": "la-poste",
+      "name": { "en": "La Poste", "ru": "La Poste" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/la-poste.png",
+      "mcc": [9402],
+      "website": "https://www.laposte.fr",
+      "aliases": ["Colissimo", "Ла Пост"],
+      "countries": ["FR"],
+      "category": "parcels"
+    },
+    {
+      "key": "chronopost",
+      "name": { "en": "Chronopost", "ru": "Chronopost" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/chronopost.png",
+      "mcc": [4215],
+      "website": "https://www.chronopost.fr",
+      "aliases": ["Хронопост"],
+      "countries": ["FR"],
+      "category": "parcels"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "id": "subscriptions",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Streaming & Subscriptions",
@@ -90,6 +90,60 @@
       "logo": "https://catalog.kazna.app/packs/subscriptions/logos/deezer.png",
       "mcc": [5815, 5818],
       "website": "https://www.deezer.com"
+    },
+    {
+      "key": "storytel",
+      "name": { "en": "Storytel", "ru": "Storytel" },
+      "logo": "https://catalog.kazna.app/packs/subscriptions/logos/storytel.png",
+      "mcc": [5815, 5968],
+      "website": "https://www.storytel.com",
+      "aliases": ["Сторител", "Storytel AB"],
+      "category": "books"
+    },
+    {
+      "key": "everand",
+      "name": { "en": "Everand", "ru": "Everand" },
+      "logo": "https://catalog.kazna.app/packs/subscriptions/logos/everand.png",
+      "mcc": [5815, 5968],
+      "website": "https://www.everand.com",
+      "aliases": ["Everand by Scribd", "Scribd Everand"],
+      "category": "books"
+    },
+    {
+      "key": "coursera",
+      "name": { "en": "Coursera", "ru": "Coursera" },
+      "logo": "https://catalog.kazna.app/packs/subscriptions/logos/coursera.png",
+      "mcc": [8299, 5818],
+      "website": "https://www.coursera.org",
+      "aliases": ["Курсера", "Coursera Plus"],
+      "category": "education"
+    },
+    {
+      "key": "udemy",
+      "name": { "en": "Udemy", "ru": "Udemy" },
+      "logo": "https://catalog.kazna.app/packs/subscriptions/logos/udemy.png",
+      "mcc": [8299, 5818],
+      "website": "https://www.udemy.com",
+      "aliases": ["Юдеми", "Udemy Inc"],
+      "category": "education"
+    },
+    {
+      "key": "babbel",
+      "name": { "en": "Babbel", "ru": "Babbel" },
+      "logo": "https://catalog.kazna.app/packs/subscriptions/logos/babbel.png",
+      "mcc": [8299, 5818],
+      "website": "https://www.babbel.com",
+      "aliases": ["Баббел", "Babbel GmbH"],
+      "category": "education"
+    },
+    {
+      "key": "preply",
+      "name": { "en": "Preply", "ru": "Preply" },
+      "logo": "https://catalog.kazna.app/packs/subscriptions/logos/preply.png",
+      "mcc": [8299],
+      "website": "https://preply.com",
+      "aliases": ["Преплай", "Preply Inc"],
+      "category": "education"
     }
   ]
 }

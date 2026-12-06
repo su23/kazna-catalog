@@ -138,5 +138,19 @@
     "licence": "Trademark",
     "fetched": "2026-11-29",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "la-poste": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/da/33/ddda3306-adee-1267-6961-dfa42a61ed2f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "chronopost": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/c6/7e/fec67e52-2dd1-40d4-7626-047ada951d30/AppIcon-chrono-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

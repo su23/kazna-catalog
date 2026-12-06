@@ -1,0 +1,79 @@
+{
+  "allianz": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/79/ff/3979ff2a-7383-e9c8-75b3-d6b116b83d45/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "axa": {
+    "source": "https://commons.wikimedia.org/wiki/File:AXA_Logo.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "generali": {
+    "source": "https://www.generali.com/.resources/generalicom-templating-light/webresources/images/generali-logo-big.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "zurich": {
+    "source": "https://commons.wikimedia.org/wiki/File:Zurich_Insurance_Group_logo.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lemonade": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/ca/78/b5ca7830-d6b3-8189-057f-9d29ce8352b6/AppIcon-0-0-1x_U007ephone-0-1-0-P3-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "safetywing": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/64/30/d464301c-79b3-7ee1-9a69-a4e29bde2a1b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "dhl": {
+    "source": "https://commons.wikimedia.org/wiki/File:DHL_Logo.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ups": {
+    "source": "https://commons.wikimedia.org/wiki/File:UPS_Logo_Shield_2017.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "fedex": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/4e/01/594e01e2-0dad-06b8-db7a-f2d78d1b4a21/AppIcon-1x_U007emarketing-0-8-0-sRGB-0-85-220-0.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "gls": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/9a/2e/369a2e29-6e5b-afdf-f9f5-dcf4822ba77e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "inpost": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/b3/fe/70b3fe2a-adbb-02a2-8d05-f51aaf495ac6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  }
+}

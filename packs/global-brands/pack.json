@@ -1,6 +1,6 @@
 {
   "id": "global-brands",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Global Brands",
@@ -153,6 +153,114 @@
       "logo": "https://catalog.kazna.app/packs/global-brands/logos/uber.png",
       "mcc": [4121],
       "website": "https://uber.com"
+    },
+    {
+      "key": "allianz",
+      "name": { "en": "Allianz", "ru": "Allianz" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/allianz.png",
+      "mcc": [6300],
+      "website": "https://www.allianz.com",
+      "countries": ["DE", "FR", "IT", "ES", "GB", "AT", "CH", "US", "AU", "PL"],
+      "category": "insurance"
+    },
+    {
+      "key": "axa",
+      "name": { "en": "AXA", "ru": "AXA" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/axa.png",
+      "mcc": [6300],
+      "website": "https://www.axa.com",
+      "aliases": ["АХА", "Акса"],
+      "countries": ["FR", "DE", "ES", "IT", "GB", "BE", "CH", "JP", "MX"],
+      "category": "insurance"
+    },
+    {
+      "key": "generali",
+      "name": { "en": "Generali", "ru": "Generali" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/generali.png",
+      "mcc": [6300],
+      "website": "https://www.generali.com",
+      "aliases": ["Дженерали", "Assicurazioni Generali"],
+      "countries": ["IT", "FR", "DE", "ES", "AT", "CH", "CZ", "PL"],
+      "category": "insurance"
+    },
+    {
+      "key": "zurich",
+      "name": { "en": "Zurich Insurance", "ru": "Zurich" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/zurich.png",
+      "mcc": [6300],
+      "website": "https://www.zurich.com",
+      "aliases": ["Цюрих"],
+      "countries": ["CH", "DE", "GB", "ES", "IT", "US", "AU", "IE"],
+      "category": "insurance"
+    },
+    {
+      "key": "lemonade",
+      "name": { "en": "Lemonade", "ru": "Lemonade" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/lemonade.png",
+      "mcc": [6300],
+      "website": "https://www.lemonade.com",
+      "aliases": ["Lemonade Insurance"],
+      "countries": ["US", "GB", "NL", "DE", "FR"],
+      "category": "insurance"
+    },
+    {
+      "key": "safetywing",
+      "name": { "en": "SafetyWing", "ru": "SafetyWing" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/safetywing.png",
+      "mcc": [6300],
+      "website": "https://safetywing.com",
+      "aliases": ["Safety Wing"],
+      "category": "insurance"
+    },
+    {
+      "key": "dhl",
+      "name": { "en": "DHL", "ru": "DHL" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/dhl.png",
+      "mcc": [4215, 9402],
+      "website": "https://www.dhl.com",
+      "aliases": ["Deutsche Post", "Deutsche Post DHL", "ДХЛ", "Post & DHL"],
+      "countries": ["DE", "US", "GB", "NL", "AT", "PL", "CZ", "ES", "FR", "IT"],
+      "category": "parcels"
+    },
+    {
+      "key": "ups",
+      "name": { "en": "UPS", "ru": "UPS" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/ups.png",
+      "mcc": [4215],
+      "website": "https://www.ups.com",
+      "aliases": ["United Parcel Service", "ЮПС"],
+      "countries": ["US", "DE", "GB", "FR", "CA", "IT", "ES", "NL"],
+      "category": "parcels"
+    },
+    {
+      "key": "fedex",
+      "name": { "en": "FedEx", "ru": "FedEx" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/fedex.png",
+      "mcc": [4215],
+      "website": "https://www.fedex.com",
+      "aliases": ["Federal Express", "ФедЭкс"],
+      "countries": ["US", "CA", "GB", "FR", "DE", "NL", "IT", "ES"],
+      "category": "parcels"
+    },
+    {
+      "key": "gls",
+      "name": { "en": "GLS", "ru": "GLS" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/gls.png",
+      "mcc": [4215],
+      "website": "https://gls-group.com",
+      "aliases": ["General Logistics Systems", "GLS Paket"],
+      "countries": ["DE", "AT", "NL", "BE", "FR", "IT", "ES", "PL", "DK", "CZ", "HU"],
+      "category": "parcels"
+    },
+    {
+      "key": "inpost",
+      "name": { "en": "InPost", "ru": "InPost" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/inpost.png",
+      "mcc": [4215],
+      "website": "https://inpost.eu",
+      "aliases": ["Paczkomaty", "Paczkomat InPost"],
+      "countries": ["PL", "GB", "FR", "IT", "ES", "PT", "BE", "NL", "LU"],
+      "category": "parcels"
     }
   ]
 }

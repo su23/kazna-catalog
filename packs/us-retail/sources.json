@@ -174,5 +174,33 @@
     "licence": "Trademark; see the Commons file page",
     "fetched": "2026-11-29",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "geico": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/13/f6/2813f624-f5ec-ef6f-f690-94f99e8a7b10/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "state-farm": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/f7/2b/09f72ba1-ab28-f65e-77fa-b3d7060b0f7f/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "progressive": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/fc/0c/17fc0ca0-1bb3-085a-1b63-7d1f5e794687/AppIcon-0-0-1x_U007emarketing-0-4-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "usps": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/fa/94/5dfa948e-2743-cff4-0200-f7c967b4118a/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

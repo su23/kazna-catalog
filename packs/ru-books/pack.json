@@ -1,6 +1,6 @@
 {
   "id": "ru-books",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Books",
@@ -48,6 +48,36 @@
       "logo": "https://catalog.kazna.app/packs/ru-books/logos/kion-stroki.png",
       "mcc": [5815],
       "website": "https://stroki.mts.ru"
+    },
+    {
+      "key": "moscow-dom-knigi",
+      "name": { "en": "Moscow House of Books", "ru": "Московский Дом Книги" },
+      "logo": "https://catalog.kazna.app/packs/ru-books/logos/moscow-dom-knigi.png",
+      "mcc": [5942],
+      "website": "https://mdk-arbat.ru"
+    },
+    {
+      "key": "yandex-knigi",
+      "name": { "en": "Yandex Books", "ru": "Яндекс Книги" },
+      "logo": "https://catalog.kazna.app/packs/ru-books/logos/yandex-knigi.png",
+      "mcc": [5815],
+      "website": "https://books.yandex.ru"
+    },
+    {
+      "key": "alpina",
+      "name": { "en": "Alpina Publisher", "ru": "Альпина" },
+      "logo": "https://catalog.kazna.app/packs/ru-books/logos/alpina.png",
+      "mcc": [5942, 5815],
+      "website": "https://alpinabook.ru",
+      "aliases": ["Альпина Паблишер", "Альпина.Плюс", "Alpina Digital", "alpinabook"]
+    },
+    {
+      "key": "book24",
+      "name": { "en": "Book24", "ru": "Book24" },
+      "logo": "https://catalog.kazna.app/packs/ru-books/logos/book24.png",
+      "mcc": [5942],
+      "website": "https://book24.ru",
+      "aliases": ["Бук24", "Book 24", "book24.ru"]
     }
   ]
 }

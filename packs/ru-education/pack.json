@@ -1,6 +1,6 @@
 {
   "id": "ru-education",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Online Education",
@@ -62,6 +62,67 @@
       "logo": "https://catalog.kazna.app/packs/ru-education/logos/tetrika.png",
       "mcc": [8299],
       "website": "https://tetrika-school.ru"
+    },
+    {
+      "key": "foxford",
+      "name": { "en": "Foxford", "ru": "Фоксфорд" },
+      "logo": "https://catalog.kazna.app/packs/ru-education/logos/foxford.png",
+      "mcc": [8299],
+      "website": "https://foxford.ru"
+    },
+    {
+      "key": "englex",
+      "name": { "en": "Englex", "ru": "Инглекс" },
+      "logo": "https://catalog.kazna.app/packs/ru-education/logos/englex.png",
+      "mcc": [8299],
+      "website": "https://englex.ru"
+    },
+    {
+      "key": "stepik",
+      "name": { "en": "Stepik", "ru": "Stepik" },
+      "logo": "https://catalog.kazna.app/packs/ru-education/logos/stepik.png",
+      "mcc": [8299, 5818],
+      "website": "https://stepik.org",
+      "aliases": ["Степик"]
+    },
+    {
+      "key": "lingualeo",
+      "name": { "en": "Lingualeo", "ru": "Lingualeo" },
+      "logo": "https://catalog.kazna.app/packs/ru-education/logos/lingualeo.png",
+      "mcc": [8299, 5818],
+      "website": "https://lingualeo.com",
+      "aliases": ["Лингвалео", "Лингуалео"]
+    },
+    {
+      "key": "puzzle-english",
+      "name": { "en": "Puzzle English", "ru": "Puzzle English" },
+      "logo": "https://catalog.kazna.app/packs/ru-education/logos/puzzle-english.png",
+      "mcc": [8299, 5818],
+      "website": "https://puzzle-english.com",
+      "aliases": ["Пазл Инглиш", "PuzzleEnglish", "Puzzle-English"]
+    },
+    {
+      "key": "otus",
+      "name": { "en": "OTUS", "ru": "OTUS" },
+      "logo": "https://catalog.kazna.app/packs/ru-education/logos/otus.png",
+      "mcc": [8299],
+      "website": "https://otus.ru",
+      "aliases": ["Отус", "OTUS.ru"]
+    },
+    {
+      "key": "skypro",
+      "name": { "en": "Skypro", "ru": "Skypro" },
+      "logo": "https://catalog.kazna.app/packs/ru-education/logos/skypro.png",
+      "mcc": [8299],
+      "website": "https://sky.pro",
+      "aliases": ["Скайпро", "Sky.pro", "Sky Pro"]
+    },
+    {
+      "key": "hexlet",
+      "name": { "en": "Hexlet", "ru": "Хекслет" },
+      "logo": "https://catalog.kazna.app/packs/ru-education/logos/hexlet.png",
+      "mcc": [8299],
+      "website": "https://hexlet.io"
     }
   ]
 }

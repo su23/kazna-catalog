@@ -94,5 +94,47 @@
     "note": "2023 heart",
     "fetched": "2026-10-08",
     "processing": "rendered at 1200 px, cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "storytel": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/6/64/Storytel%27s_logo.png",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "everand": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/1b/6e/2f1b6e87-9354-beb7-540c-0e8c6ca07504/Everand-0-0-1x_U007epad-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "coursera": {
+    "source": "https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "udemy": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/8f/ff/c68fffb7-4b03-a3db-0d8e-98c97f42b088/MainApp-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "babbel": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b9/23/e7/b923e7ac-0879-781b-98fd-b2bf27ded97e/AppIcon-Default-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "preply": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/12/88/37128874-4c8e-1d86-8f97-957a26fd9f2e/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

@@ -62,5 +62,82 @@
     "note": "pinned-tab e",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "kolesa-darom": {
+    "source": "https://cdn2.kolesa-darom.ru/local/templates/kd_lebedev/favicon/apple-icon-180x180.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "shinservice": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/1b/71/c81b713a-ebac-de99-c14b-134762b528ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "ivanor": {
+    "source": "https://ivanor.ru/ivanor_logo.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "4tochki": {
+    "source": "https://www.4tochki.ru/static/favicons/favicon.svg (via web.archive.org)",
+    "kind": "brand site logo (Wayback Machine copy)",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "rolf": {
+    "source": "https://commons.wikimedia.org/wiki/File:LOGO_ROLF_2020.png (https://upload.wikimedia.org/wikipedia/commons/e/e8/LOGO_ROLF_2020.png, CC BY-SA 4.0)",
+    "kind": "Wikimedia Commons",
+    "licence": "CC BY-SA 4.0; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "major-auto": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/64/13/a964138f-075b-ca95-cb75-7ac28a10ed93/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "avtomir": {
+    "source": "https://avtomir.ru/local/templates/.default/svg/sprite.svg (symbol id=\"logo\", extracted)",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "platon": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/9d/71/549d7145-2b15-3adb-8ce4-d6a8265dc11c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "autopiter": {
+    "source": "https://autopiter.ru/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "armtek": {
+    "source": "https://armtek.ru/assets/images/logo-armtek-black.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "spb-parking": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/f2/22/9bf2221d-d079-e564-bacb-841ee31dd0f1/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "ru-leisure",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Russian Cinemas & Tickets",
@@ -55,6 +55,69 @@
       "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/ticketland.png",
       "mcc": [7922],
       "website": "https://www.ticketland.ru"
+    },
+    {
+      "key": "mirage-cinema",
+      "name": { "en": "Mirage Cinema", "ru": "Мираж Синема" },
+      "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/mirage-cinema.png",
+      "mcc": [7832],
+      "website": "https://www.mirage.ru",
+      "aliases": ["Мираж Cinema"]
+    },
+    {
+      "key": "moskino",
+      "name": { "en": "Moskino", "ru": "Москино" },
+      "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/moskino.png",
+      "mcc": [7832],
+      "website": "https://moskino.ru",
+      "aliases": ["Мос Кино"]
+    },
+    {
+      "key": "afisha-ru",
+      "name": { "en": "Afisha.ru", "ru": "Афиша" },
+      "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/afisha-ru.png",
+      "mcc": [7922],
+      "website": "https://www.afisha.ru",
+      "aliases": ["Афиша.ру", "Afisha"]
+    },
+    {
+      "key": "radario",
+      "name": { "en": "Radario", "ru": "Радарио" },
+      "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/radario.png",
+      "mcc": [7922],
+      "website": "https://radario.ru"
+    },
+    {
+      "key": "quick-tickets",
+      "name": { "en": "Quick Tickets", "ru": "Quick Tickets" },
+      "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/quick-tickets.png",
+      "mcc": [7922],
+      "website": "https://quicktickets.ru",
+      "aliases": ["QuickTickets", "Квик Тикетс", "Квиктикетс"]
+    },
+    {
+      "key": "ostrov-mechty",
+      "name": { "en": "Dream Island", "ru": "Остров Мечты" },
+      "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/ostrov-mechty.png",
+      "mcc": [7996, 7922],
+      "website": "https://dreamisland.ru",
+      "aliases": ["Остров мечты парк"]
+    },
+    {
+      "key": "bolshoi-theatre",
+      "name": { "en": "Bolshoi Theatre", "ru": "Большой театр" },
+      "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/bolshoi-theatre.png",
+      "mcc": [7922],
+      "website": "https://bolshoi.ru",
+      "aliases": ["Bolshoi", "ГАБТ"]
+    },
+    {
+      "key": "mariinsky-theatre",
+      "name": { "en": "Mariinsky Theatre", "ru": "Мариинский театр" },
+      "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/mariinsky-theatre.png",
+      "mcc": [7922],
+      "website": "https://www.mariinsky.ru",
+      "aliases": ["Mariinsky", "Мариинка"]
     }
   ]
 }
