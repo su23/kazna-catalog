@@ -1,0 +1,30 @@
+{
+  "kant": {
+    "source": "https://www.kant.ru/favicon.svg",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "trial-sport": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/c8/1a/42c81ae3-e4a9-e142-2d30-9e1ac3c3bd34/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "alpindustria": {
+    "source": "https://web.archive.org/web/2026id_/https://alpindustria.ru/img/favicons/android-icon-192x192.png",
+    "kind": "brand site logo (Wayback Machine copy)",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "fitmost": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/8b/6b/108b6b43-7eac-eb7d-17e9-cc112af7c982/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "id": "tr-retail",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Turkey: Shops & Services",
@@ -142,6 +142,16 @@
       "aliases": ["Atasay Kuyumculuk", "Atasay Mücevher", "atasay.com"],
       "countries": ["TR", "AE", "IQ"],
       "category": "jewelry"
+    },
+    {
+      "key": "macfit",
+      "name": { "en": "MACFit", "ru": "MACFit" },
+      "logo": "https://catalog.kazna.app/packs/tr-retail/logos/macfit.png",
+      "mcc": [7997],
+      "website": "https://www.macfit.com.tr",
+      "aliases": ["MAC Fit", "Mars Athletic Club", "MAC+"],
+      "countries": ["TR"],
+      "category": "sport"
     }
   ]
 }

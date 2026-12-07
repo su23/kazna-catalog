@@ -271,5 +271,54 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "fitness-park": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/00/15/d00015b0-cf76-e43b-4e46-511e35ba7faa/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "l-orange-bleue": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/b7/b0/98b7b0cc-b840-6378-dc52-b9840d1160e9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "keepcool": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a4/31/aa/a431aad1-00cb-7a76-4416-1dc5c599465a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "le-monde": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/ae/11/86ae118e-20e2-cad2-0cf7-e0732d155362/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "le-figaro": {
+    "source": "https://www.lefigaro.fr/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mediapart": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/01/52/670152e9-d027-d2f7-e4a8-2dc8d4875db0/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "les-echos": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/1d/17/f51d17e1-c7c5-b3ac-66af-670f2cc57914/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

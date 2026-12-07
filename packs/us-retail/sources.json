@@ -385,5 +385,117 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "planet-fitness": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/52/e3/6552e38e-c6f3-cc85-f303-e6a72617c7f4/LogoIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "la-fitness": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/88/b9/0288b9f5-73ca-4319-cb0a-e1259356492a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "crunch-fitness": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/5b/69/1f5b6956-7cd3-b7ce-5bd0-8288e07a26a9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "equinox": {
+    "source": "https://commons.wikimedia.org/wiki/File:Equinox_Fitness_logo.png",
+    "kind": "Wikimedia Commons",
+    "licence": "Public domain; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "life-time": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/dc/10/8edc1037-a7ed-a1d9-9d5c-5f1ebb200fc5/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "dicks-sporting-goods": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/9a/82/c29a82ff-851a-b8da-3005-f750527f5784/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "rei": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/bb/83/b2bb839c-64a6-e8f2-57ff-779a55a74d0e/GlassAppIcon-0-1x_U007epad-0-1-0-85-220-0.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "academy-sports": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/86/0b/5a860b0d-c64c-366f-a434-1858d2935a71/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "bass-pro-shops": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/72/fc/3072fc0d-72ec-dc10-a4d8-89f68d5dd670/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "epic-pass": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/04/d9/89/04d989c5-e045-a845-4b3d-535a68cdd639/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "ikon-pass": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/e3/79/24e37947-a4e7-7ab4-d953-c19d2aa117c5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "new-york-times": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/28/e2/5628e299-80b5-2580-acb6-5a161916e5e3/Release-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "wall-street-journal": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/55/43/b4/5543b4fa-dc97-0ed2-a19d-63d66a46d292/AppIconWSJ-0-0-1x_U007epad-0-9-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "washington-post": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/b4/7a/3ab47af0-4044-982c-ca24-b0a19ee159af/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "the-atlantic": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/47/fe/ca47fe93-c8c0-890d-bb78-e8728a69157f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "new-yorker": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/33/70/34337028-667a-36fc-a56d-a9e48b2186b8/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

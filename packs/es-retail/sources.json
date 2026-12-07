@@ -166,5 +166,47 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sprinter": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/16/36/a816369f-ee17-8fc6-4072-050410698c45/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "vivagym": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/72/4c/c2724c41-08f9-32fa-1e44-bfc6f6f966f8/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "synergym": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/f3/1e/9af31e03-1499-0113-699f-e1a1b28e0f28/virtuagym-0-0-1x_U007emarketing-0-6-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "el-pais": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/f2/ac/9ef2ac90-6d07-840d-bb93-0a69dc460d57/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "el-mundo": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/35/bc/7635bcb6-8c19-fe4b-6f62-24ad27067914/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "la-vanguardia": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/40/d1/d240d151-75ac-b7c9-9601-713564edf24a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

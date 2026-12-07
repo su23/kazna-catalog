@@ -1,6 +1,6 @@
 {
   "id": "kz-retail",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Kazakhstan Shops & Services",
@@ -139,6 +139,16 @@
       "logo": "https://catalog.kazna.app/packs/kz-retail/logos/indrive.png",
       "mcc": [4121],
       "website": "https://indrive.com"
+    },
+    {
+      "key": "invictus-fitness",
+      "name": { "en": "Invictus Fitness", "ru": "Invictus Fitness" },
+      "logo": "https://catalog.kazna.app/packs/kz-retail/logos/invictus-fitness.png",
+      "mcc": [7997],
+      "website": "https://invictus.kz",
+      "aliases": ["Invictus GO", "Invictus Girls", "Инвиктус"],
+      "countries": ["KZ", "KG", "UZ", "AZ"],
+      "category": "sport"
     }
   ]
 }

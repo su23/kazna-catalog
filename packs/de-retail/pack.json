@@ -1,6 +1,6 @@
 {
   "id": "de-retail",
-  "version": 6,
+  "version": 7,
   "type": "payees",
   "name": {
     "en": "Germany: Shops & Services",
@@ -309,6 +309,86 @@
       "aliases": ["My Hammer", "MyHammer.de", "My-Hammer"],
       "countries": ["DE", "AT"],
       "category": "services"
+    },
+    {
+      "key": "mcfit",
+      "name": { "en": "McFIT", "ru": "McFIT" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/mcfit.png",
+      "mcc": [7997],
+      "website": "https://www.mcfit.com",
+      "aliases": ["McFIT Fitnessstudio", "Макфит"],
+      "countries": ["DE", "AT", "ES", "IT", "PL"],
+      "category": "sport"
+    },
+    {
+      "key": "fitx",
+      "name": { "en": "FitX", "ru": "FitX" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/fitx.png",
+      "mcc": [7997],
+      "website": "https://www.fitx.de",
+      "aliases": ["FitX Deutschland", "Фитикс"],
+      "countries": ["DE"],
+      "category": "sport"
+    },
+    {
+      "key": "clever-fit",
+      "name": { "en": "clever fit", "ru": "clever fit" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/clever-fit.png",
+      "mcc": [7997],
+      "website": "https://www.clever-fit.com",
+      "aliases": ["cleverfit", "Клевер Фит"],
+      "countries": ["DE", "AT", "CH", "PL", "ES", "CZ", "HU"],
+      "category": "sport"
+    },
+    {
+      "key": "spiegel",
+      "name": { "en": "Der Spiegel", "ru": "Der Spiegel" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/spiegel.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.spiegel.de",
+      "aliases": ["spiegel", "spiegel+", "spiegel plus", "spiegel.de", "шпигель"],
+      "countries": ["DE", "AT", "CH"],
+      "category": "news"
+    },
+    {
+      "key": "zeit",
+      "name": { "en": "Die Zeit", "ru": "Die Zeit" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/zeit.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.zeit.de",
+      "aliases": ["zeit online", "zeit.de", "zeit verlag"],
+      "countries": ["DE", "AT", "CH"],
+      "category": "news"
+    },
+    {
+      "key": "bild",
+      "name": { "en": "Bild", "ru": "Bild" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/bild.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.bild.de",
+      "aliases": ["bild.de", "bildplus", "bild+", "bild zeitung", "axel springer bild"],
+      "countries": ["DE"],
+      "category": "news"
+    },
+    {
+      "key": "faz",
+      "name": { "en": "Frankfurter Allgemeine Zeitung", "ru": "Frankfurter Allgemeine Zeitung" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/faz.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.faz.net",
+      "aliases": ["f.a.z.", "faz.net", "faz+", "frankfurter allgemeine", "faz plus"],
+      "countries": ["DE"],
+      "category": "news"
+    },
+    {
+      "key": "sueddeutsche",
+      "name": { "en": "Süddeutsche Zeitung", "ru": "Süddeutsche Zeitung" },
+      "logo": "https://catalog.kazna.app/packs/de-retail/logos/sueddeutsche.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.sueddeutsche.de",
+      "aliases": ["sz plus", "sz.de", "sueddeutsche.de", "süddeutsche", "sueddeutsche zeitung"],
+      "countries": ["DE"],
+      "category": "news"
     }
   ]
 }

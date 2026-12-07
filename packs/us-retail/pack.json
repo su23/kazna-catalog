@@ -1,6 +1,6 @@
 {
   "id": "us-retail",
-  "version": 6,
+  "version": 7,
   "type": "payees",
   "name": {
     "en": "USA: Shops & Services",
@@ -490,6 +490,166 @@
       "aliases": ["Handy.com", "Handybook"],
       "countries": ["US", "CA"],
       "category": "services"
+    },
+    {
+      "key": "planet-fitness",
+      "name": { "en": "Planet Fitness", "ru": "Planet Fitness" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/planet-fitness.png",
+      "mcc": [7997],
+      "website": "https://www.planetfitness.com",
+      "aliases": ["Planet Fitness Holdings", "Планет Фитнес"],
+      "countries": ["US", "CA", "MX", "PA", "ES", "AU"],
+      "category": "sport"
+    },
+    {
+      "key": "la-fitness",
+      "name": { "en": "LA Fitness", "ru": "LA Fitness" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/la-fitness.png",
+      "mcc": [7997],
+      "website": "https://www.lafitness.com",
+      "aliases": ["L.A. Fitness", "Fitness International", "Club Studio", "ЛА Фитнес"],
+      "countries": ["US", "CA"],
+      "category": "sport"
+    },
+    {
+      "key": "crunch-fitness",
+      "name": { "en": "Crunch Fitness", "ru": "Crunch Fitness" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/crunch-fitness.png",
+      "mcc": [7997],
+      "website": "https://www.crunch.com",
+      "aliases": ["Crunch Gym", "Кранч Фитнес"],
+      "countries": ["US", "CA", "AU", "ES", "PT"],
+      "category": "sport"
+    },
+    {
+      "key": "equinox",
+      "name": { "en": "Equinox", "ru": "Equinox" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/equinox.png",
+      "mcc": [7997],
+      "website": "https://www.equinox.com",
+      "aliases": ["Equinox Fitness", "Equinox Holdings", "Эквинокс"],
+      "countries": ["US", "CA", "GB"],
+      "category": "sport"
+    },
+    {
+      "key": "life-time",
+      "name": { "en": "Life Time", "ru": "Life Time" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/life-time.png",
+      "mcc": [7997],
+      "website": "https://www.lifetime.life",
+      "aliases": ["Life Time Fitness", "LifeTime", "Lifetime Fitness", "LT Life Time"],
+      "countries": ["US", "CA"],
+      "category": "sport"
+    },
+    {
+      "key": "dicks-sporting-goods",
+      "name": { "en": "Dick's Sporting Goods", "ru": "Dick's Sporting Goods" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/dicks-sporting-goods.png",
+      "mcc": [5941, 5655],
+      "website": "https://www.dickssportinggoods.com",
+      "aliases": ["DICK'S", "Dicks", "DSG", "Dick's Sporting", "Дикс Спортинг Гудс"],
+      "countries": ["US"],
+      "category": "sport"
+    },
+    {
+      "key": "rei",
+      "name": { "en": "REI Co-op", "ru": "REI Co-op" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/rei.png",
+      "mcc": [5941, 5699],
+      "website": "https://www.rei.com",
+      "aliases": ["REI", "Recreational Equipment Inc", "REI.com", "РЕИ"],
+      "countries": ["US"],
+      "category": "sport"
+    },
+    {
+      "key": "academy-sports",
+      "name": { "en": "Academy Sports + Outdoors", "ru": "Academy Sports + Outdoors" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/academy-sports.png",
+      "mcc": [5941],
+      "website": "https://www.academy.com",
+      "aliases": ["Academy Sports", "Academy Sports and Outdoors", "academy.com"],
+      "countries": ["US"],
+      "category": "sport"
+    },
+    {
+      "key": "bass-pro-shops",
+      "name": { "en": "Bass Pro Shops", "ru": "Bass Pro Shops" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/bass-pro-shops.png",
+      "mcc": [5941, 5699],
+      "website": "https://www.basspro.com",
+      "aliases": ["Bass Pro", "Bass Pro Shops Outdoor World", "Басс Про Шопс"],
+      "countries": ["US", "CA"],
+      "category": "sport"
+    },
+    {
+      "key": "epic-pass",
+      "name": { "en": "Epic Pass", "ru": "Epic Pass" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/epic-pass.png",
+      "mcc": [7999, 7011],
+      "website": "https://www.epicpass.com",
+      "aliases": ["Vail Resorts", "Epic Day Pass", "My Epic", "EpicPass"],
+      "countries": ["US", "CA", "AU", "CH"],
+      "category": "sport"
+    },
+    {
+      "key": "ikon-pass",
+      "name": { "en": "Ikon Pass", "ru": "Ikon Pass" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/ikon-pass.png",
+      "mcc": [7999, 7011],
+      "website": "https://www.ikonpass.com",
+      "aliases": ["Alterra Mountain Company", "IKON"],
+      "countries": ["US", "CA", "AU", "JP", "CH", "AT", "IT", "CL", "NZ"],
+      "category": "sport"
+    },
+    {
+      "key": "new-york-times",
+      "name": { "en": "The New York Times", "ru": "The New York Times" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/new-york-times.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.nytimes.com",
+      "aliases": ["nytimes", "nyt", "new york times", "nytimes.com", "нью-йорк таймс", "nyt games", "nyt cooking"],
+      "countries": ["US"],
+      "category": "news"
+    },
+    {
+      "key": "wall-street-journal",
+      "name": { "en": "The Wall Street Journal", "ru": "The Wall Street Journal" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/wall-street-journal.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.wsj.com",
+      "aliases": ["wsj", "wall street journal", "wsj.com", "уолл-стрит джорнал"],
+      "countries": ["US"],
+      "category": "news"
+    },
+    {
+      "key": "washington-post",
+      "name": { "en": "The Washington Post", "ru": "The Washington Post" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/washington-post.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.washingtonpost.com",
+      "aliases": ["washington post", "wapo", "washingtonpost.com", "вашингтон пост"],
+      "countries": ["US"],
+      "category": "news"
+    },
+    {
+      "key": "the-atlantic",
+      "name": { "en": "The Atlantic", "ru": "The Atlantic" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/the-atlantic.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.theatlantic.com",
+      "aliases": ["atlantic magazine", "theatlantic.com", "the atlantic monthly"],
+      "countries": ["US"],
+      "category": "news"
+    },
+    {
+      "key": "new-yorker",
+      "name": { "en": "The New Yorker", "ru": "The New Yorker" },
+      "logo": "https://catalog.kazna.app/packs/us-retail/logos/new-yorker.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.newyorker.com",
+      "aliases": ["new yorker", "newyorker.com", "нью-йоркер"],
+      "countries": ["US"],
+      "category": "news"
     }
   ]
 }
