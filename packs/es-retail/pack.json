@@ -1,6 +1,6 @@
 {
   "id": "es-retail",
-  "version": 6,
+  "version": 7,
   "type": "payees",
   "name": {
     "en": "Spain: Shops & Services",
@@ -199,6 +199,66 @@
       "aliases": ["habitissimo.es"],
       "countries": ["ES"],
       "category": "services"
+    },
+    {
+      "key": "sprinter",
+      "name": { "en": "Sprinter", "ru": "Sprinter" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/sprinter.png",
+      "mcc": [5941, 5655],
+      "website": "https://www.sprintersports.com",
+      "aliases": ["Sprinter Sports", "Sprinter Megacentros del Deporte", "sprintersports.com"],
+      "countries": ["ES", "PT"],
+      "category": "sport"
+    },
+    {
+      "key": "vivagym",
+      "name": { "en": "VivaGym", "ru": "VivaGym" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/vivagym.png",
+      "mcc": [7997],
+      "website": "https://www.vivagym.com",
+      "aliases": ["Viva Gym", "VivaGym Group"],
+      "countries": ["ES", "PT"],
+      "category": "sport"
+    },
+    {
+      "key": "synergym",
+      "name": { "en": "Synergym", "ru": "Synergym" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/synergym.png",
+      "mcc": [7997],
+      "website": "https://www.synergym.es",
+      "aliases": ["Synergym Fit Together"],
+      "countries": ["ES", "PT"],
+      "category": "sport"
+    },
+    {
+      "key": "el-pais",
+      "name": { "en": "El País", "ru": "El País" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/el-pais.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://elpais.com",
+      "aliases": ["el pais", "elpais.com", "prisa noticias", "эль паис"],
+      "countries": ["ES"],
+      "category": "news"
+    },
+    {
+      "key": "el-mundo",
+      "name": { "en": "El Mundo", "ru": "El Mundo" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/el-mundo.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.elmundo.es",
+      "aliases": ["elmundo.es", "orbyt", "unidad editorial", "эль мундо"],
+      "countries": ["ES"],
+      "category": "news"
+    },
+    {
+      "key": "la-vanguardia",
+      "name": { "en": "La Vanguardia", "ru": "La Vanguardia" },
+      "logo": "https://catalog.kazna.app/packs/es-retail/logos/la-vanguardia.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.lavanguardia.com",
+      "aliases": ["lavanguardia.com"],
+      "countries": ["ES"],
+      "category": "news"
     }
   ]
 }

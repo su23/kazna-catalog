@@ -1,6 +1,6 @@
 {
   "id": "gb-retail",
-  "version": 5,
+  "version": 6,
   "type": "payees",
   "name": {
     "en": "UK: Shops & Services",
@@ -384,6 +384,76 @@
       "aliases": ["My Builder", "MyBuilder.com"],
       "countries": ["GB"],
       "category": "services"
+    },
+    {
+      "key": "puregym",
+      "name": { "en": "PureGym", "ru": "PureGym" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/puregym.png",
+      "mcc": [7997],
+      "website": "https://www.puregym.com",
+      "aliases": ["Pure Gym", "ПьюрДжим"],
+      "countries": ["GB", "DK", "NO", "CH", "AE", "SA", "US"],
+      "category": "sport"
+    },
+    {
+      "key": "the-gym-group",
+      "name": { "en": "The Gym Group", "ru": "The Gym Group" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/the-gym-group.png",
+      "mcc": [7997],
+      "website": "https://www.thegymgroup.com",
+      "aliases": ["Gym Group"],
+      "countries": ["GB"],
+      "category": "sport"
+    },
+    {
+      "key": "david-lloyd",
+      "name": { "en": "David Lloyd Clubs", "ru": "David Lloyd Clubs" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/david-lloyd.png",
+      "mcc": [7997],
+      "website": "https://www.davidlloyd.co.uk",
+      "aliases": ["David Lloyd", "David Lloyd Leisure", "Дэвид Ллойд"],
+      "countries": ["GB", "IE", "NL", "BE", "FR", "ES", "DE", "IT", "CH"],
+      "category": "sport"
+    },
+    {
+      "key": "sports-direct",
+      "name": { "en": "Sports Direct", "ru": "Sports Direct" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/sports-direct.png",
+      "mcc": [5941, 5655],
+      "website": "https://www.sportsdirect.com",
+      "aliases": ["SportsDirect", "sportsdirect.com", "Спортс Директ"],
+      "countries": ["GB", "IE", "BE", "NL", "AT", "PT", "ES", "MY", "AU"],
+      "category": "sport"
+    },
+    {
+      "key": "guardian",
+      "name": { "en": "The Guardian", "ru": "The Guardian" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/guardian.png",
+      "mcc": [5968, 5192, 8398],
+      "website": "https://www.theguardian.com",
+      "aliases": ["guardian", "theguardian.com", "guardian news & media", "гардиан"],
+      "countries": ["GB", "US", "AU"],
+      "category": "news"
+    },
+    {
+      "key": "the-times",
+      "name": { "en": "The Times", "ru": "The Times" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/the-times.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.thetimes.com",
+      "aliases": ["the times uk", "thetimes.com", "times digital", "the sunday times", "times media"],
+      "countries": ["GB"],
+      "category": "news"
+    },
+    {
+      "key": "telegraph",
+      "name": { "en": "The Telegraph", "ru": "The Telegraph" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/telegraph.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.telegraph.co.uk",
+      "aliases": ["telegraph", "daily telegraph", "telegraph.co.uk", "telegraph media group", "телеграф"],
+      "countries": ["GB"],
+      "category": "news"
     }
   ]
 }

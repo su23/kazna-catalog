@@ -1,0 +1,51 @@
+{
+  "id": "ru-media",
+  "version": 1,
+  "type": "payees",
+  "name": {
+    "en": "News & Media",
+    "ru": "Новости и СМИ"
+  },
+  "payees": [
+    {
+      "key": "kommersant",
+      "name": { "en": "Kommersant", "ru": "Коммерсантъ" },
+      "logo": "https://catalog.kazna.app/packs/ru-media/logos/kommersant.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.kommersant.ru",
+      "aliases": ["коммерсант", "kommersant.ru", "ид коммерсантъ"]
+    },
+    {
+      "key": "vedomosti",
+      "name": { "en": "Vedomosti", "ru": "Ведомости" },
+      "logo": "https://catalog.kazna.app/packs/ru-media/logos/vedomosti.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.vedomosti.ru",
+      "aliases": ["ведомости.ру", "бизнес ньюс медиа"]
+    },
+    {
+      "key": "rbc-pro",
+      "name": { "en": "RBC Pro", "ru": "РБК Pro" },
+      "logo": "https://catalog.kazna.app/packs/ru-media/logos/rbc-pro.png",
+      "mcc": [5968, 5815],
+      "website": "https://pro.rbc.ru",
+      "aliases": ["рбк про", "pro.rbc.ru"]
+    },
+    {
+      "key": "izvestia",
+      "name": { "en": "Izvestia", "ru": "Известия" },
+      "logo": "https://catalog.kazna.app/packs/ru-media/logos/izvestia.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://iz.ru",
+      "aliases": ["iz.ru", "известия iz"]
+    },
+    {
+      "key": "expert",
+      "name": { "en": "Expert", "ru": "Эксперт" },
+      "logo": "https://catalog.kazna.app/packs/ru-media/logos/expert.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://expert.ru",
+      "aliases": ["журнал эксперт", "expert.ru", "эксперт медиа"]
+    }
+  ]
+}

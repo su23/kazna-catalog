@@ -137,5 +137,12 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "macfit": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/dd/41/d7dd4132-cae0-a6e5-4aba-d5f2a186cfbf/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

@@ -143,5 +143,12 @@
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
     "note": "shared key, logo copied from ru-taxi-services"
+  },
+  "invictus-fitness": {
+    "source": "https://invictus.kz/apple-touch-icon.png?v=2",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

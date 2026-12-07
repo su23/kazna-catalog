@@ -303,5 +303,54 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "puregym": {
+    "source": "https://www.puregym.com/assets/favicon/apple-touch-icon.png",
+    "kind": "brand site logo",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "the-gym-group": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/c7/b4/95c7b474-5a05-f21c-675f-5dade92928fa/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "david-lloyd": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/bb/54/99bb5495-396b-0bc7-d8a3-d51e391a8832/AppIcon-1x_U007emarketing-0-6-0-85-220-0.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "sports-direct": {
+    "source": "https://commons.wikimedia.org/wiki/File:Sports_Direct_logo_2020.svg",
+    "kind": "Wikimedia Commons",
+    "licence": "CC BY-SA; trademark",
+    "fetched": "2026-12-06",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "guardian": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/86/99/6c8699f7-2ffb-f418-22f9-b700cd4cecf0/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "the-times": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/93/00/bb/9300bbe9-f16e-56e7-6486-1ebda1acf3f6/AppIcon-UK-0-0-1x_U007epad-0-1-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "telegraph": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/b0/32/10b0324b-29ae-9844-4a4c-b70a819170b0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-06",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
   }
 }

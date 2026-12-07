@@ -1,0 +1,43 @@
+{
+  "id": "ru-sport",
+  "version": 1,
+  "type": "payees",
+  "name": {
+    "en": "Sport & Outdoor",
+    "ru": "Спорттовары и туризм"
+  },
+  "payees": [
+    {
+      "key": "kant",
+      "name": { "en": "Kant", "ru": "Кант" },
+      "logo": "https://catalog.kazna.app/packs/ru-sport/logos/kant.png",
+      "mcc": [5941, 5655],
+      "website": "https://www.kant.ru",
+      "aliases": ["Спортивные магазины Кант", "kant.ru"]
+    },
+    {
+      "key": "trial-sport",
+      "name": { "en": "Trial-Sport", "ru": "Триал-Спорт" },
+      "logo": "https://catalog.kazna.app/packs/ru-sport/logos/trial-sport.png",
+      "mcc": [5941, 5940],
+      "website": "https://trial-sport.ru",
+      "aliases": ["Trial Sport", "Триал Спорт", "ТриалСпорт", "trial-sport.ru"]
+    },
+    {
+      "key": "alpindustria",
+      "name": { "en": "Alpindustria", "ru": "Альпиндустрия" },
+      "logo": "https://catalog.kazna.app/packs/ru-sport/logos/alpindustria.png",
+      "mcc": [5941, 5699],
+      "website": "https://alpindustria.ru",
+      "aliases": ["Alpindustriya", "Альп Индустрия"]
+    },
+    {
+      "key": "fitmost",
+      "name": { "en": "Fitmost", "ru": "Фитмост" },
+      "logo": "https://catalog.kazna.app/packs/ru-sport/logos/fitmost.png",
+      "mcc": [7997, 5818],
+      "website": "https://fitmost.ru",
+      "aliases": ["Фит Мост", "fitmost.ru"]
+    }
+  ]
+}

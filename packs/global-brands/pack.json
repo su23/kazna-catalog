@@ -1,6 +1,6 @@
 {
   "id": "global-brands",
-  "version": 5,
+  "version": 6,
   "type": "payees",
   "name": {
     "en": "Global Brands",
@@ -411,6 +411,194 @@
       "aliases": ["5asec", "5 a sec", "5 à sec", "Pressing 5àsec", "Tintorería 5àsec"],
       "countries": ["FR", "ES", "PT", "CH", "LU", "GR", "HU", "RO", "RS", "GE", "AE", "SA", "EG", "BR", "AR", "CL"],
       "category": "services"
+    },
+    {
+      "key": "strava",
+      "name": { "en": "Strava", "ru": "Strava" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/strava.png",
+      "mcc": [5818, 7372],
+      "website": "https://www.strava.com",
+      "aliases": ["Strava Subscription", "Страва"],
+      "category": "sport"
+    },
+    {
+      "key": "classpass",
+      "name": { "en": "ClassPass", "ru": "ClassPass" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/classpass.png",
+      "mcc": [7997, 7999],
+      "website": "https://classpass.com",
+      "aliases": ["Class Pass", "Классспасс", "КлассПасс"],
+      "countries": ["US", "CA", "GB", "IE", "AU", "DE", "FR", "ES", "NL", "IT", "AE", "SG", "JP"],
+      "category": "sport"
+    },
+    {
+      "key": "peloton",
+      "name": { "en": "Peloton", "ru": "Peloton" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/peloton.png",
+      "mcc": [5941, 5818],
+      "website": "https://www.onepeloton.com",
+      "aliases": ["Peloton Interactive", "Peloton App", "Пелотон"],
+      "countries": ["US", "CA", "GB", "DE", "AT", "AU"],
+      "category": "sport"
+    },
+    {
+      "key": "wellhub",
+      "name": { "en": "Wellhub", "ru": "Wellhub" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/wellhub.png",
+      "mcc": [7997, 7999],
+      "website": "https://wellhub.com",
+      "aliases": ["Gympass", "Gym Pass", "Велхаб", "Гимпасс"],
+      "countries": ["US", "BR", "MX", "AR", "CL", "CO", "GB", "IE", "DE", "ES", "IT", "PT", "FR"],
+      "category": "sport"
+    },
+    {
+      "key": "anytime-fitness",
+      "name": { "en": "Anytime Fitness", "ru": "Anytime Fitness" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/anytime-fitness.png",
+      "mcc": [7997],
+      "website": "https://www.anytimefitness.com",
+      "aliases": ["Энитайм Фитнес"],
+      "countries": ["US", "CA", "GB", "IE", "NL", "ES", "DE", "AU", "NZ", "JP", "IN", "MX"],
+      "category": "sport"
+    },
+    {
+      "key": "orangetheory",
+      "name": { "en": "Orangetheory Fitness", "ru": "Orangetheory Fitness" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/orangetheory.png",
+      "mcc": [7997],
+      "website": "https://www.orangetheory.com",
+      "aliases": ["Orangetheory", "OTF", "Orange Theory", "Орандж Теори"],
+      "countries": ["US", "CA", "GB", "AU", "MX", "ES", "DE", "AE", "IN"],
+      "category": "sport"
+    },
+    {
+      "key": "basic-fit",
+      "name": { "en": "Basic-Fit", "ru": "Basic-Fit" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/basic-fit.png",
+      "mcc": [7997],
+      "website": "https://www.basic-fit.com",
+      "aliases": ["Basic Fit", "BasicFit", "Бейсик Фит"],
+      "countries": ["NL", "BE", "LU", "FR", "ES", "DE"],
+      "category": "sport"
+    },
+    {
+      "key": "intersport",
+      "name": { "en": "Intersport", "ru": "Intersport" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/intersport.png",
+      "mcc": [5941, 5655],
+      "website": "https://www.intersport.com",
+      "aliases": ["Интерспорт"],
+      "countries": ["FR", "DE", "AT", "CH", "IT", "NL", "BE", "FI", "SE", "NO", "DK", "GR", "PL", "CZ", "ES", "GB", "TR", "KZ"],
+      "category": "sport"
+    },
+    {
+      "key": "jd-sports",
+      "name": { "en": "JD Sports", "ru": "JD Sports" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/jd-sports.png",
+      "mcc": [5941, 5661, 5651],
+      "website": "https://www.jdsports.co.uk",
+      "aliases": ["JD Sports Fashion", "ДжейДи Спортс"],
+      "countries": ["GB", "IE", "FR", "ES", "DE", "NL", "IT", "PT", "BE", "US", "AU", "MY"],
+      "category": "sport"
+    },
+    {
+      "key": "urban-sports-club",
+      "name": { "en": "Urban Sports Club", "ru": "Urban Sports Club" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/urban-sports-club.png",
+      "mcc": [7997, 7999],
+      "website": "https://urbansportsclub.com",
+      "aliases": ["Urban Sports", "Урбан Спортс Клаб"],
+      "countries": ["DE", "AT", "FR", "ES", "IT", "NL", "PT", "BE"],
+      "category": "sport"
+    },
+    {
+      "key": "zwift",
+      "name": { "en": "Zwift", "ru": "Zwift" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/zwift.png",
+      "mcc": [5818, 7372],
+      "website": "https://www.zwift.com",
+      "aliases": ["Zwift Inc", "Звифт"],
+      "category": "sport"
+    },
+    {
+      "key": "economist",
+      "name": { "en": "The Economist", "ru": "The Economist" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/economist.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.economist.com",
+      "aliases": ["economist", "economist.com", "the economist group", "экономист"],
+      "countries": ["GB", "US", "DE", "FR", "ES"],
+      "category": "news"
+    },
+    {
+      "key": "financial-times",
+      "name": { "en": "Financial Times", "ru": "Financial Times" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/financial-times.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.ft.com",
+      "aliases": ["ft.com", "financial times ltd", "файненшл таймс"],
+      "countries": ["GB", "US", "DE", "FR", "ES"],
+      "category": "news"
+    },
+    {
+      "key": "bloomberg",
+      "name": { "en": "Bloomberg", "ru": "Bloomberg" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/bloomberg.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.bloomberg.com",
+      "aliases": ["bloomberg.com", "bloomberg media", "bloomberg businessweek", "блумберг"],
+      "countries": ["US", "GB", "DE", "FR", "ES"],
+      "category": "news"
+    },
+    {
+      "key": "pressreader",
+      "name": { "en": "PressReader", "ru": "PressReader" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/pressreader.png",
+      "mcc": [5815, 5968, 5192],
+      "website": "https://www.pressreader.com",
+      "aliases": ["press reader", "pressreader.com"],
+      "countries": ["US", "GB", "DE", "FR", "ES", "CA"],
+      "category": "news"
+    },
+    {
+      "key": "readly",
+      "name": { "en": "Readly", "ru": "Readly" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/readly.png",
+      "mcc": [5815, 5968, 5192],
+      "website": "https://readly.com",
+      "aliases": ["readly.com", "readly ab", "cafeyn"],
+      "countries": ["GB", "DE", "SE", "US", "FR", "ES"],
+      "category": "news"
+    },
+    {
+      "key": "zinio",
+      "name": { "en": "ZINIO", "ru": "ZINIO" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/zinio.png",
+      "mcc": [5815, 5968, 5192],
+      "website": "https://www.zinio.com",
+      "aliases": ["zinio.com", "zinio unlimited", "зинио"],
+      "countries": ["US", "GB", "DE", "FR", "ES"],
+      "category": "news"
+    },
+    {
+      "key": "substack",
+      "name": { "en": "Substack", "ru": "Substack" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/substack.png",
+      "mcc": [5815, 5968],
+      "website": "https://substack.com",
+      "aliases": ["substack.com", "substack inc"],
+      "countries": ["US", "GB", "DE", "FR", "ES"],
+      "category": "news"
+    },
+    {
+      "key": "medium",
+      "name": { "en": "Medium", "ru": "Medium" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/medium.png",
+      "mcc": [5815, 5968],
+      "website": "https://medium.com",
+      "aliases": ["medium.com", "a medium corporation", "medium membership"],
+      "countries": ["US", "GB", "DE", "FR", "ES"],
+      "category": "news"
     }
   ]
 }

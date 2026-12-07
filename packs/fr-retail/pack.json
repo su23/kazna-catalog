@@ -1,6 +1,6 @@
 {
   "id": "fr-retail",
-  "version": 6,
+  "version": 7,
   "type": "payees",
   "name": {
     "en": "France: Shops & Services",
@@ -344,6 +344,76 @@
       "aliases": ["Yoojo.fr"],
       "countries": ["FR"],
       "category": "services"
+    },
+    {
+      "key": "fitness-park",
+      "name": { "en": "Fitness Park", "ru": "Fitness Park" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/fitness-park.png",
+      "mcc": [7997],
+      "website": "https://www.fitnesspark.fr",
+      "aliases": ["FitnessPark", "Фитнес Парк"],
+      "countries": ["FR", "ES", "BE", "MA", "PT"],
+      "category": "sport"
+    },
+    {
+      "key": "l-orange-bleue",
+      "name": { "en": "L'Orange Bleue", "ru": "L'Orange Bleue" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/l-orange-bleue.png",
+      "mcc": [7997],
+      "website": "https://www.lorangebleue.fr",
+      "aliases": ["Orange Bleue", "L Orange Bleue", "lorangebleue"],
+      "countries": ["FR"],
+      "category": "sport"
+    },
+    {
+      "key": "keepcool",
+      "name": { "en": "Keepcool", "ru": "Keepcool" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/keepcool.png",
+      "mcc": [7997],
+      "website": "https://www.keepcool.fr",
+      "aliases": ["Keep Cool"],
+      "countries": ["FR"],
+      "category": "sport"
+    },
+    {
+      "key": "le-monde",
+      "name": { "en": "Le Monde", "ru": "Le Monde" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/le-monde.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.lemonde.fr",
+      "aliases": ["lemonde.fr", "le monde abonnement", "journal le monde", "ле монд"],
+      "countries": ["FR"],
+      "category": "news"
+    },
+    {
+      "key": "le-figaro",
+      "name": { "en": "Le Figaro", "ru": "Le Figaro" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/le-figaro.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.lefigaro.fr",
+      "aliases": ["lefigaro.fr", "figaro", "le figaro premium", "фигаро"],
+      "countries": ["FR"],
+      "category": "news"
+    },
+    {
+      "key": "mediapart",
+      "name": { "en": "Mediapart", "ru": "Mediapart" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/mediapart.png",
+      "mcc": [5968, 5815],
+      "website": "https://www.mediapart.fr",
+      "aliases": ["mediapart.fr", "médiapart"],
+      "countries": ["FR"],
+      "category": "news"
+    },
+    {
+      "key": "les-echos",
+      "name": { "en": "Les Echos", "ru": "Les Echos" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/les-echos.png",
+      "mcc": [5968, 5192, 5994],
+      "website": "https://www.lesechos.fr",
+      "aliases": ["lesechos.fr", "groupe les echos"],
+      "countries": ["FR"],
+      "category": "news"
     }
   ]
 }

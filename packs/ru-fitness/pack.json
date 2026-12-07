@@ -1,6 +1,6 @@
 {
   "id": "ru-fitness",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Russian Fitness Clubs",
@@ -55,6 +55,14 @@
       "logo": "https://catalog.kazna.app/packs/ru-fitness/logos/terfit.png",
       "mcc": [7997],
       "website": "https://terfit.ru"
+    },
+    {
+      "key": "brightfit",
+      "name": { "en": "BrightFit", "ru": "BrightFit" },
+      "logo": "https://catalog.kazna.app/packs/ru-fitness/logos/brightfit.png",
+      "mcc": [7997],
+      "website": "https://brightfit.ru",
+      "aliases": ["Bright Fit", "Брайт Фит", "БрайтФит", "Bitafit"]
     }
   ]
 }
