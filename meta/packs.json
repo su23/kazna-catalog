@@ -79,6 +79,7 @@
   "work-tools":          { "rank": 520, "countries": [], "category": "work-tools" },
   "cloud-storage":       { "rank": 530, "countries": [], "category": "hosting" },
   "cloud-hosting":       { "rank": 540, "countries": [], "category": "hosting" },
+  "vehicle-makes":       { "rank": 545, "countries": [], "category": "vehicles" },
 
   "kz-retail":           { "rank": 550, "countries": ["KZ"], "category": "groceries" },
   "kz-utilities":        { "rank": 560, "countries": ["KZ"], "category": "utilities" },

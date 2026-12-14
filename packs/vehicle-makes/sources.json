@@ -1,0 +1,449 @@
+{
+  "lada": {
+    "source": "https://www.lada.ru/ (header, inline SVG)",
+    "kind": "brand site inline SVG",
+    "licence": "trademark",
+    "note": "the oval boat emblem alone (first path), site colour #4C5865",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "toyota": {
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_logo_%28Red%29.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the emblem alone, without the wordmark"
+  },
+  "kia": {
+    "source": "https://commons.wikimedia.org/wiki/File:KIA_logo3.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "hyundai": {
+    "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Company_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the H emblem alone, without the wordmark"
+  },
+  "haval": {
+    "source": "https://commons.wikimedia.org/wiki/File:Haval_2023_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "chery": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chery_symbol.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "geely": {
+    "source": "https://commons.wikimedia.org/wiki/File:Geely_Auto_2023.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the emblem alone, without the wordmark"
+  },
+  "volkswagen": {
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_logo_2019.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "renault": {
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_2021.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "skoda": {
+    "source": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Auto.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the winged-arrow roundel alone, without the wordmark"
+  },
+  "nissan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nissan_2020_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mitsubishi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_motors_new_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the three diamonds alone, without the wordmark"
+  },
+  "mazda": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_logo_2024_%28vertical%29.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the emblem alone, without the wordmark"
+  },
+  "bmw": {
+    "source": "https://commons.wikimedia.org/wiki/File:BMW.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mercedes-benz": {
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_Star_2022.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "audi": {
+    "source": "https://commons.wikimedia.org/wiki/File:Audi-Logo_2016.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ford": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_logo_flat.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "chevrolet": {
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_bowtie_2023.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "exeed": {
+    "source": "https://exeed.ru/images/icons/sprite.svg#logo-single",
+    "kind": "brand site SVG",
+    "licence": "trademark",
+    "note": "no Commons SVG (only a PNG wordmark)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "omoda": {
+    "source": "https://commons.wikimedia.org/wiki/File:Omoda_wordmark.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "jaecoo": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jaecoo_wordmark.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "changan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Changan_icon.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tank": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tank_%28Great_Wall_Motor_brand%29_logo%2C_Chinese_and_Russian_market.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "jetour": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jetour_logomark.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tenet": {
+    "source": "https://tenet.ru/images/icons/sprite.svg#logo",
+    "kind": "brand site SVG",
+    "licence": "trademark",
+    "note": "site colour #3E3A39",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "lexus": {
+    "source": "https://commons.wikimedia.org/wiki/File:Lexus_Logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "honda": {
+    "source": "https://commons.wikimedia.org/wiki/File:Honda_auto_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "subaru": {
+    "source": "https://commons.wikimedia.org/wiki/File:Subaru_logo_%28transparent%29.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the emblem alone, without the wordmark"
+  },
+  "suzuki": {
+    "source": "https://commons.wikimedia.org/wiki/File:Suzuki_logo_2025_%28symbol%29.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "volvo": {
+    "source": "https://commons.wikimedia.org/wiki/File:Volvo-Iron-Mark-Black.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "land-rover": {
+    "source": "https://commons.wikimedia.org/wiki/File:Land_Rover_2023.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "porsche": {
+    "source": "https://cdn.ui.porsche.com/porsche-design-system/crest/porsche-crest.19b4292@3x.webp",
+    "kind": "brand design system (Porsche Design System crest, 90x120)",
+    "licence": "trademark",
+    "note": "the crest exists only as raster in the design system; 120 px tall, downscaled, not upscaled",
+    "fetched": "2026-12-14",
+    "processing": "fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "moskvich": {
+    "source": "https://static.rustore.ru/2025/10/6/a3/apk/2063648832/content/ICON/34d86df5-762d-4e8f-9d59-f59ea161d38e.jpg",
+    "kind": "RuStore icon («Мой Москвич», com.ekacarmobapp, Digital Automotive Solutions), 512 px",
+    "licence": "trademark",
+    "note": "last resort: Commons has only the Soviet script logo; moskvich-auto.ru's certificate isn't trusted here",
+    "fetched": "2026-12-14",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "uaz": {
+    "source": "https://www.uaz.ru/favicon.svg",
+    "kind": "brand site SVG",
+    "licence": "trademark",
+    "note": "rendered with headless Chrome (gradients); the emblem alone, without the УАЗ wordmark",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "infiniti": {
+    "source": "https://commons.wikimedia.org/wiki/File:Infiniti_logo_2023.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the emblem alone, without the wordmark"
+  },
+  "peugeot": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/6f/c1/b36fc1bb-8aba-775b-69cc-4349c8fe0eef/AppIcon-Peugeot-0-0-1x_U007emarketing-0-0-0-6-0-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon (MyPeugeot 2.0, id6447287291, Automobiles Peugeot)",
+    "licence": "trademark",
+    "note": "last resort: the 2021 lion shield is not on Commons, peugeot.com/.fr serve only 100-140 px rasters",
+    "fetched": "2026-12-14",
+    "processing": "white tile removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "citroen": {
+    "source": "https://commons.wikimedia.org/wiki/File:Citroen_2022.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the emblem alone, without the wordmark"
+  },
+  "opel": {
+    "source": "https://commons.wikimedia.org/wiki/File:Opel_logo_2023.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the emblem alone, without the wordmark"
+  },
+  "jeep": {
+    "source": "https://commons.wikimedia.org/wiki/File:Jeep_wordmark.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tesla": {
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_T_symbol.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "byd": {
+    "source": "https://commons.wikimedia.org/wiki/File:BYD_Auto_2022_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "li-auto": {
+    "source": "https://commons.wikimedia.org/wiki/File:Li_Auto_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "zeekr": {
+    "source": "https://commons.wikimedia.org/wiki/File:Zeekr_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "voyah": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/49/65/0c/49650c21-bf8a-3aa2-2c6b-ae8decb40615/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon (VOYAH, id6739160658, the brand's connected-car app)",
+    "licence": "trademark",
+    "note": "last resort: no Commons SVG; voyah.ru / voyah.com.cn serve only 121-172 px rasters",
+    "fetched": "2026-12-14",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "hongqi": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/0e/1d/b10e1d00-52a0-ac86-48f1-a221f58460d4/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon (红旗智联, id1290658161, China FAW Corporation)",
+    "licence": "trademark",
+    "note": "last resort: no Commons SVG; hongqi-auto.ru unreachable",
+    "fetched": "2026-12-14",
+    "processing": "white tile removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "genesis": {
+    "source": "https://cms-static.genesis.com/oneweb/20261209061751/assets/logo_footer-BybBGRkJ.svg",
+    "kind": "brand site SVG",
+    "licence": "trademark",
+    "note": "footer wings drawn white on dark; recoloured black for the light plate, the dark shield fill dropped",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "daewoo": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_wordmark_DAEWOO_Motors_%282002-2016%29.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "solaris": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/82/d3/7582d390-f2bd-de10-452c-04590beef0ed/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon («Solaris. Цифровой автомобиль», id6670316643, TES LAB LLC)",
+    "licence": "trademark",
+    "note": "last resort: no Commons SVG and no official site found; the app is the brand's telematics app made by a contractor — worth a check by the owner",
+    "fetched": "2026-12-14",
+    "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "belgee": {
+    "source": "https://belgee.ru/images/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "trademark",
+    "note": "the BG emblem alone, without the wordmark",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "jac": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/1f/c5/d91fc506-ecae-0f31-a682-5d9b62e10187/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/1024x1024bb.png",
+    "kind": "App Store icon (JAC, id6478150034, JAC Italy)",
+    "licence": "trademark",
+    "note": "last resort: no Commons SVG; jac.ru unreachable. The black wordmark taken from the grey gradient tile (alpha from darkness)",
+    "fetched": "2026-12-14",
+    "processing": "cropped to the wordmark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "mini": {
+    "source": "https://commons.wikimedia.org/wiki/File:MINI_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "cadillac": {
+    "source": "https://commons.wikimedia.org/wiki/File:Cadillac_Logo_2021.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the crest alone, without the wordmark"
+  },
+  "dongfeng": {
+    "source": "https://commons.wikimedia.org/wiki/File:Dongfeng_Motor_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the emblem alone, without the wordmark"
+  },
+  "yamaha": {
+    "source": "https://commons.wikimedia.org/wiki/File:Yamaha_Motor_2025.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the tuning-fork emblem alone, without the wordmark"
+  },
+  "kawasaki": {
+    "source": "https://commons.wikimedia.org/wiki/File:Kawasaki_Motors_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin",
+    "note": "the wordmark (Kawasaki Motors logo)"
+  },
+  "ducati": {
+    "source": "https://commons.wikimedia.org/wiki/File:Ducati_red_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "harley-davidson": {
+    "source": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_orange_logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "white box removed from the corners, rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "ktm": {
+    "source": "https://commons.wikimedia.org/wiki/File:KTM-Logo.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "triumph": {
+    "source": "https://commons.wikimedia.org/wiki/File:Logo_Triumph.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "royal-enfield": {
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_logo_new.svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "trademark (Commons file)",
+    "fetched": "2026-12-14",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  }
+}

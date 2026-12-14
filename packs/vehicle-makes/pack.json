@@ -1,0 +1,484 @@
+{
+  "id": "vehicle-makes",
+  "version": 1,
+  "type": "payees",
+  "name": {
+    "en": "Car & Motorbike Makes",
+    "ru": "Марки авто и мото"
+  },
+  "payees": [
+    {
+      "key": "lada",
+      "name": { "en": "Lada", "ru": "Lada" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/lada.png",
+      "mcc": [5511],
+      "website": "https://www.lada.ru",
+      "aliases": ["Лада", "ВАЗ", "АвтоВАЗ", "Жигули", "LADA"]
+    },
+    {
+      "key": "toyota",
+      "name": { "en": "Toyota", "ru": "Toyota" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/toyota.png",
+      "mcc": [5511],
+      "website": "https://www.toyota-global.com",
+      "aliases": ["Тойота"]
+    },
+    {
+      "key": "kia",
+      "name": { "en": "Kia", "ru": "Kia" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/kia.png",
+      "mcc": [5511],
+      "website": "https://www.kia.com",
+      "aliases": ["Киа", "Кия"]
+    },
+    {
+      "key": "hyundai",
+      "name": { "en": "Hyundai", "ru": "Hyundai" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/hyundai.png",
+      "mcc": [5511],
+      "website": "https://www.hyundai.com",
+      "aliases": ["Хендай", "Хёндэ", "Хундай", "Хюндай"]
+    },
+    {
+      "key": "haval",
+      "name": { "en": "Haval", "ru": "Haval" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/haval.png",
+      "mcc": [5511],
+      "website": "https://haval.ru",
+      "aliases": ["Хавал", "Хавейл", "GWM"]
+    },
+    {
+      "key": "chery",
+      "name": { "en": "Chery", "ru": "Chery" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/chery.png",
+      "mcc": [5511],
+      "website": "https://chery.ru",
+      "aliases": ["Чери"]
+    },
+    {
+      "key": "geely",
+      "name": { "en": "Geely", "ru": "Geely" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/geely.png",
+      "mcc": [5511],
+      "website": "https://global.geely.com",
+      "aliases": ["Джили"]
+    },
+    {
+      "key": "volkswagen",
+      "name": { "en": "Volkswagen", "ru": "Volkswagen" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/volkswagen.png",
+      "mcc": [5511],
+      "website": "https://www.volkswagen.com",
+      "aliases": ["Фольксваген", "VW"]
+    },
+    {
+      "key": "renault",
+      "name": { "en": "Renault", "ru": "Renault" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/renault.png",
+      "mcc": [5511],
+      "website": "https://www.renault.com",
+      "aliases": ["Рено"]
+    },
+    {
+      "key": "skoda",
+      "name": { "en": "Škoda", "ru": "Škoda" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/skoda.png",
+      "mcc": [5511],
+      "website": "https://www.skoda-auto.com",
+      "aliases": ["Skoda", "Шкода"]
+    },
+    {
+      "key": "nissan",
+      "name": { "en": "Nissan", "ru": "Nissan" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/nissan.png",
+      "mcc": [5511],
+      "website": "https://www.nissan-global.com",
+      "aliases": ["Ниссан"]
+    },
+    {
+      "key": "mitsubishi",
+      "name": { "en": "Mitsubishi", "ru": "Mitsubishi" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/mitsubishi.png",
+      "mcc": [5511],
+      "website": "https://www.mitsubishi-motors.com",
+      "aliases": ["Мицубиси", "Мицубиши"]
+    },
+    {
+      "key": "mazda",
+      "name": { "en": "Mazda", "ru": "Mazda" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/mazda.png",
+      "mcc": [5511],
+      "website": "https://www.mazda.com",
+      "aliases": ["Мазда"]
+    },
+    {
+      "key": "bmw",
+      "name": { "en": "BMW", "ru": "BMW" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/bmw.png",
+      "mcc": [5511, 5571],
+      "website": "https://www.bmw.com",
+      "aliases": ["БМВ", "BMW Motorrad"]
+    },
+    {
+      "key": "mercedes-benz",
+      "name": { "en": "Mercedes-Benz", "ru": "Mercedes-Benz" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/mercedes-benz.png",
+      "mcc": [5511],
+      "website": "https://www.mercedes-benz.com",
+      "aliases": ["Мерседес", "Мерседес-Бенц", "Mercedes"]
+    },
+    {
+      "key": "audi",
+      "name": { "en": "Audi", "ru": "Audi" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/audi.png",
+      "mcc": [5511],
+      "website": "https://www.audi.com",
+      "aliases": ["Ауди"]
+    },
+    {
+      "key": "ford",
+      "name": { "en": "Ford", "ru": "Ford" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/ford.png",
+      "mcc": [5511],
+      "website": "https://www.ford.com",
+      "aliases": ["Форд"]
+    },
+    {
+      "key": "chevrolet",
+      "name": { "en": "Chevrolet", "ru": "Chevrolet" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/chevrolet.png",
+      "mcc": [5511],
+      "website": "https://www.chevrolet.com",
+      "aliases": ["Шевроле"]
+    },
+    {
+      "key": "exeed",
+      "name": { "en": "Exeed", "ru": "Exeed" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/exeed.png",
+      "mcc": [5511],
+      "website": "https://exeed.ru",
+      "aliases": ["Эксид", "EXEED"]
+    },
+    {
+      "key": "omoda",
+      "name": { "en": "Omoda", "ru": "Omoda" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/omoda.png",
+      "mcc": [5511],
+      "website": "https://omoda.ru",
+      "aliases": ["Омода"]
+    },
+    {
+      "key": "jaecoo",
+      "name": { "en": "Jaecoo", "ru": "Jaecoo" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/jaecoo.png",
+      "mcc": [5511],
+      "website": "https://jaecoo.ru",
+      "aliases": ["Джейку", "Джаеку"]
+    },
+    {
+      "key": "changan",
+      "name": { "en": "Changan", "ru": "Changan" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/changan.png",
+      "mcc": [5511],
+      "website": "https://changan.ru",
+      "aliases": ["Чанган", "Чанъань"]
+    },
+    {
+      "key": "tank",
+      "name": { "en": "Tank", "ru": "Tank" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/tank.png",
+      "mcc": [5511],
+      "website": "https://tank.ru",
+      "aliases": ["Танк", "GWM Tank"]
+    },
+    {
+      "key": "jetour",
+      "name": { "en": "Jetour", "ru": "Jetour" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/jetour.png",
+      "mcc": [5511],
+      "website": "https://jetour.ru",
+      "aliases": ["Джетур"]
+    },
+    {
+      "key": "tenet",
+      "name": { "en": "Tenet", "ru": "Tenet" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/tenet.png",
+      "mcc": [5511],
+      "website": "https://tenet.ru",
+      "aliases": ["Тенет", "TENET"]
+    },
+    {
+      "key": "lexus",
+      "name": { "en": "Lexus", "ru": "Lexus" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/lexus.png",
+      "mcc": [5511],
+      "website": "https://www.lexus.com",
+      "aliases": ["Лексус"]
+    },
+    {
+      "key": "honda",
+      "name": { "en": "Honda", "ru": "Honda" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/honda.png",
+      "mcc": [5511, 5571],
+      "website": "https://global.honda",
+      "aliases": ["Хонда"]
+    },
+    {
+      "key": "subaru",
+      "name": { "en": "Subaru", "ru": "Subaru" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/subaru.png",
+      "mcc": [5511],
+      "website": "https://www.subaru.co.jp",
+      "aliases": ["Субару"]
+    },
+    {
+      "key": "suzuki",
+      "name": { "en": "Suzuki", "ru": "Suzuki" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/suzuki.png",
+      "mcc": [5511, 5571],
+      "website": "https://www.globalsuzuki.com",
+      "aliases": ["Сузуки"]
+    },
+    {
+      "key": "volvo",
+      "name": { "en": "Volvo", "ru": "Volvo" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/volvo.png",
+      "mcc": [5511],
+      "website": "https://www.volvocars.com",
+      "aliases": ["Вольво"]
+    },
+    {
+      "key": "land-rover",
+      "name": { "en": "Land Rover", "ru": "Land Rover" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/land-rover.png",
+      "mcc": [5511],
+      "website": "https://www.landrover.com",
+      "aliases": ["Ленд Ровер", "Лэнд Ровер", "Range Rover", "Рендж Ровер"]
+    },
+    {
+      "key": "porsche",
+      "name": { "en": "Porsche", "ru": "Porsche" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/porsche.png",
+      "mcc": [5511],
+      "website": "https://www.porsche.com",
+      "aliases": ["Порше"]
+    },
+    {
+      "key": "moskvich",
+      "name": { "en": "Moskvich", "ru": "Москвич" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/moskvich.png",
+      "mcc": [5511],
+      "aliases": ["Moskvich"]
+    },
+    {
+      "key": "uaz",
+      "name": { "en": "UAZ", "ru": "УАЗ" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/uaz.png",
+      "mcc": [5511],
+      "website": "https://www.uaz.ru",
+      "aliases": ["UAZ", "Ульяновский автомобильный завод"]
+    },
+    {
+      "key": "infiniti",
+      "name": { "en": "Infiniti", "ru": "Infiniti" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/infiniti.png",
+      "mcc": [5511],
+      "website": "https://www.infiniti.com",
+      "aliases": ["Инфинити"]
+    },
+    {
+      "key": "peugeot",
+      "name": { "en": "Peugeot", "ru": "Peugeot" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/peugeot.png",
+      "mcc": [5511],
+      "website": "https://www.peugeot.com",
+      "aliases": ["Пежо"]
+    },
+    {
+      "key": "citroen",
+      "name": { "en": "Citroën", "ru": "Citroën" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/citroen.png",
+      "mcc": [5511],
+      "website": "https://www.citroen.com",
+      "aliases": ["Citroen", "Ситроен"]
+    },
+    {
+      "key": "opel",
+      "name": { "en": "Opel", "ru": "Opel" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/opel.png",
+      "mcc": [5511],
+      "website": "https://www.opel.com",
+      "aliases": ["Опель"]
+    },
+    {
+      "key": "jeep",
+      "name": { "en": "Jeep", "ru": "Jeep" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/jeep.png",
+      "mcc": [5511],
+      "website": "https://www.jeep.com",
+      "aliases": ["Джип"]
+    },
+    {
+      "key": "tesla",
+      "name": { "en": "Tesla", "ru": "Tesla" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/tesla.png",
+      "mcc": [5511],
+      "website": "https://www.tesla.com",
+      "aliases": ["Тесла"]
+    },
+    {
+      "key": "byd",
+      "name": { "en": "BYD", "ru": "BYD" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/byd.png",
+      "mcc": [5511],
+      "website": "https://www.byd.com",
+      "aliases": ["Бид", "БИД"]
+    },
+    {
+      "key": "li-auto",
+      "name": { "en": "Li Auto", "ru": "Li Auto" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/li-auto.png",
+      "mcc": [5511],
+      "website": "https://www.lixiang.com",
+      "aliases": ["Лисян", "Ли Авто", "Lixiang", "理想"]
+    },
+    {
+      "key": "zeekr",
+      "name": { "en": "Zeekr", "ru": "Zeekr" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/zeekr.png",
+      "mcc": [5511],
+      "aliases": ["Зикр", "ZEEKR"]
+    },
+    {
+      "key": "voyah",
+      "name": { "en": "Voyah", "ru": "Voyah" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/voyah.png",
+      "mcc": [5511],
+      "website": "https://voyah.ru",
+      "aliases": ["Воя", "Вояж", "岚图"]
+    },
+    {
+      "key": "hongqi",
+      "name": { "en": "Hongqi", "ru": "Hongqi" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/hongqi.png",
+      "mcc": [5511],
+      "aliases": ["Хончи", "Хунци", "红旗"]
+    },
+    {
+      "key": "genesis",
+      "name": { "en": "Genesis", "ru": "Genesis" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/genesis.png",
+      "mcc": [5511],
+      "website": "https://www.genesis.com",
+      "aliases": ["Дженезис", "Генезис"]
+    },
+    {
+      "key": "daewoo",
+      "name": { "en": "Daewoo", "ru": "Daewoo" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/daewoo.png",
+      "mcc": [5511],
+      "aliases": ["Дэу", "Деу", "Дэо"]
+    },
+    {
+      "key": "solaris",
+      "name": { "en": "Solaris", "ru": "Solaris" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/solaris.png",
+      "mcc": [5511],
+      "aliases": ["Солярис"]
+    },
+    {
+      "key": "belgee",
+      "name": { "en": "Belgee", "ru": "Belgee" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/belgee.png",
+      "mcc": [5511],
+      "website": "https://belgee.ru",
+      "aliases": ["Белджи"]
+    },
+    {
+      "key": "jac",
+      "name": { "en": "JAC", "ru": "JAC" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/jac.png",
+      "mcc": [5511],
+      "aliases": ["Джак", "ДЖАК"]
+    },
+    {
+      "key": "mini",
+      "name": { "en": "Mini", "ru": "Mini" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/mini.png",
+      "mcc": [5511],
+      "website": "https://www.mini.com",
+      "aliases": ["Мини", "MINI"]
+    },
+    {
+      "key": "cadillac",
+      "name": { "en": "Cadillac", "ru": "Cadillac" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/cadillac.png",
+      "mcc": [5511],
+      "website": "https://www.cadillac.com",
+      "aliases": ["Кадиллак"]
+    },
+    {
+      "key": "dongfeng",
+      "name": { "en": "Dongfeng", "ru": "Dongfeng" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/dongfeng.png",
+      "mcc": [5511],
+      "aliases": ["Дунфэн", "Донгфенг", "东风"]
+    },
+    {
+      "key": "yamaha",
+      "name": { "en": "Yamaha", "ru": "Yamaha" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/yamaha.png",
+      "mcc": [5571],
+      "website": "https://global.yamaha-motor.com",
+      "aliases": ["Ямаха"]
+    },
+    {
+      "key": "kawasaki",
+      "name": { "en": "Kawasaki", "ru": "Kawasaki" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/kawasaki.png",
+      "mcc": [5571],
+      "website": "https://www.kawasaki.com",
+      "aliases": ["Кавасаки"]
+    },
+    {
+      "key": "ducati",
+      "name": { "en": "Ducati", "ru": "Ducati" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/ducati.png",
+      "mcc": [5571],
+      "website": "https://www.ducati.com",
+      "aliases": ["Дукати"]
+    },
+    {
+      "key": "harley-davidson",
+      "name": { "en": "Harley-Davidson", "ru": "Harley-Davidson" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/harley-davidson.png",
+      "mcc": [5571],
+      "website": "https://www.harley-davidson.com",
+      "aliases": ["Харлей-Дэвидсон", "Харлей", "Harley"]
+    },
+    {
+      "key": "ktm",
+      "name": { "en": "KTM", "ru": "KTM" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/ktm.png",
+      "mcc": [5571],
+      "website": "https://www.ktm.com",
+      "aliases": ["КТМ"]
+    },
+    {
+      "key": "triumph",
+      "name": { "en": "Triumph", "ru": "Triumph" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/triumph.png",
+      "mcc": [5571],
+      "website": "https://www.triumphmotorcycles.com",
+      "aliases": ["Триумф"]
+    },
+    {
+      "key": "royal-enfield",
+      "name": { "en": "Royal Enfield", "ru": "Royal Enfield" },
+      "logo": "https://catalog.kazna.app/packs/vehicle-makes/logos/royal-enfield.png",
+      "mcc": [5571],
+      "website": "https://www.royalenfield.com",
+      "aliases": ["Роял Энфилд"]
+    }
+  ]
+}

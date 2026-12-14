@@ -74,5 +74,7 @@
   { "id": "hosting", "rank": 37, "icon": "cloud", "color": "#32ADE6",
     "n": { "en": "Cloud & hosting", "ru": "Облака и хостинг", "de": "Cloud & Hosting", "es": "Nube y hosting", "fr": "Cloud et hébergement" } },
   { "id": "charity", "rank": 38, "icon": "volunteer_activism", "color": "#D9486B",
-    "n": { "en": "Charity", "ru": "Благотворительность", "de": "Spenden", "es": "Donaciones", "fr": "Dons" } }
+    "n": { "en": "Charity", "ru": "Благотворительность", "de": "Spenden", "es": "Donaciones", "fr": "Dons" } },
+  { "id": "vehicles", "rank": 39, "icon": "car", "color": "#1B5E20",
+    "n": { "en": "Cars & motorbikes", "ru": "Авто и мото", "de": "Autos & Motorräder", "es": "Coches y motos", "fr": "Autos et motos" } }
 ]

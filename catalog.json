@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-14",
   "base_url": "https://catalog.kazna.app",
   "packs": [
     {
@@ -2195,6 +2195,28 @@
         "https://catalog.kazna.app/packs/us-banks/logos/american-express.png",
         "https://catalog.kazna.app/packs/us-banks/logos/discover.png",
         "https://catalog.kazna.app/packs/us-banks/logos/us-bank.png"
+      ]
+    },
+    {
+      "id": "vehicle-makes",
+      "type": "payees",
+      "version": 1,
+      "name": {
+        "en": "Car & Motorbike Makes",
+        "ru": "Марки авто и мото"
+      },
+      "description": {
+        "en": "Car and motorbike makes for your car's or bike's account icon — Lada, Toyota, Kia, Hyundai and 56 more",
+        "ru": "Марки автомобилей и мотоциклов для значка счёта машины или мотоцикла — Lada, Toyota, Kia, Hyundai и ещё 56"
+      },
+      "tags": ["vehicles", "cars", "motorbikes"],
+      "entity_count": 60,
+      "pack_url": "https://catalog.kazna.app/packs/vehicle-makes/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/vehicle-makes/logos/lada.png",
+        "https://catalog.kazna.app/packs/vehicle-makes/logos/toyota.png",
+        "https://catalog.kazna.app/packs/vehicle-makes/logos/kia.png",
+        "https://catalog.kazna.app/packs/vehicle-makes/logos/hyundai.png"
       ]
     }
   ]
