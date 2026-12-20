@@ -362,6 +362,8 @@
 {"c":["RU"],"g":"utilities","h":"ac861266905e9ea8","k":"mosobleirc","m":[4900,4814],"n":{"en":"MosOblEIRC","ru":"МосОблЕИРЦ"},"p":"ru-utilities","w":"мособлеирц.рф"},
 {"c":["RU"],"g":"utilities","h":"cf218b214a96db5b","k":"gazprom-mrg","m":[4900,4814],"n":{"en":"Gazprom Mezhregiongaz","ru":"Газпром межрегионгаз"},"p":"ru-utilities","w":"mrg.gazprom.ru"},
 {"c":["RU"],"g":"utilities","h":"a32dd9dab4abb48d","k":"psk-spb","m":[4900,4814],"n":{"en":"Petersburg Sales Company","ru":"Петербургская сбытовая компания"},"p":"ru-utilities","w":"pesc.ru"},
+{"a":["ЕИРЦ Санкт-Петербурга","ЕИРЦ Петербург","EIRC SPb","ЕИРЦ Петроэлектросбыт","Петроэлектросбыт"],"c":["RU"],"g":"utilities","h":"8a81795a153177bc","k":"eirc-spb","m":[4900],"n":{"en":"EIRC St Petersburg","ru":"ЕИРЦ СПб"},"p":"ru-utilities","w":"eirc.spb.ru"},
+{"a":["TGK-1","ПАО ТГК-1","Территориальная генерирующая компания №1"],"c":["RU"],"g":"utilities","h":"3358d1dcb98a14a4","k":"tgk-1","m":[4900],"n":{"en":"TGC-1","ru":"ТГК-1"},"p":"ru-utilities","w":"www.tgc1.ru"},
 {"c":["KZ"],"g":"utilities","h":"82a33e988a3f7678","k":"alseco","m":[4900],"n":{"en":"Alseco","ru":"Alseco"},"p":"kz-utilities","r":["Алсеко"],"t":["Алсеко"],"w":"alseco.kz"},
 {"c":["KZ"],"g":"utilities","h":"fa80d5fa4cb32608","k":"astana-erc","m":[4900],"n":{"en":"Astana-ERC","ru":"Астана-ЕРЦ"},"p":"kz-utilities","w":"aerc.kz"},
 {"a":["АлматыЭнергоСбыт"],"c":["KZ"],"g":"utilities","h":"9516b6be414e0606","k":"energosbyt-almaty","m":[4900],"n":{"en":"AZhK EnergoSbyt","ru":"ЭнергоСбыт АЖК"},"p":"kz-utilities","w":"esalmaty.kz"},
@@ -1319,6 +1321,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"d38fca951b49196a",
-"updated":"2026-12-14"
+"rev":"dfda827fc1d9100c",
+"updated":"2026-12-20"
 }

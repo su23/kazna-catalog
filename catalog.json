@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14",
+  "generated_at": "2026-12-20",
   "base_url": "https://catalog.kazna.app",
   "packs": [
     {
@@ -510,17 +510,17 @@
     {
       "id": "ru-utilities",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Russian Utilities & Home Internet",
         "ru": "ЖКХ и домашний интернет"
       },
       "description": {
-        "en": "Utility bills and home internet in Russia — Rostelecom, Dom.ru, Mosenergosbyt, MosOblEIRC and 2 more",
-        "ru": "Коммунальные платежи и домашний интернет — Ростелеком, Дом.ру, Мосэнергосбыт, МосОблЕИРЦ и ещё 2"
+        "en": "Utility bills and home internet in Russia — Rostelecom, Dom.ru, Mosenergosbyt, MosOblEIRC and 4 more",
+        "ru": "Коммунальные платежи и домашний интернет — Ростелеком, Дом.ру, Мосэнергосбыт, МосОблЕИРЦ и ещё 4"
       },
       "tags": ["russia", "utilities", "bills"],
-      "entity_count": 6,
+      "entity_count": 8,
       "pack_url": "https://catalog.kazna.app/packs/ru-utilities/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-utilities/logos/rostelecom.png",

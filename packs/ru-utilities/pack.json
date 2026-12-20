@@ -1,6 +1,6 @@
 {
   "id": "ru-utilities",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Russian Utilities & Home Internet",
@@ -48,6 +48,22 @@
       "logo": "https://catalog.kazna.app/packs/ru-utilities/logos/psk-spb.png",
       "mcc": [4900, 4814],
       "website": "https://pesc.ru"
+    },
+    {
+      "key": "eirc-spb",
+      "name": { "en": "EIRC St Petersburg", "ru": "ЕИРЦ СПб" },
+      "logo": "https://catalog.kazna.app/packs/ru-utilities/logos/eirc-spb.png",
+      "mcc": [4900],
+      "website": "https://eirc.spb.ru",
+      "aliases": ["ЕИРЦ Санкт-Петербурга", "ЕИРЦ Петербург", "EIRC SPb", "ЕИРЦ Петроэлектросбыт", "Петроэлектросбыт"]
+    },
+    {
+      "key": "tgk-1",
+      "name": { "en": "TGC-1", "ru": "ТГК-1" },
+      "logo": "https://catalog.kazna.app/packs/ru-utilities/logos/tgk-1.png",
+      "mcc": [4900],
+      "website": "https://www.tgc1.ru",
+      "aliases": ["TGK-1", "ПАО ТГК-1", "Территориальная генерирующая компания №1"]
     }
   ]
 }

@@ -43,5 +43,19 @@
     "licence": "trademark",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "eirc-spb": {
+    "source": "https://eirc.spb.ru/bitrix/templates/pes_new/icons/header-logo-new.svg",
+    "kind": "brand site SVG (Wayback Machine copy, 2026-05-18)",
+    "licence": "trademark",
+    "fetched": "2026-12-20",
+    "processing": "the «Санкт-Петербурга» line cut off, background removed, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "tgk-1": {
+    "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b7/14/88/b71488ee-08c5-65db-21d9-15e4239e4dfc/AppIcon-1x_U007epad-0-1-85-220-0.png/1024x1024bb.png",
+    "kind": "App Store icon",
+    "licence": "trademark",
+    "fetched": "2026-12-20",
+    "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
   }
 }
