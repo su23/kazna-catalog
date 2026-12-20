@@ -1,0 +1,19 @@
+{
+  "country": "CZ",
+  "law": "Zákon č. 245/2000 Sb. §§ 1–3",
+  "days": [
+    {"date": "01-01", "name": "cz_restoration"},
+    {"easter": -2, "name": "good_friday"},
+    {"easter": 1, "name": "easter_monday"},
+    {"date": "05-01", "name": "labour_day"},
+    {"date": "05-08", "name": "victory_day"},
+    {"date": "07-05", "name": "cyril_methodius"},
+    {"date": "07-06", "name": "jan_hus"},
+    {"date": "09-28", "name": "cz_statehood_day"},
+    {"date": "10-28", "name": "czechoslovak_state"},
+    {"date": "11-17", "name": "freedom_democracy"},
+    {"date": "12-24", "name": "christmas_eve"},
+    {"date": "12-25", "name": "christmas"},
+    {"date": "12-26", "name": "second_christmas_day"}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "country": "NL",
+  "law": "Algemene termijnenwet art. 3",
+  "days": [
+    {"date": "01-01", "name": "new_year"},
+    {"easter": -2, "name": "good_friday"},
+    {"easter": 0, "name": "easter"},
+    {"easter": 1, "name": "easter_monday"},
+    {"date": "04-27", "name": "kings_day", "on_sunday": "day_before"},
+    {"date": "05-05", "name": "nl_liberation_day"},
+    {"easter": 39, "name": "ascension"},
+    {"easter": 49, "name": "whit_sunday"},
+    {"easter": 50, "name": "whit_monday"},
+    {"date": "12-25", "name": "christmas"},
+    {"date": "12-26", "name": "second_christmas_day"}
+  ]
+}

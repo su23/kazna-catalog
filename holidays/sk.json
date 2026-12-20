@@ -1,0 +1,19 @@
+{
+  "country": "SK",
+  "law": "Zákon č. 241/1993 Z. z. (§ 2, § 4b)",
+  "days": [
+    {"date": "01-01", "name": "sk_republic_day"},
+    {"date": "01-06", "name": "epiphany"},
+    {"easter": -2, "name": "good_friday"},
+    {"easter": 1, "name": "easter_monday"},
+    {"date": "05-01", "name": "labour_day"},
+    {"date": "05-08", "name": "victory_day", "from": 2027},
+    {"date": "07-05", "name": "cyril_methodius"},
+    {"date": "08-29", "name": "sk_uprising"},
+    {"date": "09-15", "name": "our_lady_of_sorrows", "from": 2027},
+    {"date": "11-01", "name": "all_saints"},
+    {"date": "12-24", "name": "christmas_eve"},
+    {"date": "12-25", "name": "christmas"},
+    {"date": "12-26", "name": "second_christmas_day"}
+  ]
+}

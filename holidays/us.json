@@ -1,0 +1,17 @@
+{
+  "country": "US",
+  "law": "5 U.S.C. 6103, Federal Reserve Banks holiday schedule",
+  "days": [
+    {"date": "01-01", "name": "new_year", "on_sunday": "next_working"},
+    {"month": 1, "weekday": 1, "nth": 3, "name": "mlk_day"},
+    {"month": 2, "weekday": 1, "nth": 3, "name": "presidents_day"},
+    {"month": 5, "weekday": 1, "nth": -1, "name": "memorial_day"},
+    {"date": "06-19", "name": "juneteenth", "on_sunday": "next_working"},
+    {"date": "07-04", "name": "us_independence", "on_sunday": "next_working"},
+    {"month": 9, "weekday": 1, "nth": 1, "name": "labour_day"},
+    {"month": 10, "weekday": 1, "nth": 2, "name": "columbus_day"},
+    {"date": "11-11", "name": "veterans_day", "on_sunday": "next_working"},
+    {"month": 11, "weekday": 4, "nth": 4, "name": "thanksgiving"},
+    {"date": "12-25", "name": "christmas", "on_sunday": "next_working"}
+  ]
+}

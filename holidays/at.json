@@ -1,0 +1,19 @@
+{
+  "country": "AT",
+  "law": "ARG § 7(2)",
+  "days": [
+    {"date": "01-01", "name": "new_year"},
+    {"date": "01-06", "name": "epiphany"},
+    {"easter": 1, "name": "easter_monday"},
+    {"date": "05-01", "name": "labour_day"},
+    {"easter": 39, "name": "ascension"},
+    {"easter": 50, "name": "whit_monday"},
+    {"easter": 60, "name": "corpus_christi"},
+    {"date": "08-15", "name": "assumption"},
+    {"date": "10-26", "name": "at_national_day"},
+    {"date": "11-01", "name": "all_saints"},
+    {"date": "12-08", "name": "immaculate_conception"},
+    {"date": "12-25", "name": "christmas"},
+    {"date": "12-26", "name": "second_christmas_day"}
+  ]
+}

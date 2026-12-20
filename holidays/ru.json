@@ -1,0 +1,61 @@
+{
+  "country": "RU",
+  "law": "ТК РФ ст. 112",
+  "rules": "provisional",
+  "days": [
+    {"date": "01-01", "name": "new_year_holidays", "days": 6},
+    {"date": "01-07", "name": "orthodox_christmas"},
+    {"date": "01-08", "name": "new_year_holidays"},
+    {"date": "02-23", "name": "defender_day", "on_weekend": "next_working"},
+    {"date": "03-08", "name": "womens_day", "on_weekend": "next_working"},
+    {"date": "05-01", "name": "spring_labour_day", "on_weekend": "next_working"},
+    {"date": "05-09", "name": "victory_day", "on_weekend": "next_working"},
+    {"date": "06-12", "name": "russia_day", "on_weekend": "next_working"},
+    {"date": "11-04", "name": "unity_day", "on_weekend": "next_working"}
+  ],
+  "years": {
+    "2026": {
+      "status": "approved",
+      "act": "Постановление Правительства РФ от 24.09.2025 № 1466",
+      "off": [
+        ["01-01", "01-06", "new_year_holidays"],
+        ["01-07", "01-07", "orthodox_christmas"],
+        ["01-08", "01-08", "new_year_holidays"],
+        ["01-09", "01-09", "day_off_moved"],
+        ["02-23", "02-23", "defender_day"],
+        ["03-08", "03-08", "womens_day"],
+        ["03-09", "03-09", "day_off_moved"],
+        ["05-01", "05-01", "spring_labour_day"],
+        ["05-09", "05-09", "victory_day"],
+        ["05-11", "05-11", "day_off_moved"],
+        ["06-12", "06-12", "russia_day"],
+        ["11-04", "11-04", "unity_day"],
+        ["12-31", "12-31", "day_off_moved"]
+      ]
+    },
+    "2027": {
+      "status": "approved",
+      "act": "Постановление Правительства РФ от 17.09.2026 № 1187",
+      "off": [
+        ["01-01", "01-06", "new_year_holidays"],
+        ["01-07", "01-07", "orthodox_christmas"],
+        ["01-08", "01-08", "new_year_holidays"],
+        ["02-22", "02-22", "day_off_moved"],
+        ["02-23", "02-23", "defender_day"],
+        ["03-08", "03-08", "womens_day"],
+        ["05-01", "05-01", "spring_labour_day"],
+        ["05-03", "05-03", "day_off_moved"],
+        ["05-09", "05-09", "victory_day"],
+        ["05-10", "05-10", "day_off_moved"],
+        ["06-12", "06-12", "russia_day"],
+        ["06-14", "06-14", "day_off_moved"],
+        ["11-04", "11-04", "unity_day"],
+        ["11-05", "11-05", "day_off_moved"],
+        ["12-31", "12-31", "day_off_moved"]
+      ],
+      "work": [
+        ["02-20", "02-22"]
+      ]
+    }
+  }
+}

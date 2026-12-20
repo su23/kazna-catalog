@@ -1,0 +1,19 @@
+{
+  "country": "RS",
+  "law": "Закон о државним и другим празницима, čl. 1, 1a, 2, 3a",
+  "easter": "orthodox",
+  "days": [
+    {"date": "01-01", "name": "new_year", "on_sunday": "next_working"},
+    {"date": "01-02", "name": "new_year", "on_sunday": "next_working"},
+    {"date": "01-07", "name": "orthodox_christmas"},
+    {"date": "02-15", "name": "rs_statehood_day", "on_sunday": "next_working"},
+    {"date": "02-16", "name": "rs_statehood_day", "on_sunday": "next_working"},
+    {"easter": -2, "name": "good_friday"},
+    {"easter": -1, "name": "holy_saturday"},
+    {"easter": 0, "name": "easter"},
+    {"easter": 1, "name": "easter_monday"},
+    {"date": "05-01", "name": "labour_day", "on_sunday": "next_working"},
+    {"date": "05-02", "name": "labour_day", "on_sunday": "next_working"},
+    {"date": "11-11", "name": "armistice", "on_sunday": "next_working"}
+  ]
+}

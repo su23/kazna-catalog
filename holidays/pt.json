@@ -1,0 +1,19 @@
+{
+  "country": "PT",
+  "law": "Código do Trabalho art. 234",
+  "days": [
+    {"date": "01-01", "name": "new_year"},
+    {"easter": -2, "name": "good_friday"},
+    {"easter": 0, "name": "easter"},
+    {"date": "04-25", "name": "pt_freedom_day"},
+    {"date": "05-01", "name": "labour_day"},
+    {"easter": 60, "name": "corpus_christi"},
+    {"date": "06-10", "name": "portugal_day"},
+    {"date": "08-15", "name": "assumption"},
+    {"date": "10-05", "name": "republic_day"},
+    {"date": "11-01", "name": "all_saints"},
+    {"date": "12-01", "name": "pt_restoration"},
+    {"date": "12-08", "name": "immaculate_conception"},
+    {"date": "12-25", "name": "christmas"}
+  ]
+}

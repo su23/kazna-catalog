@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Builds the app's catalog index (format 2) from packs/ and meta/, and the tax files from tax/.
+"""Builds the app's catalog index (format 2) from packs/ and meta/, the tax files from tax/
+and the public holidays from holidays/.
 
     python3 build.py                  write index/v2/banks.json, index/v2/brands.json, the
                                       hashed logo copies in index/v2/logos/ and each
-                                      index/v2/interest-tax-<country>.json, then print sizes
+                                      index/v2/interest-tax-<country>.json and
+                                      index/v2/holidays.json, then print sizes
     python3 build.py --check          write nothing; exit 1 if the index is stale or anything
                                       below is wrong
     python3 build.py --check --base origin/main
@@ -1076,6 +1078,231 @@ def build_tax():
 
 
 # ---------------------------------------------------------------------------------------------
+# Public holidays (app 2.7.5): a file a country in holidays/, edited by hand, built into one
+# index/v2/holidays.json for every country. A country has its days as rules (a date, a day from
+# Easter, the n-th weekday of a month), worked out here into dates, so that the app needs no
+# arithmetic of its own; and, where each year's calendar is an act of its own (Russia), the years
+# approved so far, which go before the rules. holidays/names.json names every day in the app's
+# languages.
+
+HOLIDAY_DIR = ROOT / "holidays"
+HOLIDAY_FILE = "holidays.json"
+HOLIDAY_FORMAT = 1
+HOLIDAY_BUDGET = (96 * 1024, 16 * 1024)
+HOLIDAY_YEARS = range(2026, 2037)
+HOLIDAY_FIELDS = ("country", "law", "weekend", "easter", "rules", "days", "years")
+HOLIDAY_STATUSES = ("approved", "law", "provisional")
+HOLIDAY_DAY_FIELDS = ("date", "easter", "month", "weekday", "nth", "name", "days", "on_sunday", "on_weekend", "from", "to")
+MONTH_DAY_PATTERN = re.compile(r"^\d{2}-\d{2}$")
+ONE_DAY = datetime.timedelta(days=1)
+
+
+def easter_sunday(year, orthodox=False):
+    """Easter Sunday in the Gregorian calendar: the western one, or the Orthodox one."""
+    if orthodox:
+        a, b, c = year % 4, year % 7, year % 19
+        d = (19 * c + 15) % 30
+        e = (2 * a + 4 * b - d + 34) % 7
+        month, day = divmod(d + e + 114, 31)
+        # 13 days between the Julian calendar and the Gregorian one, 1900 to 2099.
+        return datetime.date(year, month, day + 1) + datetime.timedelta(days=13)
+    a, b, c = year % 19, year // 100, year % 100
+    h = (19 * a + b - b // 4 - (b - (b + 8) // 25 + 1) // 3 + 15) % 30
+    k = (32 + 2 * (b % 4) + 2 * (c // 4) - h - c % 4) % 7
+    m = (a + 11 * h + 22 * k) // 451
+    month, day = divmod(h + k - 7 * m + 114, 31)
+    return datetime.date(year, month, day + 1)
+
+
+def month_day(year, text):
+    return datetime.date(year, int(text[:2]), int(text[3:]))
+
+
+def holiday_rule_date(rule, year, orthodox):
+    if "date" in rule:
+        return month_day(year, rule["date"])
+    if "easter" in rule:
+        return easter_sunday(year, orthodox) + datetime.timedelta(days=rule["easter"])
+    if rule["nth"] < 0:
+        last = datetime.date(year, rule["month"] + 1, 1) - ONE_DAY if rule["month"] < 12 else datetime.date(year, 12, 31)
+        return last - datetime.timedelta(days=(last.isoweekday() - rule["weekday"]) % 7 + 7 * (-rule["nth"] - 1))
+    first = datetime.date(year, rule["month"], 1)
+    return first + datetime.timedelta(days=(rule["weekday"] - first.isoweekday()) % 7 + 7 * (rule["nth"] - 1))
+
+
+def holidays_by_rule(source, year):
+    """{date: name} of `year` by the country's rules, with the days a weekend moves."""
+    orthodox, weekend = source.get("easter") == "orthodox", source.get("weekend", [6, 7])
+    days, moving = {}, []
+    for rule in source["days"]:
+        if not rule.get("from", year) <= year <= rule.get("to", year):
+            continue
+        first = holiday_rule_date(rule, year, orthodox)
+        for i in range(rule.get("days", 1)):
+            day = first + i * ONE_DAY
+            if rule.get("on_sunday") == "day_before" and day.isoweekday() == 7:
+                day -= ONE_DAY
+            days.setdefault(day, rule["name"])
+            if (rule.get("on_sunday") == "next_working" and day.isoweekday() == 7) or (
+                    rule.get("on_weekend") == "next_working" and day.isoweekday() in weekend):
+                moving.append((day, rule["name"]))
+    # After every day is known: the day off lands past the others, as 4 May 2027 in Serbia.
+    for day, name in sorted(moving):
+        while day in days or day.isoweekday() in weekend:
+            day += ONE_DAY
+        days[day] = "day_off_moved"
+    return {day: name for day, name in days.items() if day.year == year}
+
+
+def holiday_ranges(days):
+    """[["01-01", "01-06", name], …]: days running on under one name as one range."""
+    ranges = []
+    for day, name in sorted(days.items()):
+        if ranges and ranges[-1][2] == name and ranges[-1][1] + ONE_DAY == day:
+            ranges[-1][1] = day
+        else:
+            ranges.append([day, day, name])
+    return [[a.strftime("%m-%d"), name] if a == b else [a.strftime("%m-%d"), name, b.strftime("%m-%d")]
+            for a, b, name in ranges]
+
+
+def check_holiday_rule(where, rule, names):
+    if not check_fields(where, rule, HOLIDAY_DAY_FIELDS, ("name",)):
+        return
+    if rule["name"] not in names:
+        error(f"{where}: {rule['name']!r} is not in holidays/names.json")
+    kinds = [kind for kind in ("date", "easter", "nth") if kind in rule]
+    if len(kinds) != 1:
+        error(f"{where}: a day has one of date, easter, or month + weekday + nth")
+    elif kinds == ["date"]:
+        try:
+            month_day(2027, rule["date"] if MONTH_DAY_PATTERN.match(rule["date"]) else "xx-xx")
+        except (TypeError, ValueError):
+            error(f"{where}: {rule['date']!r} is not a day such as \"05-09\"")
+    elif kinds == ["easter"] and not is_int(rule["easter"]):
+        error(f"{where}: easter is the number of days from Easter Sunday")
+    elif kinds == ["nth"] and not (is_int(rule["nth"]) and rule["nth"] in (1, 2, 3, 4, -1)
+                                   and is_int(rule.get("month")) and 1 <= rule["month"] <= 12
+                                   and is_int(rule.get("weekday")) and 1 <= rule["weekday"] <= 7):
+        error(f"{where}: month 1 to 12, weekday 1 (Monday) to 7, nth 1 to 4 or -1 for the last")
+    if not is_int(rule.get("days", 1)) or not 1 <= rule.get("days", 1) <= 14:
+        error(f"{where}: days must be 1 to 14")
+    if rule.get("on_sunday", "next_working") not in ("next_working", "day_before"):
+        error(f"{where}: on_sunday is next_working or day_before")
+    if rule.get("on_weekend", "next_working") != "next_working":
+        error(f"{where}: on_weekend is next_working")
+    for name in ("from", "to"):
+        if name in rule and not is_int(rule[name]):
+            error(f"{where}: {name} must be a year")
+
+
+def holiday_year_of_act(where, year, entry, names):
+    """A year approved by an act, as the app reads it; None after recording what is wrong."""
+    if not check_fields(where, entry, ("status", "act", "off", "work"), ("status", "off")):
+        return None
+    if entry["status"] not in HOLIDAY_STATUSES:
+        error(f"{where}: status is one of {', '.join(HOLIDAY_STATUSES)}")
+    if "act" in entry and not is_text(entry["act"]):
+        error(f"{where}: act must be a non-empty text")
+    days = {}
+    try:
+        for first, last, name in entry["off"]:
+            day, end = month_day(year, first), month_day(year, last)
+            if end < day:
+                raise ValueError(f"{first} to {last}")
+            if name not in names:
+                error(f"{where}: {name!r} is not in holidays/names.json")
+            while day <= end:
+                if day in days:
+                    error(f"{where}: {day} is off twice")
+                days[day] = name
+                day += ONE_DAY
+        work = []
+        for day, for_day in entry.get("work", []):
+            worked, instead = month_day(year, day), month_day(year, for_day)
+            if worked in days or worked.isoweekday() not in (6, 7):
+                error(f"{where}: {worked} can't be worked: it is a weekday, or off by the same act")
+            if instead not in days:
+                error(f"{where}: {worked} is worked for {instead}, which is not off")
+            work.append([day, for_day])
+    except (TypeError, ValueError) as e:
+        error(f"{where}: off is [first, last, name] and work is [day, the day it is worked for]: {e}")
+        return None
+    document = {"s": entry["status"], "off": holiday_ranges(days)}
+    if work:
+        document["work"] = sorted(work)
+    if "act" in entry:
+        document["act"] = entry["act"]
+    return document
+
+
+def check_published_holidays(base, document):
+    """A country published at `base` stays, and so does every year of it: ledgers have picked it."""
+    committed = committed_index(base, HOLIDAY_FILE)
+    if not isinstance(committed, dict):
+        return
+    now = {country["c"]: set(country["y"]) for country in document["countries"]}
+    for country in committed.get("countries", []):
+        gone = set(country["y"]) - now.get(country["c"], set())
+        if gone:
+            error(f"{INDEX_REL}/{HOLIDAY_FILE}: {country['c']} {', '.join(sorted(gone))} was published at {base} and is gone")
+
+
+def build_holidays():
+    """holidays.json as the app reads it, or None when holidays/ has none or is wrong."""
+    if not HOLIDAY_DIR.is_dir():
+        return None
+    names = load_json(HOLIDAY_DIR / "names.json")
+    if not isinstance(names, dict):
+        return None
+    for key, name in names.items():
+        if not isinstance(name, dict) or sorted(name) != sorted(CATEGORY_LANGUAGES) or not all(map(is_text, name.values())):
+            error(f"holidays/names.json: {key!r} must be named in {', '.join(CATEGORY_LANGUAGES)}")
+    before = len(errors)
+    countries, used = [], set()
+    for path in sorted(HOLIDAY_DIR.glob("*.json")):
+        if path.name == "names.json":
+            continue
+        where, source = rel(path), load_json(path)
+        if source is None or not check_fields(where, source, HOLIDAY_FIELDS, ("country", "law", "days")):
+            continue
+        country = source["country"]
+        if not (isinstance(country, str) and COUNTRY_PATTERN.match(country)) or path.name != f"{country.lower()}.json":
+            error(f"{where}: country must be the ISO code the file is named by")
+            continue
+        weekend = source.get("weekend", [6, 7])
+        if not isinstance(weekend, list) or not weekend or not all(is_int(d) and 1 <= d <= 7 for d in weekend):
+            error(f"{where}: weekend is a list of days, 1 (Monday) to 7")
+        if source.get("rules", "law") not in HOLIDAY_STATUSES:
+            error(f"{where}: rules is the status of a year worked out by them: {', '.join(HOLIDAY_STATUSES)}")
+        for i, rule in enumerate(source["days"]):
+            check_holiday_rule(f"{where}.days[{i}]", rule, names)
+        if len(errors) > before:
+            continue
+        years = {}
+        acts = source.get("years", {})
+        for year in HOLIDAY_YEARS:
+            if str(year) in acts:
+                years[str(year)] = holiday_year_of_act(f"{where}.years.{year}", year, acts[str(year)], names)
+            else:
+                years[str(year)] = {"s": source.get("rules", "law"), "off": holiday_ranges(holidays_by_rule(source, year))}
+        for text in sorted(set(acts) - set(years)):
+            error(f"{where}: {text} is not one of the years built, {HOLIDAY_YEARS[0]} to {HOLIDAY_YEARS[-1]}")
+        for entry in years.values():
+            used.update(item[1] for item in (entry or {}).get("off", []))
+        countries.append({"c": country, "w": weekend, "law": source["law"], "y": years})
+    if len(errors) > before:
+        return None
+    for key in sorted(set(names) - used):
+        warn(f"holidays/names.json: no country has {key!r}")
+    updated, _ = last_input_date(("holidays",), "holidays/")
+    document = {"format": HOLIDAY_FORMAT, "updated": updated, "min_app_build": 0,
+                "names": names, "countries": countries}
+    document["rev"] = index_rev(document)
+    return document
+
+
+# ---------------------------------------------------------------------------------------------
 # Output
 
 def gzip_size(data):
@@ -1227,6 +1454,17 @@ def main():
             error(f"{INDEX_REL}/{name}: {kb(raw)} raw, {kb(packed)} gzipped, over its budget of "
                   f"{kb(TAX_BUDGET[0])} and {kb(TAX_BUDGET[1])}")
     texts.update(tax_texts)
+    holidays = build_holidays()
+    if holidays is not None:
+        data = render(holidays).encode("utf-8")
+        raw, packed = len(data), gzip_size(data)
+        if raw > HOLIDAY_BUDGET[0] or packed > HOLIDAY_BUDGET[1]:
+            error(f"{INDEX_REL}/{HOLIDAY_FILE}: {kb(raw)} raw, {kb(packed)} gzipped, over its budget of "
+                  f"{kb(HOLIDAY_BUDGET[0])} and {kb(HOLIDAY_BUDGET[1])}")
+        check_published_holidays(args.base, holidays)
+        texts[HOLIDAY_FILE] = data
+    elif (INDEX_DIR / HOLIDAY_FILE).exists() and not errors:
+        error(f"{INDEX_REL}/{HOLIDAY_FILE}: holidays/ has nothing to build it from; a published file is never taken away")
     if INDEX_DIR.is_dir():
         for path in sorted(INDEX_DIR.glob("interest-tax-*.json")):
             if path.name not in tax_texts:
@@ -1299,7 +1537,11 @@ def main():
         f"  {INDEX_REL}/{name}: rev {document['rev']}, updated {document['updated']}, "
         f"{len(document['years'])} span(s) from {document['years'][0].get('from')}"
         for name, document in tax_documents.items() if isinstance(document.get("years"), list) and document["years"]
-    ] + [f"  {note}" for note in notes]
+    ] + ([
+        f"  {INDEX_REL}/{HOLIDAY_FILE}: rev {holidays['rev']}, updated {holidays['updated']}, "
+        f"{len(holidays['countries'])} countries, {kb(len(texts[HOLIDAY_FILE]))} raw, "
+        f"{kb(gzip_size(texts[HOLIDAY_FILE]))} gzipped"
+    ] if holidays else []) + [f"  {note}" for note in notes]
     report_and_exit(args.check, lines)
 
 

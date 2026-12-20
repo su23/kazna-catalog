@@ -1,0 +1,17 @@
+{
+  "country": "FR",
+  "law": "Code du travail L3133-1",
+  "days": [
+    {"date": "01-01", "name": "new_year"},
+    {"easter": 1, "name": "easter_monday"},
+    {"date": "05-01", "name": "labour_day"},
+    {"date": "05-08", "name": "victory_1945"},
+    {"easter": 39, "name": "ascension"},
+    {"easter": 50, "name": "whit_monday"},
+    {"date": "07-14", "name": "bastille_day"},
+    {"date": "08-15", "name": "assumption"},
+    {"date": "11-01", "name": "all_saints"},
+    {"date": "11-11", "name": "armistice"},
+    {"date": "12-25", "name": "christmas"}
+  ]
+}

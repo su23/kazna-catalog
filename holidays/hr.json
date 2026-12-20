@@ -1,0 +1,20 @@
+{
+  "country": "HR",
+  "law": "NN 110/2019 čl. 1, 4",
+  "days": [
+    {"date": "01-01", "name": "new_year"},
+    {"date": "01-06", "name": "epiphany"},
+    {"easter": 0, "name": "easter"},
+    {"easter": 1, "name": "easter_monday"},
+    {"date": "05-01", "name": "labour_day"},
+    {"date": "05-30", "name": "hr_statehood_day"},
+    {"easter": 60, "name": "corpus_christi"},
+    {"date": "06-22", "name": "anti_fascist_day"},
+    {"date": "08-05", "name": "hr_victory_day"},
+    {"date": "08-15", "name": "assumption"},
+    {"date": "11-01", "name": "all_saints"},
+    {"date": "11-18", "name": "hr_remembrance_day"},
+    {"date": "12-25", "name": "christmas"},
+    {"date": "12-26", "name": "second_christmas_day"}
+  ]
+}
