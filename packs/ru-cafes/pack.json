@@ -1,6 +1,6 @@
 {
   "id": "ru-cafes",
-  "version": 4,
+  "version": 5,
   "type": "payees",
   "name": {
     "en": "Russian Cafés & Fast Food",
@@ -347,6 +347,38 @@
       "mcc": [5462, 5814, 5812],
       "website": "https://fvolchek.ru",
       "aliases": ["Булочные Вольчека", "Булочная Вольчека", "Пекарня Ф. Вольчека", "Ф. Вольчек", "Вольчек", "Volchek", "F. Volchek", "fvolchek"]
+    },
+    {
+      "key": "dostaevsky",
+      "name": { "en": "Dostaevsky", "ru": "Достаевский" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/dostaevsky.png",
+      "mcc": [5814, 5812],
+      "website": "https://dostaevsky.ru",
+      "aliases": ["Dostaevsky.ru", "Достаевский доставка", "Dostaevsky"]
+    },
+    {
+      "key": "frank",
+      "name": { "en": "FRANK", "ru": "FRANK" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/frank.png",
+      "mcc": [5812, 5814],
+      "website": "https://frankmeat.ru",
+      "aliases": ["FRANK by Баста", "Frank by Basta", "Фрэнк бай Баста", "Фрэнк by Баста", "Френк бай Баста", "Frank Meat", "frankmeat"]
+    },
+    {
+      "key": "mama-roma",
+      "name": { "en": "Mama Roma", "ru": "Мама Рома" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/mama-roma.png",
+      "mcc": [5812, 5814],
+      "website": "https://www.mamaroma.ru",
+      "aliases": ["МамаРома", "Mamaroma", "Мамарома", "Ресторан Мама Рома"]
+    },
+    {
+      "key": "chainikoff",
+      "name": { "en": "Chainikoff", "ru": "Чайникофф" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/chainikoff.png",
+      "mcc": [5814, 5812],
+      "website": "https://chainikoff.ru",
+      "aliases": ["Кофейня Чайникофф", "Чайникоff", "Chainikoff Cafe", "Чайников кофейня"]
     }
   ]
 }

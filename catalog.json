@@ -400,17 +400,17 @@
     {
       "id": "ru-cafes",
       "type": "payees",
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "Russian Cafés & Fast Food",
         "ru": "Кафе и фастфуд"
       },
       "description": {
-        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 40 more",
-        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 40"
+        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 44 more",
+        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 44"
       },
       "tags": ["russia", "food", "cafes"],
-      "entity_count": 44,
+      "entity_count": 48,
       "pack_url": "https://catalog.kazna.app/packs/ru-cafes/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-cafes/logos/vkusno-i-tochka.png",
@@ -686,17 +686,17 @@
     {
       "id": "ru-health",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Russian Labs & Clinics",
         "ru": "Анализы и клиники"
       },
       "description": {
-        "en": "Labs and clinics in Russia — Invitro, Gemotest, Helix, Medsi and 6 more",
-        "ru": "Лаборатории и клиники России — Инвитро, Гемотест, Хеликс, Медси и ещё 6"
+        "en": "Labs and clinics in Russia — Invitro, Gemotest, Helix, Medsi and 7 more",
+        "ru": "Лаборатории и клиники России — Инвитро, Гемотест, Хеликс, Медси и ещё 7"
       },
       "tags": ["russia", "health", "medical"],
-      "entity_count": 10,
+      "entity_count": 11,
       "pack_url": "https://catalog.kazna.app/packs/ru-health/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-health/logos/invitro.png",
@@ -1809,17 +1809,17 @@
     {
       "id": "gb-retail",
       "type": "payees",
-      "version": 6,
+      "version": 7,
       "name": {
         "en": "UK: Shops & Services",
         "ru": "Великобритания: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 46 more",
-        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 46"
+        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 47 more",
+        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 47"
       },
       "tags": ["uk", "retail", "telecom"],
-      "entity_count": 50,
+      "entity_count": 51,
       "pack_url": "https://catalog.kazna.app/packs/gb-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/gb-retail/logos/tesco.png",

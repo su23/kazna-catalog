@@ -1,6 +1,6 @@
 {
   "id": "ru-health",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Russian Labs & Clinics",
@@ -76,6 +76,14 @@
       "logo": "https://catalog.kazna.app/packs/ru-health/logos/citilab.png",
       "mcc": [8071],
       "website": "https://citilab.ru"
+    },
+    {
+      "key": "ems-clinic",
+      "name": { "en": "EMS Clinic", "ru": "Клиника EMS" },
+      "logo": "https://catalog.kazna.app/packs/ru-health/logos/ems-clinic.png",
+      "mcc": [8011, 8062],
+      "website": "https://www.emsclinic.ru",
+      "aliases": ["EMS Clinic", "EMS Family Clinic", "Семейная клиника EMS", "EMS клиника", "emsclinic"]
     }
   ]
 }

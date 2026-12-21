@@ -1,6 +1,6 @@
 {
   "id": "gb-retail",
-  "version": 6,
+  "version": 7,
   "type": "payees",
   "name": {
     "en": "UK: Shops & Services",
@@ -454,6 +454,14 @@
       "aliases": ["telegraph", "daily telegraph", "telegraph.co.uk", "telegraph media group", "телеграф"],
       "countries": ["GB"],
       "category": "news"
+    },
+    {
+      "key": "charles-tyrwhitt",
+      "name": { "en": "Charles Tyrwhitt", "ru": "Charles Tyrwhitt" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/charles-tyrwhitt.png",
+      "mcc": [5611, 5651],
+      "website": "https://www.charlestyrwhitt.com",
+      "aliases": ["Чарльз Тирвит", "Чарльз Тирвитт", "CT Shirts", "ctshirts", "Charles Tyrwhitt Shirts"]
     }
   ]
 }
