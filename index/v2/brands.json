@@ -531,10 +531,10 @@
 {"c":["AE"],"g":"fuel","h":"c7994fa77b61f42a","k":"enoc","m":[5541],"n":{"en":"ENOC","ru":"ENOC"},"p":"ae-retail","w":"www.enoc.com"},
 {"a":["Репсол"],"c":["ES","PT"],"g":"fuel","h":"b5602411ac1cb9b0","k":"repsol","m":[5541,5542],"n":{"en":"Repsol","ru":"Repsol"},"p":"es-retail","w":"www.repsol.es"},
 {"a":["Моэве"],"c":["ES","PT"],"g":"fuel","h":"3495548077b98cc9","k":"moeve","m":[5541,5542],"n":{"en":"Moeve","ru":"Moeve"},"o":["Cepsa","Сепса"],"p":"es-retail","w":"www.moeve.es"},
-{"a":["British Petroleum","Би-Пи","Бритиш Петролеум","BP Pulse","BP Connect","bp"],"c":["GB","US","ES"],"g":"fuel","h":"e101fb532b03be56","k":"bp","m":[5541,5542],"n":{"en":"BP","ru":"BP"},"p":"gb-retail","w":"www.bp.com"},
 {"a":["Total","Total Access","TotalEnergies Access","TotalEnergies Électricité et Gaz","Тоталь","ТоталЭнерджиз"],"c":["FR"],"g":"fuel","h":"6bc15ee869575997","k":"totalenergies","m":[5541,5542,4900],"n":{"en":"TotalEnergies","ru":"TotalEnergies"},"p":"fr-retail","w":"www.totalenergies.fr"},
 {"a":["Chevron Gas","Шеврон"],"c":["US"],"g":"fuel","h":"219fdbee527a3fd5","k":"chevron","m":[5541,5542],"n":{"en":"Chevron","ru":"Chevron"},"p":"us-retail","w":"www.chevron.com"},
 {"a":["ExxonMobil","Exxon Mobil","Mobil","Эксон","ЭксонМобил"],"c":["US"],"g":"fuel","h":"1c1ee15fc22bb4d6","k":"exxon","m":[5541,5542],"n":{"en":"Exxon","ru":"Exxon"},"p":"us-retail","w":"www.exxon.com"},
+{"a":["British Petroleum","Би-Пи","Бритиш Петролеум","BP Pulse","BP Connect","bp"],"c":["GB","US","ES"],"g":"fuel","h":"e101fb532b03be56","k":"bp","m":[5541,5542],"n":{"en":"BP","ru":"BP"},"p":"gb-retail","w":"www.bp.com"},
 {"a":["Aral pulse","Арал"],"c":["DE"],"g":"fuel","h":"93df9bf09265bc75","k":"aral","m":[5541,5542],"n":{"en":"Aral","ru":"Aral"},"p":"de-retail","w":"www.aral.de"},
 {"a":["Шелл","Shell Recharge","Shell petrol"],"c":["DE","GB","US"],"g":"fuel","h":"91c4bfb10b0baa08","k":"shell","m":[5541,5542],"n":{"en":"Shell","ru":"Shell"},"p":"de-retail","w":"www.shell.com"},
 {"c":["RU"],"g":"auto","h":"7f769c989abbf891","k":"avtodor","m":[4784],"n":{"en":"Avtodor Toll Roads","ru":"Автодор — Платные дороги"},"p":"ru-auto","w":"avtodor-tr.ru"},
@@ -1334,6 +1334,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"90887fbe84c4d7da",
+"rev":"91ecd34381e01a23",
 "updated":"2026-12-22"
 }
