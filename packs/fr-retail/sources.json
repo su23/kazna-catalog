@@ -320,5 +320,12 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "castorama": {
+    "source": "https://commons.wikimedia.org/wiki/File:Castorama_-_logo_(France,_2014-).svg",
+    "kind": "Wikimedia Commons SVG",
+    "licence": "Trademark",
+    "fetched": "2026-12-21",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

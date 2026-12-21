@@ -854,6 +854,7 @@
 {"g":"home","h":"7453a8e13cc22df3","k":"ikea","m":[5712],"n":{"en":"IKEA","ru":"ИКЕА"},"p":"global-brands","w":"ikea.com"},
 {"a":["Зара Хом","ZaraHome"],"g":"home","h":"4505928b40255f8b","k":"zara-home","m":[5719,5712],"n":{"en":"Zara Home","ru":"Зара Хоум"},"p":"global-fashion","w":"www.zarahome.com"},
 {"c":["UA"],"g":"home","h":"642db249e200430d","k":"epicentr","m":[5200,5211],"n":{"en":"Epicentr","ru":"Эпицентр","uk":"Епіцентр"},"p":"ua-retail","w":"epicentrk.ua"},
+{"a":["Касторама","Castorama France","Castorama Polska","castorama.fr","castorama.pl"],"c":["FR","PL"],"g":"home","h":"c80cd0fb0e08f4c3","k":"castorama","m":[5200,5211],"n":{"en":"Castorama","ru":"Castorama"},"p":"fr-retail","w":"www.castorama.fr"},
 {"a":["Home Depot","THD","Хоум Депо"],"c":["US"],"g":"home","h":"1ef7f6a523b41ed5","k":"home-depot","m":[5200],"n":{"en":"The Home Depot","ru":"The Home Depot"},"p":"us-retail","w":"www.homedepot.com"},
 {"a":["Lowes","Lowe's Home Improvement","Лоуз"],"c":["US"],"g":"home","h":"cf6d88ab098dce21","k":"lowes","m":[5200],"n":{"en":"Lowe's","ru":"Lowe's"},"p":"us-retail","w":"www.lowes.com"},
 {"a":["Qlean.ru","Клин.ру","KLIN.RU"],"c":["RU"],"g":"services","h":"aa8b46d0cbada9e3","k":"qlean","m":[7349,7299],"n":{"en":"Qlean","ru":"Qlean"},"p":"ru-services","w":"qlean.ru"},
@@ -893,6 +894,7 @@
 {"c":["RU"],"g":"kids-pets","h":"063befcb44e75cf3","k":"mir-kubikov","m":[5945],"n":{"en":"Mir Kubikov","ru":"Мир кубиков"},"p":"ru-kids-pets","w":"mir-kubikov.ru"},
 {"a":["Play Today","Плейтудей","Плэйтудэй","Плей Тудей"],"c":["RU"],"g":"kids-pets","h":"c3852a4822c97267","k":"playtoday","m":[5641,5651],"n":{"en":"PlayToday","ru":"PlayToday"},"p":"ru-kids-pets","w":"playtoday.ru"},
 {"a":["Gulliver Family","Baby Gulliver"],"c":["RU"],"g":"kids-pets","h":"ce38158ba20ff893","k":"gulliver","m":[5641,5651],"n":{"en":"Gulliver","ru":"Gulliver"},"p":"ru-kids-pets","w":"www.gulliver.ru"},
+{"a":["Хэмлис","Хэмлиз","Хамлейс","Hamleys London","Hamleys Regent Street","Hamleys Toys"],"c":["GB"],"g":"kids-pets","h":"33ea713ae6eabad9","k":"hamleys","m":[5945],"n":{"en":"Hamleys","ru":"Hamleys"},"p":"gb-retail","w":"www.hamleys.com"},
 {"a":["Флаувау","Флаувоу","Flowwow.com"],"c":["RU"],"g":"gifts","h":"a0bbdd83169c176e","k":"flowwow","m":[5992,5947,5399],"n":{"en":"Flowwow","ru":"Flowwow"},"p":"ru-flowers-gifts","w":"flowwow.com"},
 {"a":["Яндекс.Цветы","Yandex Tsvety"],"c":["RU"],"g":"gifts","h":"66119e9063e0e03d","k":"yandex-tsvety","m":[5992,5399],"n":{"en":"Yandex Flowers","ru":"Яндекс Цветы"},"p":"ru-flowers-gifts","w":"flowers.yandex.ru"},
 {"a":["Флорист ру","Florist"],"c":["RU"],"g":"gifts","h":"4aa38d864db37a71","k":"florist-ru","m":[5992],"n":{"en":"Florist.ru","ru":"Флорист.ру"},"p":"ru-flowers-gifts","w":"www.florist.ru"},
@@ -1330,6 +1332,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"2051fe4b1a6bdedb",
+"rev":"cb56c10d209c3f0b",
 "updated":"2026-12-21"
 }

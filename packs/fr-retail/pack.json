@@ -1,6 +1,6 @@
 {
   "id": "fr-retail",
-  "version": 7,
+  "version": 8,
   "type": "payees",
   "name": {
     "en": "France: Shops & Services",
@@ -414,6 +414,14 @@
       "aliases": ["lesechos.fr", "groupe les echos"],
       "countries": ["FR"],
       "category": "news"
+    },
+    {
+      "key": "castorama",
+      "name": { "en": "Castorama", "ru": "Castorama" },
+      "logo": "https://catalog.kazna.app/packs/fr-retail/logos/castorama.png",
+      "mcc": [5200, 5211],
+      "website": "https://www.castorama.fr",
+      "aliases": ["Касторама", "Castorama France", "Castorama Polska", "castorama.fr", "castorama.pl"]
     }
   ]
 }

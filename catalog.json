@@ -1809,17 +1809,17 @@
     {
       "id": "gb-retail",
       "type": "payees",
-      "version": 7,
+      "version": 8,
       "name": {
         "en": "UK: Shops & Services",
         "ru": "Великобритания: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 47 more",
-        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 47"
+        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 48 more",
+        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 48"
       },
       "tags": ["uk", "retail", "telecom"],
-      "entity_count": 51,
+      "entity_count": 52,
       "pack_url": "https://catalog.kazna.app/packs/gb-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/gb-retail/logos/tesco.png",
@@ -1853,17 +1853,17 @@
     {
       "id": "fr-retail",
       "type": "payees",
-      "version": 7,
+      "version": 8,
       "name": {
         "en": "France: Shops & Services",
         "ru": "Франция: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, electronics, transport, fuel, telecoms, post and flowers in France — E.Leclerc, Carrefour, Intermarché, Auchan and 42 more",
-        "ru": "Магазины, электроника, транспорт, заправки, связь, почта и цветы Франции — E.Leclerc, Карфур, Intermarché, Ашан и ещё 42"
+        "en": "Shops, electronics, transport, fuel, telecoms, post and flowers in France — E.Leclerc, Carrefour, Intermarché, Auchan and 43 more",
+        "ru": "Магазины, электроника, транспорт, заправки, связь, почта и цветы Франции — E.Leclerc, Карфур, Intermarché, Ашан и ещё 43"
       },
       "tags": ["france", "retail", "telecom"],
-      "entity_count": 46,
+      "entity_count": 47,
       "pack_url": "https://catalog.kazna.app/packs/fr-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/fr-retail/logos/leclerc.png",

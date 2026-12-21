@@ -1,6 +1,6 @@
 {
   "id": "gb-retail",
-  "version": 7,
+  "version": 8,
   "type": "payees",
   "name": {
     "en": "UK: Shops & Services",
@@ -462,6 +462,14 @@
       "mcc": [5611, 5651],
       "website": "https://www.charlestyrwhitt.com",
       "aliases": ["Чарльз Тирвит", "Чарльз Тирвитт", "CT Shirts", "ctshirts", "Charles Tyrwhitt Shirts"]
+    },
+    {
+      "key": "hamleys",
+      "name": { "en": "Hamleys", "ru": "Hamleys" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/hamleys.png",
+      "mcc": [5945],
+      "website": "https://www.hamleys.com",
+      "aliases": ["Хэмлис", "Хэмлиз", "Хамлейс", "Hamleys London", "Hamleys Regent Street", "Hamleys Toys"]
     }
   ]
 }
