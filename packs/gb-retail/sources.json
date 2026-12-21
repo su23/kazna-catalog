@@ -367,5 +367,13 @@
     "note": "the site answers automated requests with a Cloudflare check; the header logo of the archived home page, 240x130",
     "fetched": "2026-12-21",
     "processing": "converted from WebP, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "bp": {
+    "source": "https://en.wikipedia.org/wiki/File:BP_Helios_logo.svg",
+    "kind": "Wikipedia SVG (non-free logo)",
+    "licence": "Trademark",
+    "note": "the Helios mark with the lower-case bp",
+    "fetched": "2026-12-22",
+    "processing": "rendered, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "gb-retail",
-  "version": 8,
+  "version": 9,
   "type": "payees",
   "name": {
     "en": "UK: Shops & Services",
@@ -470,6 +470,14 @@
       "mcc": [5945],
       "website": "https://www.hamleys.com",
       "aliases": ["Хэмлис", "Хэмлиз", "Хамлейс", "Hamleys London", "Hamleys Regent Street", "Hamleys Toys"]
+    },
+    {
+      "key": "bp",
+      "name": { "en": "BP", "ru": "BP" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/bp.png",
+      "mcc": [5541, 5542],
+      "website": "https://www.bp.com",
+      "aliases": ["British Petroleum", "Би-Пи", "Бритиш Петролеум", "BP Pulse", "BP Connect", "bp"]
     }
   ]
 }

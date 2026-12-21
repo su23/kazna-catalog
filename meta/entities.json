@@ -96,6 +96,7 @@
   "boots":                  { "category": "pharmacy", "aliases": ["Boots Pharmacy", "Boots the Chemist", "Boots UK", "Бутс"] },
   "boulanger":              { "category": "electronics", "aliases": ["boulanger.com", "Буланже"], "pick": true },
   "bouygues-telecom":       { "category": "telecom", "aliases": ["Bouygues", "Bbox", "Буиг Телеком"] },
+  "bp":                     { "category": "fuel", "countries": ["GB", "US", "ES"] },
   "british-airways":        { "name": { "ru": "British Airways" }, "translit": true },
   "bspb":                   { "aliases": ["БСПБ", "BSPB"] },
   "bt":                     { "category": "telecom", "aliases": ["British Telecom", "British Telecommunications", "BT Broadband", "Би-Ти"] },
