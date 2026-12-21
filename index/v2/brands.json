@@ -197,7 +197,7 @@
 {"a":["Токио Сити","Tokyo-City"],"c":["RU"],"g":"restaurants","h":"daafc33c1ee9f596","k":"tokyo-city","m":[5812,5814],"n":{"en":"Tokyo City","ru":"Токио-City"},"p":"ru-cafes","w":"www.tokyo-city.ru"},
 {"a":["Evraziya"],"c":["RU"],"g":"restaurants","h":"a5c0c7899b4d7371","k":"evraziya","m":[5812,5814],"n":{"en":"Evrasia","ru":"Евразия"},"p":"ru-cafes","pick":1,"w":"evrasia.rest"},
 {"a":["Shashlykoff"],"c":["RU"],"g":"restaurants","h":"7124222fd9a307eb","k":"shashlykoff","m":[5812,5814],"n":{"en":"Shashlikoff","ru":"Шашлыкоff"},"p":"ru-cafes","w":"shashlikoff.com"},
-{"a":["FRANK by Баста","Frank by Basta","Фрэнк бай Баста","Фрэнк by Баста","Френк бай Баста","Frank Meat","frankmeat"],"c":["RU"],"g":"restaurants","h":"843ca1eaf79ebd1c","k":"frank","m":[5812,5814],"n":{"en":"FRANK","ru":"FRANK"},"p":"ru-cafes","pick":1,"w":"frankmeat.ru"},
+{"a":["FRANK by Баста","Frank by Basta","Фрэнк бай Баста","Фрэнк by Баста","Френк бай Баста","Frank Meat","frankmeat"],"c":["RU","AM","AE"],"g":"restaurants","h":"843ca1eaf79ebd1c","k":"frank","m":[5812,5814],"n":{"en":"FRANK","ru":"FRANK"},"p":"ru-cafes","pick":1,"w":"frankmeat.ru"},
 {"a":["МамаРома","Mamaroma","Мамарома","Ресторан Мама Рома"],"c":["RU"],"g":"restaurants","h":"a89d75f0c24fd753","k":"mama-roma","m":[5812,5814],"n":{"en":"Mama Roma","ru":"Мама Рома"},"p":"ru-cafes","w":"www.mamaroma.ru"},
 {"a":["Nandos"],"g":"restaurants","h":"2ff5710cbfb7b936","k":"nandos","m":[5812,5814],"n":{"en":"Nando's","ru":"Нандос"},"p":"fast-food","w":"www.nandos.com"},
 {"a":["Фрайдис","Ти Джи Ай Фрайдис","T.G.I. Friday's","TGIF","Fridays"],"g":"restaurants","h":"fc5634f2517f38d0","k":"tgi-fridays","m":[5812,5814],"n":{"en":"TGI Fridays","ru":"TGI Fridays"},"p":"fast-food","w":"tgifridays.com"},
@@ -1333,6 +1333,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"f468b5e1b7e4f708",
+"rev":"7516a76daeaa3cd8",
 "updated":"2026-12-22"
 }

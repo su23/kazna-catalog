@@ -221,7 +221,7 @@
   "foodpanda":              { "name": { "ru": "foodpanda" }, "translit": true, "category": "delivery", "countries": ["SG", "BD", "HK", "KH", "LA", "MY", "PH", "PK", "TW"] },
   "fosters-hollywood":      { "category": "restaurants" },
   "foxtrot":                { "category": "electronics" },
-  "frank":                  { "category": "restaurants", "pick": true },
+  "frank":                  { "category": "restaurants", "pick": true, "countries": ["RU", "AM", "AE"] },
   "franprix":               { "aliases": ["Франпри"] },
   "free-fr":                { "category": "telecom", "aliases": ["Free Mobile", "Freebox", "Free Telecom"], "pick": true },
   "freenow":                { "name": { "ru": "Freenow" }, "translit": true, "countries": ["DE", "AT", "ES", "FR", "GB", "GR", "IE", "IT", "PL", "PT"] },
