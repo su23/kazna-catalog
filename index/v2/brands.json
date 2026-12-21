@@ -143,6 +143,7 @@
 {"a":["Сабджой"],"c":["RU"],"g":"cafes","h":"f9d2439eb10b3ccf","k":"subjoy","m":[5814,5812],"n":{"en":"Subjoy","ru":"Subjoy"},"p":"ru-cafes","w":"subjoy.ru"},
 {"c":["RU"],"g":"cafes","h":"8ca6e75728991243","k":"sbw","m":[5814,5812],"n":{"en":"SBW","ru":"SBW"},"p":"ru-cafes","w":"sbw.ru"},
 {"a":["Brand Ice","Брендайс"],"c":["RU"],"g":"cafes","h":"a58c4a3298e2baa4","k":"brandice","m":[5814,5812],"n":{"en":"BRandICE","ru":"BRandICE"},"p":"ru-cafes","w":"brand-ice.ru"},
+{"a":["Булочные Вольчека","Булочная Вольчека","Пекарня Ф. Вольчека","Ф. Вольчек","Вольчек","Volchek","F. Volchek","fvolchek"],"c":["RU"],"g":"cafes","h":"f0afbf74cb78e73a","k":"volchek","m":[5462,5814,5812],"n":{"en":"F. Volchek Bakeries","ru":"Булочные Ф. Вольчека"},"p":"ru-cafes","w":"fvolchek.ru"},
 {"g":"cafes","h":"72616abd70dfa0ab","k":"mcdonalds","m":[5814],"n":{"en":"McDonald's","ru":"Макдоналдс"},"p":"global-brands","ps":["global-brands","fast-food"],"w":"mcdonalds.com"},
 {"g":"cafes","h":"518f50011ebb7658","k":"kfc","m":[5814],"n":{"en":"KFC","ru":"KFC"},"p":"global-brands","ps":["global-brands","fast-food"],"r":["КФС"],"t":["КФС"],"w":"kfc.com"},
 {"g":"cafes","h":"7ade53d1819342a2","k":"burger-king","m":[5814],"n":{"en":"Burger King","ru":"Бургер Кинг"},"p":"global-brands","ps":["global-brands","fast-food"],"w":"burgerking.com"},
@@ -699,6 +700,7 @@
 {"a":["Терволино"],"c":["RU"],"g":"fashion","h":"588d6473065734a9","k":"tervolina","m":[5661],"n":{"en":"Tervolina","ru":"Терволина"},"p":"ru-fashion","w":"tervolina.ru"},
 {"a":["Thomas Munz","Thomas Muenz","Томас Мунц","Munz Group"],"c":["RU"],"g":"fashion","h":"4093b8bb870a0ac7","k":"thomas-munz","m":[5661],"n":{"en":"Thomas Münz","ru":"Томас Мюнц"},"p":"ru-fashion","w":"thomas-muenz.ru"},
 {"a":["Юничел обувь","unichel-shop.ru"],"c":["RU"],"g":"fashion","h":"4f4cf69ccbaff121","k":"unichel","m":[5661],"n":{"en":"Unichel","ru":"Юничел"},"p":"ru-fashion","w":"unichel.ru"},
+{"a":["Werf","Werfstore","Verf"],"c":["RU"],"g":"fashion","h":"edce54198fe17c08","k":"werf","m":[5948,5631],"n":{"en":"Verf","ru":"Верфь"},"p":"ru-fashion","pick":1,"w":"www.werfstore.ru"},
 {"g":"fashion","h":"9e89002a02e03f50","k":"zara","m":[5691],"n":{"en":"Zara","ru":"Zara"},"p":"global-brands","r":["Зара"],"t":["Зара"],"w":"zara.com"},
 {"g":"fashion","h":"b4970393465e5741","k":"hm","m":[5691],"n":{"en":"H&M","ru":"H&M"},"p":"global-brands","r":["Эйч энд Эм"],"t":["Эйч энд Эм"],"w":"hm.com"},
 {"a":["Шейн","Шеин"],"g":"fashion","h":"b381da1d557b1f47","k":"shein","m":[5651,5999],"n":{"en":"SHEIN","ru":"SHEIN"},"p":"online-shopping","w":"www.shein.com"},
@@ -1321,6 +1323,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"dfda827fc1d9100c",
-"updated":"2026-12-20"
+"rev":"c3691d7aa1f26c0a",
+"updated":"2026-12-21"
 }

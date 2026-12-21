@@ -323,5 +323,13 @@
     "licence": "Trademark",
     "fetched": "2026-11-30",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "volchek": {
+    "source": "https://fvolchek.ru/images/head.jpg",
+    "kind": "brand site header image",
+    "licence": "Trademark",
+    "note": "the oval sign cut out of the site's header banner (the site's own logo file is only 55x44)",
+    "fetched": "2026-12-21",
+    "processing": "cropped to the oval, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

@@ -1,6 +1,6 @@
 {
   "id": "ru-cafes",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Russian Cafés & Fast Food",
@@ -339,6 +339,14 @@
       "mcc": [5814, 5812],
       "website": "https://brand-ice.ru",
       "aliases": ["Brand Ice", "Брендайс"]
+    },
+    {
+      "key": "volchek",
+      "name": { "en": "F. Volchek Bakeries", "ru": "Булочные Ф. Вольчека" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/volchek.png",
+      "mcc": [5462, 5814, 5812],
+      "website": "https://fvolchek.ru",
+      "aliases": ["Булочные Вольчека", "Булочная Вольчека", "Пекарня Ф. Вольчека", "Ф. Вольчек", "Вольчек", "Volchek", "F. Volchek", "fvolchek"]
     }
   ]
 }

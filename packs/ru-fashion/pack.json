@@ -1,6 +1,6 @@
 {
   "id": "ru-fashion",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Russian Clothing & Sport",
@@ -154,6 +154,14 @@
       "mcc": [5661],
       "website": "https://unichel.ru",
       "aliases": ["Юничел обувь", "unichel-shop.ru"]
+    },
+    {
+      "key": "werf",
+      "name": { "en": "Verf", "ru": "Верфь" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/werf.png",
+      "mcc": [5948, 5631],
+      "website": "https://www.werfstore.ru",
+      "aliases": ["Werf", "Werfstore", "Verf"]
     }
   ]
 }

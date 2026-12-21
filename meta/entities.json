@@ -575,6 +575,7 @@
   "walmart":                { "aliases": ["Wal-Mart", "Walmart Supercenter", "Walmart Neighborhood Market", "Уолмарт", "Волмарт"] },
   "wbbank":                 { "aliases": ["Вайлдберриз Банк", "Wildberries Bank"] },
   "wendys":                 { "name": { "ru": "Wendy's" }, "translit": true },
+  "werf":                   { "pick": true },
   "western-union":          { "aliases": ["Вестерн Юнион"] },
   "whole-foods":            { "aliases": ["Whole Foods", "WFM", "Хоул Фудс", "Холл Фудс"], "countries": ["US", "GB"] },
   "whoosh":                 { "aliases": ["Вуш"] },

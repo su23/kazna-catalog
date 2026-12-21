@@ -157,5 +157,12 @@
     "note": "grey site variant recoloured to the brand red #E3000E",
     "fetched": "2026-11-28",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "werf": {
+    "source": "https://cdn.werfstore.ru/wp-content/uploads/2019/12/mobile_logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-12-21",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

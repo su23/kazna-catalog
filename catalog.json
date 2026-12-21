@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "base_url": "https://catalog.kazna.app",
   "packs": [
     {
@@ -400,17 +400,17 @@
     {
       "id": "ru-cafes",
       "type": "payees",
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "Russian Cafés & Fast Food",
         "ru": "Кафе и фастфуд"
       },
       "description": {
-        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 39 more",
-        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 39"
+        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 40 more",
+        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 40"
       },
       "tags": ["russia", "food", "cafes"],
-      "entity_count": 43,
+      "entity_count": 44,
       "pack_url": "https://catalog.kazna.app/packs/ru-cafes/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-cafes/logos/vkusno-i-tochka.png",
@@ -598,17 +598,17 @@
     {
       "id": "ru-fashion",
       "type": "payees",
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "Russian Clothing & Sport",
         "ru": "Одежда и спорт"
       },
       "description": {
-        "en": "Clothing, shoes and sport chains in Russia — Sportmaster, Gloria Jeans, O'STIN, Befree and 16 more",
-        "ru": "Сети одежды, обуви и спорта — Спортмастер, Глория Джинс, Остин, Befree и ещё 16"
+        "en": "Clothing, shoes and sport chains in Russia — Sportmaster, Gloria Jeans, O'STIN, Befree and 17 more",
+        "ru": "Сети одежды, обуви и спорта — Спортмастер, Глория Джинс, Остин, Befree и ещё 17"
       },
       "tags": ["russia", "fashion", "retail"],
-      "entity_count": 20,
+      "entity_count": 21,
       "pack_url": "https://catalog.kazna.app/packs/ru-fashion/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-fashion/logos/sportmaster.png",
