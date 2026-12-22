@@ -43,6 +43,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Ulmart_Logo.png",
     "kind": "Wikimedia Commons",
     "licence": "CC BY-SA 4.0; trademark",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "ulmart.ru НАО Юлмарт",
     "note": "the retailer was declared bankrupt in 2020",
     "fetched": "2026-12-22",
     "processing": "white background removed, fitted to 128x128 RGBA with a 6 px margin"

@@ -52,3 +52,7 @@ jobs:
         # Also when validate.py failed, so one run lists every problem.
         if: ${{ !cancelled() }}
         run: python3 build.py --check --base "$BASE"
+
+      - name: python3 credits.py --check
+        if: ${{ !cancelled() }}
+        run: python3 credits.py --check

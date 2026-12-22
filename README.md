@@ -203,6 +203,8 @@ A payee pack has `payees` and a bank pack has `banks`, never both. A pack's rank
 
   Use `"source": null` when the URL is unknown, and say why in `note`.
 
+- A logo under a licence that asks for credit (CC BY, CC BY-SA, MIT) also records `author` and `licence_url`, and its `licence` starts with the licence's name, as in `"CC BY-SA 4.0; trademark"`. Read the licence on the Commons file page; don't guess it. Then run `python3 credits.py`, which rewrites `credits.html`, the public page that credits these logos and tells rights holders how to have a logo removed (`https://catalog.kazna.app/credits.html`). Commit the page with the pack. `python3 credits.py --check` fails when the page is out of date or a credit is incomplete, and CI runs it.
+
 ## meta/
 
 What the v2 index adds to the packs. It overrides anything a pack.json says, and changing it never needs a version bump.

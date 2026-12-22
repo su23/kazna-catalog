@@ -11,6 +11,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:New_logo_of_Lenta.svg",
     "kind": "Wikimedia Commons SVG",
     "licence": "CC BY 4.0 (attribution: Wikimedia Commons); trademark",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "author": "«Лента»",
     "note": "sunflower cropped",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"

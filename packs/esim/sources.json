@@ -10,6 +10,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Holafly-logo.svg",
     "kind": "Wikimedia Commons SVG",
     "licence": "CC BY-SA 4.0; trademark",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "Holafly S.L.",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   },

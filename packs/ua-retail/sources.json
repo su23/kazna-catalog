@@ -129,6 +129,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Аптека низьких цін (логотип-1).svg",
     "kind": "Wikimedia Commons SVG",
     "licence": "CC BY-SA 4.0; trademark",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "author": "O.tkachenko",
     "fetched": "2026-10-09",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   },

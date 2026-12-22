@@ -73,6 +73,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Wikipedia-logo-v2.svg",
     "kind": "Wikimedia Commons SVG",
     "licence": "CC BY-SA 3.0; trademark of the Wikimedia Foundation",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Version 1 by Nohat (concept by Paullusmagnus); Wikimedia.",
     "note": "donations go to the Wikimedia Foundation",
     "fetched": "2026-10-09",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
