@@ -1,6 +1,6 @@
 {
   "id": "ru-home-improvement",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Russian Home Improvement",
@@ -74,6 +74,14 @@
       "mcc": [5211, 5251],
       "website": "https://www.afonya-spb.ru",
       "aliases": ["афоня.рф", "Afonya SPb", "Афоня сантехника"]
+    },
+    {
+      "key": "domovoy",
+      "name": { "en": "Domovoy", "ru": "Домовой" },
+      "logo": "https://catalog.kazna.app/packs/ru-home-improvement/logos/domovoy.png",
+      "mcc": [5719, 5211],
+      "website": "https://tddomovoy.ru",
+      "aliases": ["ТД Домовой", "Торговый дом Домовой", "Domovoi", "tddomovoy"]
     }
   ]
 }

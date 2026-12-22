@@ -444,6 +444,7 @@
 {"a":["SNCF Connect","SNCF Voyageurs","TGV INOUI"],"c":["FR"],"g":"transport","h":"79ae6c20635ab78c","k":"sncf","m":[4112],"n":{"en":"SNCF","ru":"SNCF"},"o":["OUI.sncf","Voyages-sncf.com"],"p":"fr-retail","w":"www.sncf-connect.com"},
 {"a":["Régie autonome des transports parisiens","Bonjour RATP"],"c":["FR"],"g":"transport","h":"cf2c544e4eb7bca7","k":"ratp","m":[4111,4131],"n":{"en":"RATP","ru":"RATP"},"p":"fr-retail","w":"www.ratp.fr"},
 {"a":["DB","Bahn","DB Bahn","DB Fernverkehr","DB Navigator","bahn.de","Die Bahn","Дойче Бан"],"c":["DE"],"g":"transport","h":"363de360c1a7af95","k":"deutsche-bahn","m":[4112],"n":{"en":"Deutsche Bahn","ru":"Deutsche Bahn"},"p":"de-retail","w":"www.bahn.de"},
+{"a":["Евростар","Eurostar International"],"c":["GB","FR","BE","NL","DE"],"g":"transport","h":"9cc3b211e2bab3ee","k":"eurostar","m":[4112],"n":{"en":"Eurostar","ru":"Eurostar"},"o":["Thalys"],"p":"gb-retail","w":"www.eurostar.com"},
 {"c":["RU"],"g":"travel","h":"932bdac34c8a9841","k":"tutu","m":[4722],"n":{"en":"Tutu","ru":"Туту"},"p":"ru-transport","ps":["ru-transport","travel-booking"],"w":"www.tutu.ru"},
 {"c":["RU"],"g":"travel","h":"fe1b4a76707317a6","k":"aviasales","m":[4722],"n":{"en":"Aviasales","ru":"Авиасейлс"},"p":"ru-transport","ps":["ru-transport","travel-booking"],"w":"www.aviasales.ru"},
 {"c":["RU"],"g":"travel","h":"5d34fc58bc6ca293","k":"ostrovok","m":[4722,7011],"n":{"en":"Ostrovok","ru":"Островок"},"p":"ru-transport","ps":["ru-transport","travel-booking"],"w":"ostrovok.ru"},
@@ -847,6 +848,7 @@
 {"c":["RU"],"g":"home","h":"0953096da24322b7","k":"vseinstrumenty","m":[5251,5999],"n":{"en":"VseInstrumenty","ru":"ВсеИнструменты"},"p":"ru-home-improvement","w":"vseinstrumenty.ru"},
 {"c":["RU"],"g":"home","h":"d16464142ac2bf23","k":"hoff","m":[5712,5719],"n":{"en":"Hoff","ru":"Хофф"},"p":"ru-home-improvement","ps":["ru-home-improvement","ru-furniture"],"w":"hoff.ru"},
 {"a":["афоня.рф","Afonya SPb","Афоня сантехника"],"c":["RU"],"g":"home","h":"09aef93c842f0014","k":"afonya","m":[5211,5251],"n":{"en":"Afonya","ru":"Афоня"},"p":"ru-home-improvement","pick":1,"w":"www.afonya-spb.ru"},
+{"a":["ТД Домовой","Торговый дом Домовой","Domovoi","tddomovoy"],"c":["RU"],"g":"home","h":"cb9c711d46cdd215","k":"domovoy","m":[5719,5211],"n":{"en":"Domovoy","ru":"Домовой"},"p":"ru-home-improvement","pick":1,"w":"tddomovoy.ru"},
 {"c":["RU"],"g":"home","h":"6cc38c30bfcb57ba","k":"askona","m":[5712,5719],"n":{"en":"Askona","ru":"Аскона"},"p":"ru-furniture","w":"www.askona.ru"},
 {"c":["RU"],"g":"home","h":"27aaf624abd58d50","k":"ormatek","m":[5712],"n":{"en":"Ormatek","ru":"Орматек"},"p":"ru-furniture","w":"ormatek.com"},
 {"a":["Диван.ру"],"c":["RU"],"g":"home","h":"2b2b412393ba771d","k":"divan-ru","m":[5712],"n":{"en":"Divan.ru","ru":"Divan.ru"},"p":"ru-furniture","w":"www.divan.ru"},
@@ -1340,6 +1342,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"ee10d3c542878359",
+"rev":"f49356aeac93d206",
 "updated":"2026-12-22"
 }

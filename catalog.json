@@ -6,7 +6,7 @@
     {
       "id": "ru-home-improvement",
       "type": "payees",
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "Russian Home Improvement",
         "ru": "Строительные магазины"
@@ -16,7 +16,7 @@
         "ru": "Строительные магазины и товары для дома — Лемана Про, DOM Лента (бывший ОБИ), Максидом, Петрович и другие"
       },
       "tags": ["russia", "home-improvement", "retail"],
-      "entity_count": 7,
+      "entity_count": 8,
       "pack_url": "https://catalog.kazna.app/packs/ru-home-improvement/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-home-improvement/logos/lemana-pro.png",
@@ -1828,17 +1828,17 @@
     {
       "id": "gb-retail",
       "type": "payees",
-      "version": 9,
+      "version": 10,
       "name": {
         "en": "UK: Shops & Services",
         "ru": "Великобритания: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 49 more",
-        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 49"
+        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 50 more",
+        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 50"
       },
       "tags": ["uk", "retail", "telecom"],
-      "entity_count": 53,
+      "entity_count": 54,
       "pack_url": "https://catalog.kazna.app/packs/gb-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/gb-retail/logos/tesco.png",

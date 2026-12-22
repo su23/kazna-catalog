@@ -375,5 +375,12 @@
     "note": "the Helios mark with the lower-case bp",
     "fetched": "2026-12-22",
     "processing": "rendered, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "eurostar": {
+    "source": "https://apps.apple.com/gb/app/id453671246",
+    "kind": "App Store icon",
+    "licence": "Trademark",
+    "fetched": "2026-12-22",
+    "processing": "fitted to 128x128 RGBA with a 6 px margin"
   }
 }
