@@ -617,6 +617,8 @@
 {"a":["Trial Sport","Триал Спорт","ТриалСпорт","trial-sport.ru"],"c":["RU"],"g":"sport","h":"d0763330b6f0b13a","k":"trial-sport","m":[5941,5940],"n":{"en":"Trial-Sport","ru":"Триал-Спорт"},"p":"ru-sport","w":"trial-sport.ru"},
 {"a":["Alpindustriya","Альп Индустрия"],"c":["RU"],"g":"sport","h":"52a1db5a993a26ba","k":"alpindustria","m":[5941,5699],"n":{"en":"Alpindustria","ru":"Альпиндустрия"},"p":"ru-sport","w":"alpindustria.ru"},
 {"a":["Фит Мост","fitmost.ru"],"c":["RU"],"g":"sport","h":"771e7d80aae5a00f","k":"fitmost","m":[7997,5818],"n":{"en":"Fitmost","ru":"Фитмост"},"p":"ru-sport","w":"fitmost.ru"},
+{"a":["Туутари","Туттари Парк","Tyytari Park","Tyytari","tyytari.ru"],"c":["RU"],"g":"sport","h":"b51b823445cdeea4","k":"tuutari-park","m":[7999,7941],"n":{"en":"Tuutari Park","ru":"Туутари-Парк"},"p":"ru-sport","w":"tyytari.ru"},
+{"a":["Курорт Игора","Игора Драйв","Igora Resort","Igora Drive","igora.ru"],"c":["RU"],"g":"sport","h":"1524a5733183e2ad","k":"igora","m":[7999,7011],"n":{"en":"Igora","ru":"Игора"},"p":"ru-sport","w":"igora.ru"},
 {"c":["RU"],"g":"sport","h":"093c65663bba3fc8","k":"sportmaster","m":[5651,5691],"n":{"en":"Sportmaster","ru":"Спортмастер"},"p":"ru-fashion","w":"www.sportmaster.ru"},
 {"a":["Strava Subscription","Страва"],"g":"sport","h":"adde2442f0989b23","k":"strava","m":[5818,7372],"n":{"en":"Strava","ru":"Strava"},"p":"global-brands","w":"www.strava.com"},
 {"a":["Class Pass","Классспасс","КлассПасс"],"c":["US","CA","GB","IE","AU","DE","FR","ES","NL","IT","AE","SG","JP"],"g":"sport","h":"f09d2513cc32e509","k":"classpass","m":[7997,7999],"n":{"en":"ClassPass","ru":"ClassPass"},"p":"global-brands","w":"classpass.com"},
@@ -1354,6 +1356,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"7965635e36c2e351",
+"rev":"69ac378d6fce45ed",
 "updated":"2026-12-22"
 }

@@ -26,5 +26,19 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "full-bleed tile, fitted to 128x128 RGBA"
+  },
+  "tuutari-park": {
+    "source": "https://tyytari.ru/bitrix/templates/tyytari/favicon/apple-touch-icon.png",
+    "kind": "brand site icon PNG",
+    "licence": "Trademark",
+    "fetched": "2026-12-22",
+    "processing": "white background removed, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "igora": {
+    "source": "https://igora.ru/images/main-new/6874-170209-imgKurort.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-12-22",
+    "processing": "rendered, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

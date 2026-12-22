@@ -1061,17 +1061,17 @@
     {
       "id": "ru-sport",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Sport & Outdoor",
         "ru": "Спорттовары и туризм"
       },
       "description": {
-        "en": "Sporting goods, outdoor shops and fitness passes in Russia — Kant, Trial-Sport, Alpindustria and Fitmost",
-        "ru": "Спортивные и туристические магазины, фитнес-абонементы — Кант, Триал-Спорт, Альпиндустрия и Фитмост"
+        "en": "Sporting goods, outdoor shops, ski resorts and fitness passes in Russia — Kant, Trial-Sport, Alpindustria, Fitmost and 2 more",
+        "ru": "Спортивные и туристические магазины, горнолыжные курорты, фитнес-абонементы — Кант, Триал-Спорт, Альпиндустрия, Фитмост и ещё 2"
       },
       "tags": ["russia", "sport", "retail"],
-      "entity_count": 4,
+      "entity_count": 6,
       "pack_url": "https://catalog.kazna.app/packs/ru-sport/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-sport/logos/kant.png",

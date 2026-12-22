@@ -1,6 +1,6 @@
 {
   "id": "ru-sport",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Sport & Outdoor",
@@ -38,6 +38,22 @@
       "mcc": [7997, 5818],
       "website": "https://fitmost.ru",
       "aliases": ["Фит Мост", "fitmost.ru"]
+    },
+    {
+      "key": "tuutari-park",
+      "name": { "en": "Tuutari Park", "ru": "Туутари-Парк" },
+      "logo": "https://catalog.kazna.app/packs/ru-sport/logos/tuutari-park.png",
+      "mcc": [7999, 7941],
+      "website": "https://tyytari.ru",
+      "aliases": ["Туутари", "Туттари Парк", "Tyytari Park", "Tyytari", "tyytari.ru"]
+    },
+    {
+      "key": "igora",
+      "name": { "en": "Igora", "ru": "Игора" },
+      "logo": "https://catalog.kazna.app/packs/ru-sport/logos/igora.png",
+      "mcc": [7999, 7011],
+      "website": "https://igora.ru",
+      "aliases": ["Курорт Игора", "Игора Драйв", "Igora Resort", "Igora Drive", "igora.ru"]
     }
   ]
 }
