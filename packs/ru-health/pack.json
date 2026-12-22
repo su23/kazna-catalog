@@ -1,6 +1,6 @@
 {
   "id": "ru-health",
-  "version": 3,
+  "version": 4,
   "type": "payees",
   "name": {
     "en": "Russian Labs & Clinics",
@@ -92,6 +92,14 @@
       "mcc": [8062, 8011],
       "website": "https://rd2.ru",
       "aliases": ["Роддом №2", "Роддом 2", "Родильный дом №2", "Родильный дом на Фурштатской", "rd2.ru"]
+    },
+    {
+      "key": "union-clinic",
+      "name": { "en": "Union Clinic", "ru": "Юнион Клиник" },
+      "logo": "https://catalog.kazna.app/packs/ru-health/logos/union-clinic.png",
+      "mcc": [8011, 8062],
+      "website": "https://unionclinic.ru",
+      "aliases": ["Union Clinick", "Медицинский центр Юнион Клиник", "unionclinic"]
     }
   ]
 }

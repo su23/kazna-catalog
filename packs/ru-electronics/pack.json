@@ -1,6 +1,6 @@
 {
   "id": "ru-electronics",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Russian Electronics Stores",
@@ -41,6 +41,13 @@
       "logo": "https://catalog.kazna.app/packs/ru-electronics/logos/restore.png",
       "mcc": [5732, 5722],
       "website": "https://re-store.ru"
+    },
+    {
+      "key": "ulmart",
+      "name": { "en": "Ulmart", "ru": "Юлмарт" },
+      "logo": "https://catalog.kazna.app/packs/ru-electronics/logos/ulmart.png",
+      "mcc": [5732, 5722],
+      "aliases": ["Юлмаркет", "ulmart.ru", "Юлмарт.ру"]
     }
   ]
 }

@@ -137,6 +137,7 @@
 {"a":["Булочные Вольчека","Булочная Вольчека","Пекарня Ф. Вольчека","Ф. Вольчек","Вольчек","Volchek","F. Volchek","fvolchek"],"c":["RU"],"g":"cafes","h":"f0afbf74cb78e73a","k":"volchek","m":[5462,5814,5812],"n":{"en":"F. Volchek Bakeries","ru":"Булочные Ф. Вольчека"},"p":"ru-cafes","w":"fvolchek.ru"},
 {"a":["Dostaevsky.ru","Достаевский доставка","Dostaevsky"],"c":["RU"],"g":"cafes","h":"7ae5715332c68336","k":"dostaevsky","m":[5814,5812],"n":{"en":"Dostaevsky","ru":"Достаевский"},"p":"ru-cafes","w":"dostaevsky.ru"},
 {"a":["Кофейня Чайникофф","Чайникоff","Chainikoff Cafe","Чайников кофейня"],"c":["RU"],"g":"cafes","h":"12020c775d25685f","k":"chainikoff","m":[5814,5812],"n":{"en":"Chainikoff","ru":"Чайникофф"},"p":"ru-cafes","w":"chainikoff.ru"},
+{"a":["Цех 85","Tseh 85","Ceh85","Пекарня Цех85","Весёлый купец"],"c":["RU"],"g":"cafes","h":"9fc0aabc7ecb6b80","k":"tseh85","m":[5462,5814],"n":{"en":"Tseh85","ru":"Цех85"},"p":"ru-cafes","w":"tseh85.ru"},
 {"g":"cafes","h":"72616abd70dfa0ab","k":"mcdonalds","m":[5814],"n":{"en":"McDonald's","ru":"Макдоналдс"},"p":"global-brands","ps":["global-brands","fast-food"],"w":"mcdonalds.com"},
 {"g":"cafes","h":"518f50011ebb7658","k":"kfc","m":[5814],"n":{"en":"KFC","ru":"KFC"},"p":"global-brands","ps":["global-brands","fast-food"],"r":["КФС"],"t":["КФС"],"w":"kfc.com"},
 {"g":"cafes","h":"7ade53d1819342a2","k":"burger-king","m":[5814],"n":{"en":"Burger King","ru":"Бургер Кинг"},"p":"global-brands","ps":["global-brands","fast-food"],"w":"burgerking.com"},
@@ -603,6 +604,7 @@
 {"c":["RU"],"g":"health","h":"e67ec47cb829243a","k":"citilab","m":[8071],"n":{"en":"Citilab","ru":"Ситилаб"},"p":"ru-health","w":"citilab.ru"},
 {"a":["EMS Clinic","EMS Family Clinic","Семейная клиника EMS","EMS клиника","emsclinic"],"c":["RU"],"g":"health","h":"775b1a2015b85f70","k":"ems-clinic","m":[8011,8062],"n":{"en":"EMS Clinic","ru":"Клиника EMS"},"p":"ru-health","w":"www.emsclinic.ru"},
 {"a":["Роддом №2","Роддом 2","Родильный дом №2","Родильный дом на Фурштатской","rd2.ru"],"c":["RU"],"g":"health","h":"094aadebaf5517d2","k":"roddom-furshtatskaya","m":[8062,8011],"n":{"en":"Maternity Hospital on Furshtatskaya","ru":"Роддом на Фурштатской"},"p":"ru-health","pick":1,"w":"rd2.ru"},
+{"a":["Union Clinick","Медицинский центр Юнион Клиник","unionclinic"],"c":["RU"],"g":"health","h":"1f1dda115f331a5d","k":"union-clinic","m":[8011,8062],"n":{"en":"Union Clinic","ru":"Юнион Клиник"},"p":"ru-health","w":"unionclinic.ru"},
 {"a":["ДДХ Фитнес"],"c":["RU"],"g":"sport","h":"036170de2f192eca","k":"ddx-fitness","m":[7997],"n":{"en":"DDX Fitness","ru":"DDX Fitness"},"p":"ru-fitness","w":"ddxfitness.ru"},
 {"a":["Иксфит"],"c":["RU"],"g":"sport","h":"a9c6e0b5a9098530","k":"xfit","m":[7997],"n":{"en":"XFIT","ru":"XFIT"},"p":"ru-fitness","w":"www.xfit.ru"},
 {"a":["Ворлд Класс"],"c":["RU"],"g":"sport","h":"b0733f12f109f657","k":"world-class","m":[7997],"n":{"en":"World Class","ru":"World Class"},"p":"ru-fitness","w":"www.worldclass.ru"},
@@ -829,6 +831,7 @@
 {"a":["ДНС"],"c":["RU"],"g":"electronics","h":"6ff680323b766096","k":"dns","m":[5732,5722],"n":{"en":"DNS","ru":"DNS"},"p":"ru-electronics","w":"www.dns-shop.ru"},
 {"c":["RU"],"g":"electronics","h":"4d2cdb0fb3656f73","k":"citilink","m":[5732,5722],"n":{"en":"Citilink","ru":"Ситилинк"},"p":"ru-electronics","w":"www.citilink.ru"},
 {"a":["Рестор"],"c":["RU"],"g":"electronics","h":"3832586296ea16c4","k":"restore","m":[5732,5722],"n":{"en":"restore:","ru":"restore:"},"p":"ru-electronics","w":"re-store.ru"},
+{"a":["Юлмаркет","ulmart.ru","Юлмарт.ру"],"c":["RU"],"g":"electronics","h":"4979cba7a6415e02","k":"ulmart","m":[5732,5722],"n":{"en":"Ulmart","ru":"Юлмарт"},"p":"ru-electronics"},
 {"c":["KZ"],"g":"electronics","h":"2ce37dffdb868923","k":"sulpak","m":[5732],"n":{"en":"Sulpak","ru":"Sulpak"},"p":"kz-retail","r":["Сулпак"],"t":["Сулпак"],"w":"www.sulpak.kz"},
 {"c":["KZ"],"g":"electronics","h":"e145b302239dfd6d","k":"technodom","m":[5732],"n":{"en":"Technodom","ru":"Technodom"},"p":"kz-retail","r":["Технодом"],"t":["Технодом"],"w":"www.technodom.kz"},
 {"c":["KZ"],"g":"electronics","h":"2a4b90e26f11e3a2","k":"mechta","m":[5732],"n":{"en":"Mechta","ru":"Мечта"},"p":"kz-retail","pick":1,"w":"www.mechta.kz"},
@@ -1351,6 +1354,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"3c0fbb3cfb0609d0",
+"rev":"7965635e36c2e351",
 "updated":"2026-12-22"
 }

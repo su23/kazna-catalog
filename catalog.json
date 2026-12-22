@@ -400,17 +400,17 @@
     {
       "id": "ru-cafes",
       "type": "payees",
-      "version": 7,
+      "version": 8,
       "name": {
         "en": "Russian Cafés & Fast Food",
         "ru": "Кафе и фастфуд"
       },
       "description": {
-        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 46 more",
-        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 46"
+        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 47 more",
+        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 47"
       },
       "tags": ["russia", "food", "cafes"],
-      "entity_count": 50,
+      "entity_count": 51,
       "pack_url": "https://catalog.kazna.app/packs/ru-cafes/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-cafes/logos/vkusno-i-tochka.png",
@@ -488,17 +488,17 @@
     {
       "id": "ru-electronics",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Russian Electronics Stores",
         "ru": "Магазины электроники"
       },
       "description": {
-        "en": "Electronics and appliance chains in Russia — M.Video, Eldorado, DNS, Citilink and 1 more",
-        "ru": "Сети электроники и бытовой техники — М.Видео, Эльдорадо, DNS, Ситилинк и ещё 1"
+        "en": "Electronics and appliance chains in Russia — M.Video, Eldorado, DNS, Citilink and 2 more",
+        "ru": "Сети электроники и бытовой техники — М.Видео, Эльдорадо, DNS, Ситилинк и ещё 2"
       },
       "tags": ["russia", "electronics", "retail"],
-      "entity_count": 5,
+      "entity_count": 6,
       "pack_url": "https://catalog.kazna.app/packs/ru-electronics/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-electronics/logos/mvideo.png",
@@ -686,17 +686,17 @@
     {
       "id": "ru-health",
       "type": "payees",
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "Russian Labs & Clinics",
         "ru": "Анализы и клиники"
       },
       "description": {
-        "en": "Labs and clinics in Russia — Invitro, Gemotest, Helix, Medsi and 8 more",
-        "ru": "Лаборатории и клиники России — Инвитро, Гемотест, Хеликс, Медси и ещё 8"
+        "en": "Labs and clinics in Russia — Invitro, Gemotest, Helix, Medsi and 9 more",
+        "ru": "Лаборатории и клиники России — Инвитро, Гемотест, Хеликс, Медси и ещё 9"
       },
       "tags": ["russia", "health", "medical"],
-      "entity_count": 12,
+      "entity_count": 13,
       "pack_url": "https://catalog.kazna.app/packs/ru-health/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-health/logos/invitro.png",

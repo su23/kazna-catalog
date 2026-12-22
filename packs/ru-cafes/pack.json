@@ -1,6 +1,6 @@
 {
   "id": "ru-cafes",
-  "version": 7,
+  "version": 8,
   "type": "payees",
   "name": {
     "en": "Russian Cafés & Fast Food",
@@ -394,6 +394,14 @@
       "mcc": [5812, 5814],
       "website": "https://schastye.com",
       "aliases": ["Кафе Счастье", "Ресторан Счастье", "Schaste", "Schastie", "schastye.com"]
+    },
+    {
+      "key": "tseh85",
+      "name": { "en": "Tseh85", "ru": "Цех85" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/tseh85.png",
+      "mcc": [5462, 5814],
+      "website": "https://tseh85.ru",
+      "aliases": ["Цех 85", "Tseh 85", "Ceh85", "Пекарня Цех85", "Весёлый купец"]
     }
   ]
 }
