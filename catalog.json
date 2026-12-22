@@ -510,17 +510,17 @@
     {
       "id": "ru-utilities",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Russian Utilities & Home Internet",
         "ru": "ЖКХ и домашний интернет"
       },
       "description": {
-        "en": "Utility bills and home internet in Russia — Rostelecom, Dom.ru, Mosenergosbyt, MosOblEIRC and 4 more",
-        "ru": "Коммунальные платежи и домашний интернет — Ростелеком, Дом.ру, Мосэнергосбыт, МосОблЕИРЦ и ещё 4"
+        "en": "Utility bills and home internet in Russia — Rostelecom, Dom.ru, Mosenergosbyt, MosOblEIRC and 6 more",
+        "ru": "Коммунальные платежи и домашний интернет — Ростелеком, Дом.ру, Мосэнергосбыт, МосОблЕИРЦ и ещё 6"
       },
       "tags": ["russia", "utilities", "bills"],
-      "entity_count": 8,
+      "entity_count": 10,
       "pack_url": "https://catalog.kazna.app/packs/ru-utilities/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-utilities/logos/rostelecom.png",

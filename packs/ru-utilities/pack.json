@@ -1,6 +1,6 @@
 {
   "id": "ru-utilities",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Russian Utilities & Home Internet",
@@ -64,6 +64,22 @@
       "mcc": [4900],
       "website": "https://www.tgc1.ru",
       "aliases": ["TGK-1", "ПАО ТГК-1", "Территориальная генерирующая компания №1"]
+    },
+    {
+      "key": "liner",
+      "name": { "en": "Liner", "ru": "Лайнер" },
+      "logo": "https://catalog.kazna.app/packs/ru-utilities/logos/liner.png",
+      "mcc": [4816, 4814],
+      "website": "https://liner.pro",
+      "aliases": ["Line-R", "line-r.ru", "liner.pro", "Лайнер интернет", "Отличный связист"]
+    },
+    {
+      "key": "newlink",
+      "name": { "en": "NewLink", "ru": "NewLink" },
+      "logo": "https://catalog.kazna.app/packs/ru-utilities/logos/newlink.png",
+      "mcc": [4816, 4814],
+      "website": "https://nwlk.ru",
+      "aliases": ["NWLK", "nwlk.ru", "НьюЛинк", "Нью Линк", "New Link", "Гигабитный Интернет №1"]
     }
   ]
 }

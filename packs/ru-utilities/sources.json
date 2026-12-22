@@ -57,5 +57,20 @@
     "licence": "trademark",
     "fetched": "2026-12-20",
     "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "liner": {
+    "source": "https://liner.pro/img/favicon.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "line-r.ru redirects here",
+    "fetched": "2026-12-22",
+    "processing": "rendered, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "newlink": {
+    "source": "https://nwlk.ru/images/internet/logo-newlink.png",
+    "kind": "brand site PNG",
+    "licence": "Trademark",
+    "fetched": "2026-12-22",
+    "processing": "fitted to 128x128 RGBA with a 6 px margin"
   }
 }

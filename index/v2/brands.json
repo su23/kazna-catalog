@@ -317,6 +317,8 @@
 {"c":["RU"],"g":"telecom","h":"38be13a0654ccb97","k":"vtb-mobile","m":[4814],"n":{"en":"VTB Mobile","ru":"ВТБ Мобайл"},"p":"ru-mobile-operators","w":"vtbmobile.ru"},
 {"c":["RU"],"g":"telecom","h":"04b2cd71e750bb58","k":"rostelecom","m":[4900,4814],"n":{"en":"Rostelecom","ru":"Ростелеком"},"p":"ru-utilities","w":"rt.ru"},
 {"c":["RU"],"g":"telecom","h":"414dd9ecfcd6ca51","k":"domru","m":[4900,4814],"n":{"en":"Dom.ru","ru":"Дом.ру"},"p":"ru-utilities","w":"dom.ru"},
+{"a":["Line-R","line-r.ru","liner.pro","Лайнер интернет","Отличный связист"],"c":["RU"],"g":"telecom","h":"f4a48bcabfcf0854","k":"liner","m":[4816,4814],"n":{"en":"Liner","ru":"Лайнер"},"p":"ru-utilities","pick":1,"w":"liner.pro"},
+{"a":["NWLK","nwlk.ru","НьюЛинк","Нью Линк","New Link","Гигабитный Интернет №1"],"c":["RU"],"g":"telecom","h":"01b1f04f303353f9","k":"newlink","m":[4816,4814],"n":{"en":"NewLink","ru":"NewLink"},"p":"ru-utilities","w":"nwlk.ru"},
 {"a":["Айрало"],"g":"telecom","h":"b3b3a7ab45eb2255","k":"airalo","m":[4814,4812,5818],"n":{"en":"Airalo","ru":"Airalo"},"p":"esim","w":"www.airalo.com"},
 {"g":"telecom","h":"9f274410c7b58b42","k":"holafly","m":[4814,4812,5818],"n":{"en":"Holafly","ru":"Holafly"},"p":"esim","w":"esim.holafly.com"},
 {"g":"telecom","h":"e177d4ec987f6023","k":"yesim","m":[4814,4812,5818],"n":{"en":"Yesim","ru":"Yesim"},"p":"esim","w":"yesim.app"},
@@ -1342,6 +1344,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"f49356aeac93d206",
+"rev":"549e34f54ce8b167",
 "updated":"2026-12-22"
 }
