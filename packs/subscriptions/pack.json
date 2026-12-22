@@ -1,6 +1,6 @@
 {
   "id": "subscriptions",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Streaming & Subscriptions",
@@ -144,6 +144,13 @@
       "website": "https://preply.com",
       "aliases": ["Преплай", "Preply Inc"],
       "category": "education"
+    },
+    {
+      "key": "skype",
+      "name": { "en": "Skype", "ru": "Skype" },
+      "logo": "https://catalog.kazna.app/packs/subscriptions/logos/skype.png",
+      "mcc": [4814, 5968],
+      "aliases": ["Скайп", "Skype Credit", "Skype Number", "skype.com"]
     }
   ]
 }

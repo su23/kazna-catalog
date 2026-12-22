@@ -1,6 +1,6 @@
 {
   "id": "ru-health",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Russian Labs & Clinics",
@@ -84,6 +84,14 @@
       "mcc": [8011, 8062],
       "website": "https://www.emsclinic.ru",
       "aliases": ["EMS Clinic", "EMS Family Clinic", "Семейная клиника EMS", "EMS клиника", "emsclinic"]
+    },
+    {
+      "key": "roddom-furshtatskaya",
+      "name": { "en": "Maternity Hospital on Furshtatskaya", "ru": "Роддом на Фурштатской" },
+      "logo": "https://catalog.kazna.app/packs/ru-health/logos/roddom-furshtatskaya.png",
+      "mcc": [8062, 8011],
+      "website": "https://rd2.ru",
+      "aliases": ["Роддом №2", "Роддом 2", "Родильный дом №2", "Родильный дом на Фурштатской", "rd2.ru"]
     }
   ]
 }

@@ -85,5 +85,13 @@
     "licence": "Trademark",
     "fetched": "2026-12-21",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "roddom-furshtatskaya": {
+    "source": "https://rd2.ru/f/src/images/android-icon-192x192.png",
+    "kind": "brand site icon PNG",
+    "licence": "Trademark",
+    "note": "St Petersburg, formerly Maternity Hospital No. 2",
+    "fetched": "2026-12-22",
+    "processing": "fitted to 128x128 RGBA with a 6 px margin"
   }
 }

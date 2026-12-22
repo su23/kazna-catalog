@@ -53,5 +53,13 @@
     "note": "classic framed logo; the site was down for a check against a 2025 refresh",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "siberian-wellness": {
+    "source": "https://ru.siberianhealth.com/shopen/public/build/online_store/img/logo/logo_new.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "note": "the flower from the logo",
+    "fetched": "2026-12-22",
+    "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

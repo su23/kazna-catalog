@@ -1,6 +1,6 @@
 {
   "id": "ru-fashion",
-  "version": 4,
+  "version": 5,
   "type": "payees",
   "name": {
     "en": "Russian Clothing & Sport",
@@ -162,6 +162,14 @@
       "mcc": [5948, 5631],
       "website": "https://www.werfstore.ru",
       "aliases": ["Werf", "Werfstore", "Verf"]
+    },
+    {
+      "key": "stockmann",
+      "name": { "en": "Stockmann", "ru": "Стокманн" },
+      "logo": "https://catalog.kazna.app/packs/ru-fashion/logos/stockmann.png",
+      "mcc": [5311, 5651],
+      "website": "https://stockmann.ru",
+      "aliases": ["Стокман", "Stokmann", "Универмаг Стокманн", "stockmann.ru"]
     }
   ]
 }

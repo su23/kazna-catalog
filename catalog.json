@@ -400,17 +400,17 @@
     {
       "id": "ru-cafes",
       "type": "payees",
-      "version": 6,
+      "version": 7,
       "name": {
         "en": "Russian Cafés & Fast Food",
         "ru": "Кафе и фастфуд"
       },
       "description": {
-        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 45 more",
-        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 45"
+        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 46 more",
+        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 46"
       },
       "tags": ["russia", "food", "cafes"],
-      "entity_count": 49,
+      "entity_count": 50,
       "pack_url": "https://catalog.kazna.app/packs/ru-cafes/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-cafes/logos/vkusno-i-tochka.png",
@@ -598,17 +598,17 @@
     {
       "id": "ru-fashion",
       "type": "payees",
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "Russian Clothing & Sport",
         "ru": "Одежда и спорт"
       },
       "description": {
-        "en": "Clothing, shoes and sport chains in Russia — Sportmaster, Gloria Jeans, O'STIN, Befree and 17 more",
-        "ru": "Сети одежды, обуви и спорта — Спортмастер, Глория Джинс, Остин, Befree и ещё 17"
+        "en": "Clothing, shoes and sport chains in Russia — Sportmaster, Gloria Jeans, O'STIN, Befree and 18 more",
+        "ru": "Сети одежды, обуви и спорта — Спортмастер, Глория Джинс, Остин, Befree и ещё 18"
       },
       "tags": ["russia", "fashion", "retail"],
-      "entity_count": 21,
+      "entity_count": 22,
       "pack_url": "https://catalog.kazna.app/packs/ru-fashion/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-fashion/logos/sportmaster.png",
@@ -642,17 +642,17 @@
     {
       "id": "ru-beauty",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Russian Beauty Stores",
         "ru": "Косметика и парфюмерия"
       },
       "description": {
-        "en": "Beauty and cosmetics chains in Russia — Golden Apple, L'Etoile, Rive Gauche, Podruzhka and 3 more",
-        "ru": "Сети косметики и парфюмерии — Золотое Яблоко, Лэтуаль, Рив Гош, Подружка и ещё 3"
+        "en": "Beauty and cosmetics chains in Russia — Golden Apple, L'Etoile, Rive Gauche, Podruzhka and 4 more",
+        "ru": "Сети косметики и парфюмерии — Золотое Яблоко, Лэтуаль, Рив Гош, Подружка и ещё 4"
       },
       "tags": ["russia", "beauty", "retail"],
-      "entity_count": 7,
+      "entity_count": 8,
       "pack_url": "https://catalog.kazna.app/packs/ru-beauty/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-beauty/logos/zolotoe-yabloko.png",
@@ -686,17 +686,17 @@
     {
       "id": "ru-health",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Russian Labs & Clinics",
         "ru": "Анализы и клиники"
       },
       "description": {
-        "en": "Labs and clinics in Russia — Invitro, Gemotest, Helix, Medsi and 7 more",
-        "ru": "Лаборатории и клиники России — Инвитро, Гемотест, Хеликс, Медси и ещё 7"
+        "en": "Labs and clinics in Russia — Invitro, Gemotest, Helix, Medsi and 8 more",
+        "ru": "Лаборатории и клиники России — Инвитро, Гемотест, Хеликс, Медси и ещё 8"
       },
       "tags": ["russia", "health", "medical"],
-      "entity_count": 11,
+      "entity_count": 12,
       "pack_url": "https://catalog.kazna.app/packs/ru-health/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-health/logos/invitro.png",
@@ -929,17 +929,17 @@
     {
       "id": "subscriptions",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Streaming & Subscriptions",
         "ru": "Стриминг и подписки"
       },
       "description": {
-        "en": "Streaming, subscriptions, online courses and audiobooks — YouTube Premium, Prime Video, Disney+, HBO Max and 14 more",
-        "ru": "Стриминг, подписки, онлайн-курсы и аудиокниги — YouTube Premium, Prime Video, Disney+, HBO Max и ещё 14"
+        "en": "Streaming, subscriptions, online courses and audiobooks — YouTube Premium, Prime Video, Disney+, HBO Max and 15 more",
+        "ru": "Стриминг, подписки, онлайн-курсы и аудиокниги — YouTube Premium, Prime Video, Disney+, HBO Max и ещё 15"
       },
       "tags": ["global", "streaming", "subscriptions"],
-      "entity_count": 18,
+      "entity_count": 19,
       "pack_url": "https://catalog.kazna.app/packs/subscriptions/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/subscriptions/logos/youtube-premium.png",
@@ -1828,17 +1828,17 @@
     {
       "id": "gb-retail",
       "type": "payees",
-      "version": 10,
+      "version": 11,
       "name": {
         "en": "UK: Shops & Services",
         "ru": "Великобритания: магазины и сервисы"
       },
       "description": {
-        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 50 more",
-        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 50"
+        "en": "Shops, pharmacies, food, transport, telecoms, insurance, post, cards and flowers in the UK — Tesco, Sainsbury's, Asda, Morrisons and 51 more",
+        "ru": "Магазины, аптеки, еда, транспорт, связь, страхование, почта, открытки и цветы Великобритании — Tesco, Sainsbury's, Asda, Morrisons и ещё 51"
       },
       "tags": ["uk", "retail", "telecom"],
-      "entity_count": 54,
+      "entity_count": 55,
       "pack_url": "https://catalog.kazna.app/packs/gb-retail/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/gb-retail/logos/tesco.png",

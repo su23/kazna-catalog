@@ -1,6 +1,6 @@
 {
   "id": "gb-retail",
-  "version": 10,
+  "version": 11,
   "type": "payees",
   "name": {
     "en": "UK: Shops & Services",
@@ -486,6 +486,14 @@
       "mcc": [4112],
       "website": "https://www.eurostar.com",
       "aliases": ["Евростар", "Eurostar International"]
+    },
+    {
+      "key": "three",
+      "name": { "en": "Three", "ru": "Three" },
+      "logo": "https://catalog.kazna.app/packs/gb-retail/logos/three.png",
+      "mcc": [4814],
+      "website": "https://www.three.co.uk",
+      "aliases": ["Three UK", "Three Mobile", "Three Ireland", "3 Mobile", "Hutchison 3G", "Drei", "three.co.uk"]
     }
   ]
 }

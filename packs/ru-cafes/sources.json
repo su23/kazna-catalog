@@ -369,5 +369,12 @@
     "note": "the St Petersburg chain, closed in September 2022; chains of the same name in other cities are different companies",
     "fetched": "2026-12-22",
     "processing": "fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "schastye": {
+    "source": "https://schastye.com/static/main_new/img/logo.svg",
+    "kind": "brand site SVG",
+    "licence": "Trademark",
+    "fetched": "2026-12-22",
+    "processing": "rendered, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

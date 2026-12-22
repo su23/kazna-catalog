@@ -1,6 +1,6 @@
 {
   "id": "ru-beauty",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Russian Beauty Stores",
@@ -55,6 +55,14 @@
       "logo": "https://catalog.kazna.app/packs/ru-beauty/logos/yves-rocher.png",
       "mcc": [5977],
       "website": "https://www.yves-rocher.ru"
+    },
+    {
+      "key": "siberian-wellness",
+      "name": { "en": "Siberian Wellness", "ru": "Siberian Wellness" },
+      "logo": "https://catalog.kazna.app/packs/ru-beauty/logos/siberian-wellness.png",
+      "mcc": [5977, 5499],
+      "website": "https://ru.siberianhealth.com",
+      "aliases": ["Сибирское здоровье", "Siberian Health", "Сибериан Велнес", "siberianhealth"]
     }
   ]
 }

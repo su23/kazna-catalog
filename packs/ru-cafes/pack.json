@@ -1,6 +1,6 @@
 {
   "id": "ru-cafes",
-  "version": 6,
+  "version": 7,
   "type": "payees",
   "name": {
     "en": "Russian Cafés & Fast Food",
@@ -386,6 +386,14 @@
       "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/dve-palochki.png",
       "mcc": [5812, 5814],
       "aliases": ["2 палочки", "2 Palochki"]
+    },
+    {
+      "key": "schastye",
+      "name": { "en": "Schastye", "ru": "Счастье" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/schastye.png",
+      "mcc": [5812, 5814],
+      "website": "https://schastye.com",
+      "aliases": ["Кафе Счастье", "Ресторан Счастье", "Schaste", "Schastie", "schastye.com"]
     }
   ]
 }
