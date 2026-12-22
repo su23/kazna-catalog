@@ -801,6 +801,7 @@
 {"a":["Tiffany","Tiffany and Co","Tiffany & Co","Тиффани"],"c":["US","GB","FR","DE","IT","JP","CN","AE","ES"],"g":"jewelry","h":"53c08bd691844e58","k":"tiffany","m":[5944],"n":{"en":"Tiffany & Co.","ru":"Tiffany & Co."},"p":"global-brands","w":"www.tiffany.com"},
 {"a":["Картье","Cartier Boutique"],"c":["FR","US","GB","DE","IT","ES","CH","JP","CN","AE"],"g":"jewelry","h":"92fb984d0397e5db","k":"cartier","m":[5944],"n":{"en":"Cartier","ru":"Cartier"},"p":"global-brands","w":"www.cartier.com"},
 {"a":["Свотч","Swatch Store","swatch.com"],"c":["CH","US","GB","DE","FR","ES","IT","AE","TR","CN"],"g":"jewelry","h":"87e557d9c74a161c","k":"swatch","m":[5944],"n":{"en":"Swatch","ru":"Swatch"},"p":"global-brands","pick":1,"w":"www.swatch.com"},
+{"a":["Лонжин","Лонжинес","Longiness","longines.com"],"c":["CH","US","GB","DE","FR","ES","IT","AE","TR","CN","JP"],"g":"jewelry","h":"0ffc04ccb05c03df","k":"longines","m":[5944],"n":{"en":"Longines","ru":"Longines"},"p":"global-brands","w":"www.longines.com"},
 {"a":["Томас Сабо","thomassabo.com"],"c":["DE","AT","GB","FR","ES","US","AE"],"g":"jewelry","h":"c92d8dc839f13b80","k":"thomas-sabo","m":[5944],"n":{"en":"Thomas Sabo","ru":"Thomas Sabo"},"p":"global-brands","w":"www.thomassabo.com"},
 {"a":["Atasay Kuyumculuk","Atasay Mücevher","atasay.com"],"c":["TR","AE","IQ"],"g":"jewelry","h":"bbaa55229a53c8cd","k":"atasay","m":[5944],"n":{"en":"Atasay","ru":"Atasay"},"p":"tr-retail","w":"www.atasay.com"},
 {"a":["Aristocrazy Joyas","aristocrazy.com"],"c":["ES"],"g":"jewelry","h":"012b16eae06bc78d","k":"aristocrazy","m":[5944],"n":{"en":"Aristocrazy","ru":"Aristocrazy"},"p":"es-retail","w":"www.aristocrazy.com"},
@@ -1344,6 +1345,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"549e34f54ce8b167",
+"rev":"ffcd193af16efb5b",
 "updated":"2026-12-22"
 }

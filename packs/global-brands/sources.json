@@ -146,6 +146,13 @@
     "fetched": "2026-12-06",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
   },
+  "longines": {
+    "source": "https://commons.wikimedia.org/wiki/File:LONGINES_LOGO.jpg",
+    "kind": "Wikimedia Commons",
+    "licence": "CC BY-SA 4.0; trademark",
+    "fetched": "2026-12-22",
+    "processing": "white background removed, cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
   "thomas-sabo": {
     "source": "https://www.thomassabo.com/on/demandware.static/Sites-TS_INT-Site/-/default/dwdfddb773/images/touch-icons/icon-192x192.png",
     "kind": "brand site logo",

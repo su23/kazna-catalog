@@ -137,7 +137,7 @@
     {
       "id": "global-brands",
       "type": "payees",
-      "version": 6,
+      "version": 7,
       "name": {
         "en": "Global Brands",
         "ru": "Мировые бренды"
@@ -147,7 +147,7 @@
         "ru": "Мировые потребительские бренды — Амазон, Эппл, Гугл, Нетфликс, Макдоналдс, ИКЕА и другие"
       },
       "tags": ["global", "retail", "tech", "food"],
-      "entity_count": 66,
+      "entity_count": 67,
       "pack_url": "https://catalog.kazna.app/packs/global-brands/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/global-brands/logos/amazon.png",

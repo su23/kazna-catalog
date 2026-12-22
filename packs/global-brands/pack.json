@@ -1,6 +1,6 @@
 {
   "id": "global-brands",
-  "version": 6,
+  "version": 7,
   "type": "payees",
   "name": {
     "en": "Global Brands",
@@ -360,6 +360,16 @@
       "website": "https://www.swatch.com",
       "aliases": ["Свотч", "Swatch Store", "swatch.com"],
       "countries": ["CH", "US", "GB", "DE", "FR", "ES", "IT", "AE", "TR", "CN"],
+      "category": "jewelry"
+    },
+    {
+      "key": "longines",
+      "name": { "en": "Longines", "ru": "Longines" },
+      "logo": "https://catalog.kazna.app/packs/global-brands/logos/longines.png",
+      "mcc": [5944],
+      "website": "https://www.longines.com",
+      "aliases": ["Лонжин", "Лонжинес", "Longiness", "longines.com"],
+      "countries": ["CH", "US", "GB", "DE", "FR", "ES", "IT", "AE", "TR", "CN", "JP"],
       "category": "jewelry"
     },
     {
