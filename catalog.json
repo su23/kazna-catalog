@@ -907,17 +907,17 @@
     {
       "id": "work-tools",
       "type": "payees",
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Work Tools",
         "ru": "Рабочие сервисы"
       },
       "description": {
-        "en": "Software people pay for at work — GitHub, JetBrains, Figma, Notion and 11 more",
-        "ru": "Сервисы для работы по подписке — GitHub, JetBrains, Figma, Notion и ещё 11"
+        "en": "Software people pay for at work — GitHub, JetBrains, Figma, Notion and 12 more",
+        "ru": "Сервисы для работы по подписке — GitHub, JetBrains, Figma, Notion и ещё 12"
       },
       "tags": ["global", "tech", "work"],
-      "entity_count": 15,
+      "entity_count": 16,
       "pack_url": "https://catalog.kazna.app/packs/work-tools/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/work-tools/logos/github.png",

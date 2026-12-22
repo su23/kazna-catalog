@@ -1,6 +1,6 @@
 {
   "id": "work-tools",
-  "version": 1,
+  "version": 2,
   "type": "payees",
   "name": {
     "en": "Work Tools",
@@ -111,6 +111,14 @@
       "logo": "https://catalog.kazna.app/packs/work-tools/logos/postman.png",
       "mcc": [5734, 7372],
       "website": "https://www.postman.com"
+    },
+    {
+      "key": "kappa-engineering",
+      "name": { "en": "KAPPA Engineering", "ru": "KAPPA Engineering" },
+      "logo": "https://catalog.kazna.app/packs/work-tools/logos/kappa-engineering.png",
+      "mcc": [5734, 7372],
+      "website": "https://www.kappaeng.com",
+      "aliases": ["Kappa Eng", "kappaeng", "Каппа Инжиниринг"]
     }
   ]
 }

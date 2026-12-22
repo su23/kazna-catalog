@@ -1177,6 +1177,7 @@
 {"g":"work-tools","h":"d64a5f46408cc2df","k":"microsoft-365","m":[5734,7372],"n":{"en":"Microsoft 365","ru":"Microsoft 365"},"p":"work-tools","w":"www.microsoft.com/microsoft-365"},
 {"g":"work-tools","h":"26e136154e4cfa12","k":"linear","m":[5734,7372],"n":{"en":"Linear","ru":"Linear"},"p":"work-tools","w":"linear.app"},
 {"g":"work-tools","h":"dbe1a64cc4d80556","k":"postman","m":[5734,7372],"n":{"en":"Postman","ru":"Postman"},"p":"work-tools","w":"www.postman.com"},
+{"a":["Kappa Eng","kappaeng","Каппа Инжиниринг"],"g":"work-tools","h":"461f80599c56b18a","k":"kappa-engineering","m":[5734,7372],"n":{"en":"KAPPA Engineering","ru":"KAPPA Engineering"},"p":"work-tools","w":"www.kappaeng.com"},
 {"a":["Яндекс Клауд"],"c":["RU"],"g":"hosting","h":"f4f9f227fe013eee","k":"yandex-cloud","m":[7372],"n":{"en":"Yandex Cloud","ru":"Yandex Cloud"},"o":["Яндекс Облако"],"p":"ru-online-services","ps":["ru-online-services","ru-hosting"],"w":"yandex.cloud"},
 {"a":["Селектел"],"c":["RU"],"g":"hosting","h":"fdb89097bd899088","k":"selectel","m":[4816,7372],"n":{"en":"Selectel","ru":"Selectel"},"p":"ru-hosting","w":"selectel.ru"},
 {"a":["Таймвеб"],"c":["RU"],"g":"hosting","h":"1c88eea2ac523ec6","k":"timeweb-cloud","m":[4816,7372],"n":{"en":"Timeweb Cloud","ru":"Timeweb Cloud"},"p":"ru-hosting","w":"timeweb.cloud"},
@@ -1336,6 +1337,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"4931d6fe95972413",
+"rev":"417c4de6c05312a4",
 "updated":"2026-12-22"
 }
