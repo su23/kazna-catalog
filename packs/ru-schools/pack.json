@@ -1,0 +1,19 @@
+{
+  "id": "ru-schools",
+  "version": 1,
+  "type": "payees",
+  "name": {
+    "en": "Education",
+    "ru": "Образование"
+  },
+  "payees": [
+    {
+      "key": "spbu",
+      "name": { "en": "St Petersburg University", "ru": "СПбГУ" },
+      "logo": "https://catalog.kazna.app/packs/ru-schools/logos/spbu.png",
+      "mcc": [8220],
+      "website": "https://spbu.ru",
+      "aliases": ["Санкт-Петербургский государственный университет", "Санкт-Петербургский университет", "Saint Petersburg State University", "SPbU", "SPbSU"]
+    }
+  ]
+}

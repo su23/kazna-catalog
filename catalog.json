@@ -1213,6 +1213,25 @@
       ]
     },
     {
+      "id": "ru-schools",
+      "type": "payees",
+      "version": 1,
+      "name": {
+        "en": "Education",
+        "ru": "Образование"
+      },
+      "description": {
+        "en": "Universities in Russia — St Petersburg University",
+        "ru": "Университеты России — СПбГУ"
+      },
+      "tags": ["russia", "education", "universities"],
+      "entity_count": 1,
+      "pack_url": "https://catalog.kazna.app/packs/ru-schools/pack.json",
+      "preview_logos": [
+        "https://catalog.kazna.app/packs/ru-schools/logos/spbu.png"
+      ]
+    },
+    {
       "id": "ru-education",
       "type": "payees",
       "version": 2,
