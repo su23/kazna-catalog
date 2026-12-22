@@ -1,6 +1,6 @@
 {
   "id": "ru-cafes",
-  "version": 5,
+  "version": 6,
   "type": "payees",
   "name": {
     "en": "Russian Cafés & Fast Food",
@@ -379,6 +379,13 @@
       "mcc": [5814, 5812],
       "website": "https://chainikoff.ru",
       "aliases": ["Кофейня Чайникофф", "Чайникоff", "Chainikoff Cafe", "Чайников кофейня"]
+    },
+    {
+      "key": "dve-palochki",
+      "name": { "en": "Dve Palochki", "ru": "Две палочки" },
+      "logo": "https://catalog.kazna.app/packs/ru-cafes/logos/dve-palochki.png",
+      "mcc": [5812, 5814],
+      "aliases": ["2 палочки", "2 Palochki"]
     }
   ]
 }

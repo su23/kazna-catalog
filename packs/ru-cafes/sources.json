@@ -361,5 +361,13 @@
     "note": "the site's favicon, 1200x1200; the white corners removed",
     "fetched": "2026-12-21",
     "processing": "cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "dve-palochki": {
+    "source": "https://web.archive.org/web/20220816014258/https://dvepalochki.ru/favicon/android-chrome-192x192.png",
+    "kind": "brand site icon PNG (Wayback Machine copy)",
+    "licence": "Trademark",
+    "note": "the St Petersburg chain, closed in September 2022; chains of the same name in other cities are different companies",
+    "fetched": "2026-12-22",
+    "processing": "fitted to 128x128 RGBA with a 6 px margin"
   }
 }

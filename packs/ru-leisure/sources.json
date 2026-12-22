@@ -109,5 +109,13 @@
     "licence": "Trademark",
     "fetched": "2026-12-06",
     "processing": "background removed from the corners, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "a2-green-concert": {
+    "source": "https://a2.fm/",
+    "kind": "brand site inline SVG",
+    "licence": "Trademark",
+    "note": "the header logo",
+    "fetched": "2026-12-22",
+    "processing": "rendered, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

@@ -199,6 +199,7 @@
 {"a":["Shashlykoff"],"c":["RU"],"g":"restaurants","h":"7124222fd9a307eb","k":"shashlykoff","m":[5812,5814],"n":{"en":"Shashlikoff","ru":"Шашлыкоff"},"p":"ru-cafes","w":"shashlikoff.com"},
 {"a":["FRANK by Баста","Frank by Basta","Фрэнк бай Баста","Фрэнк by Баста","Френк бай Баста","Frank Meat","frankmeat"],"c":["RU","AM","AE"],"g":"restaurants","h":"843ca1eaf79ebd1c","k":"frank","m":[5812,5814],"n":{"en":"FRANK","ru":"FRANK"},"p":"ru-cafes","pick":1,"w":"frankmeat.ru"},
 {"a":["МамаРома","Mamaroma","Мамарома","Ресторан Мама Рома"],"c":["RU"],"g":"restaurants","h":"a89d75f0c24fd753","k":"mama-roma","m":[5812,5814],"n":{"en":"Mama Roma","ru":"Мама Рома"},"p":"ru-cafes","w":"www.mamaroma.ru"},
+{"a":["2 палочки","2 Palochki"],"c":["RU"],"g":"restaurants","h":"75fe5eb02b7e56b9","k":"dve-palochki","m":[5812,5814],"n":{"en":"Dve Palochki","ru":"Две палочки"},"p":"ru-cafes","pick":1},
 {"a":["Nandos"],"g":"restaurants","h":"2ff5710cbfb7b936","k":"nandos","m":[5812,5814],"n":{"en":"Nando's","ru":"Нандос"},"p":"fast-food","w":"www.nandos.com"},
 {"a":["Фрайдис","Ти Джи Ай Фрайдис","T.G.I. Friday's","TGIF","Fridays"],"g":"restaurants","h":"fc5634f2517f38d0","k":"tgi-fridays","m":[5812,5814],"n":{"en":"TGI Fridays","ru":"TGI Fridays"},"p":"fast-food","w":"tgifridays.com"},
 {"a":["Hard Rock"],"g":"restaurants","h":"9ae2366eb3915281","k":"hard-rock-cafe","m":[5812,5814],"n":{"en":"Hard Rock Cafe","ru":"Хард Рок Кафе"},"p":"fast-food","w":"cafe.hardrock.com"},
@@ -845,6 +846,7 @@
 {"c":["RU"],"g":"home","h":"92fc55aff68a475e","k":"petrovich","m":[5211],"n":{"en":"Petrovich","ru":"Петрович"},"p":"ru-home-improvement","w":"petrovich.ru"},
 {"c":["RU"],"g":"home","h":"0953096da24322b7","k":"vseinstrumenty","m":[5251,5999],"n":{"en":"VseInstrumenty","ru":"ВсеИнструменты"},"p":"ru-home-improvement","w":"vseinstrumenty.ru"},
 {"c":["RU"],"g":"home","h":"d16464142ac2bf23","k":"hoff","m":[5712,5719],"n":{"en":"Hoff","ru":"Хофф"},"p":"ru-home-improvement","ps":["ru-home-improvement","ru-furniture"],"w":"hoff.ru"},
+{"a":["афоня.рф","Afonya SPb","Афоня сантехника"],"c":["RU"],"g":"home","h":"09aef93c842f0014","k":"afonya","m":[5211,5251],"n":{"en":"Afonya","ru":"Афоня"},"p":"ru-home-improvement","pick":1,"w":"www.afonya-spb.ru"},
 {"c":["RU"],"g":"home","h":"6cc38c30bfcb57ba","k":"askona","m":[5712,5719],"n":{"en":"Askona","ru":"Аскона"},"p":"ru-furniture","w":"www.askona.ru"},
 {"c":["RU"],"g":"home","h":"27aaf624abd58d50","k":"ormatek","m":[5712],"n":{"en":"Ormatek","ru":"Орматек"},"p":"ru-furniture","w":"ormatek.com"},
 {"a":["Диван.ру"],"c":["RU"],"g":"home","h":"2b2b412393ba771d","k":"divan-ru","m":[5712],"n":{"en":"Divan.ru","ru":"Divan.ru"},"p":"ru-furniture","w":"www.divan.ru"},
@@ -962,6 +964,7 @@
 {"a":["Остров мечты парк"],"c":["RU"],"g":"leisure","h":"6e5b66cdbd077ee2","k":"ostrov-mechty","m":[7996,7922],"n":{"en":"Dream Island","ru":"Остров Мечты"},"p":"ru-leisure","w":"dreamisland.ru"},
 {"a":["Bolshoi","ГАБТ"],"c":["RU"],"g":"leisure","h":"980bf641ad6aa149","k":"bolshoi-theatre","m":[7922],"n":{"en":"Bolshoi Theatre","ru":"Большой театр"},"p":"ru-leisure","w":"bolshoi.ru"},
 {"a":["Mariinsky","Мариинка"],"c":["RU"],"g":"leisure","h":"13d15b4c3739700c","k":"mariinsky-theatre","m":[7922],"n":{"en":"Mariinsky Theatre","ru":"Мариинский театр"},"p":"ru-leisure","w":"www.mariinsky.ru"},
+{"a":["Клуб A2","Клуб А2","А2 Green Concert","A2 Грин Концерт","a2.fm"],"c":["RU"],"g":"leisure","h":"72f4ee7378879d57","k":"a2-green-concert","m":[7922,7929],"n":{"en":"A2 Green Concert","ru":"A2 Green Concert"},"p":"ru-leisure","w":"a2.fm"},
 {"g":"games","h":"e94f065f51614da3","k":"steam","m":[5734,7994],"n":{"en":"Steam","ru":"Steam"},"p":"global-brands","r":["Стим"],"t":["Стим"],"w":"store.steampowered.com"},
 {"a":["Плейстейшн"],"g":"games","h":"e78a4b755dbc888e","k":"playstation","m":[5816,5818],"n":{"en":"PlayStation","ru":"PlayStation"},"p":"gaming","w":"www.playstation.com"},
 {"a":["Иксбокс"],"g":"games","h":"1eb668412f13d8ec","k":"xbox","m":[5816,5818],"n":{"en":"Xbox","ru":"Xbox"},"p":"gaming","w":"www.xbox.com"},
@@ -1337,6 +1340,6 @@
 "logo_path":"index/v2/logos/{h}.png",
 "min_app_build":0,
 "renamed":{"obi":"dom-lenta","sbermarket":"kuper"},
-"rev":"417c4de6c05312a4",
+"rev":"ee10d3c542878359",
 "updated":"2026-12-22"
 }

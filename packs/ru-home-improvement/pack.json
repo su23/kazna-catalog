@@ -1,6 +1,6 @@
 {
   "id": "ru-home-improvement",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Russian Home Improvement",
@@ -66,6 +66,14 @@
       "logo": "https://catalog.kazna.app/packs/ru-home-improvement/logos/hoff.png",
       "mcc": [5712, 5719],
       "website": "https://hoff.ru"
+    },
+    {
+      "key": "afonya",
+      "name": { "en": "Afonya", "ru": "Афоня" },
+      "logo": "https://catalog.kazna.app/packs/ru-home-improvement/logos/afonya.png",
+      "mcc": [5211, 5251],
+      "website": "https://www.afonya-spb.ru",
+      "aliases": ["афоня.рф", "Afonya SPb", "Афоня сантехника"]
     }
   ]
 }

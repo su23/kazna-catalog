@@ -13,5 +13,12 @@
     "note": "white background removed; uncropped",
     "fetched": "2026-10-08",
     "processing": "rendered/cropped to the mark, fitted to 128x128 RGBA with a 6 px margin"
+  },
+  "afonya": {
+    "source": "https://web.archive.org/web/20260816131946/https://www.afonya-spb.ru/favicon.svg",
+    "kind": "brand site SVG (Wayback Machine copy)",
+    "licence": "Trademark",
+    "fetched": "2026-12-22",
+    "processing": "rendered, fitted to 128x128 RGBA with a 6 px margin"
   }
 }

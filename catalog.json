@@ -6,7 +6,7 @@
     {
       "id": "ru-home-improvement",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Russian Home Improvement",
         "ru": "Строительные магазины"
@@ -16,7 +16,7 @@
         "ru": "Строительные магазины и товары для дома — Лемана Про, DOM Лента (бывший ОБИ), Максидом, Петрович и другие"
       },
       "tags": ["russia", "home-improvement", "retail"],
-      "entity_count": 6,
+      "entity_count": 7,
       "pack_url": "https://catalog.kazna.app/packs/ru-home-improvement/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-home-improvement/logos/lemana-pro.png",
@@ -400,17 +400,17 @@
     {
       "id": "ru-cafes",
       "type": "payees",
-      "version": 5,
+      "version": 6,
       "name": {
         "en": "Russian Cafés & Fast Food",
         "ru": "Кафе и фастфуд"
       },
       "description": {
-        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 44 more",
-        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 44"
+        "en": "Restaurants, fast food and coffee chains in Russia — Vkusno & tochka, Rostic's, Dodo Pizza, Teremok and 45 more",
+        "ru": "Рестораны, фастфуд и кофейни России — Вкусно — и точка, Ростикс, Додо Пицца, Теремок и ещё 45"
       },
       "tags": ["russia", "food", "cafes"],
-      "entity_count": 48,
+      "entity_count": 49,
       "pack_url": "https://catalog.kazna.app/packs/ru-cafes/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-cafes/logos/vkusno-i-tochka.png",
@@ -818,17 +818,17 @@
     {
       "id": "ru-leisure",
       "type": "payees",
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Russian Cinemas & Tickets",
         "ru": "Кино и билеты"
       },
       "description": {
-        "en": "Cinemas and event tickets in Russia — Yandex Afisha, KARO, Cinema Park, Kinomax and 11 more",
-        "ru": "Кинотеатры и билеты на события — Яндекс Афиша, КАРО, Синема Парк, Киномакс и ещё 11"
+        "en": "Cinemas and event tickets in Russia — Yandex Afisha, KARO, Cinema Park, Kinomax and 12 more",
+        "ru": "Кинотеатры и билеты на события — Яндекс Афиша, КАРО, Синема Парк, Киномакс и ещё 12"
       },
       "tags": ["russia", "leisure", "tickets"],
-      "entity_count": 15,
+      "entity_count": 16,
       "pack_url": "https://catalog.kazna.app/packs/ru-leisure/pack.json",
       "preview_logos": [
         "https://catalog.kazna.app/packs/ru-leisure/logos/yandex-afisha.png",

@@ -1,6 +1,6 @@
 {
   "id": "ru-leisure",
-  "version": 2,
+  "version": 3,
   "type": "payees",
   "name": {
     "en": "Russian Cinemas & Tickets",
@@ -118,6 +118,14 @@
       "mcc": [7922],
       "website": "https://www.mariinsky.ru",
       "aliases": ["Mariinsky", "Мариинка"]
+    },
+    {
+      "key": "a2-green-concert",
+      "name": { "en": "A2 Green Concert", "ru": "A2 Green Concert" },
+      "logo": "https://catalog.kazna.app/packs/ru-leisure/logos/a2-green-concert.png",
+      "mcc": [7922, 7929],
+      "website": "https://a2.fm",
+      "aliases": ["Клуб A2", "Клуб А2", "А2 Green Concert", "A2 Грин Концерт", "a2.fm"]
     }
   ]
 }
