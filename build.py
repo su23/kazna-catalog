@@ -17,7 +17,7 @@ for a key no pack has, shared payee copies that differ, a missing logo, a budget
 a key published in the committed index that vanished without a meta/renamed.json entry, a
 name published there that is gone from its entry (a brand keeps it in n, a, o or r, a bank in
 n or a), a translit brand whose names aren't one Latin name in every language, a logo copy
-committed at the base that is gone, a MIN_APP_BUILD that isn't on the app's scale, or a tax file
+committed at the base that is gone, a logo in meta/withdrawn.json that is still published, a MIN_APP_BUILD that isn't on the app's scale, or a tax file
 in tax/ that the app would turn down (see check_tax). They warn
 when a name override changes an en name, and when a brand that had countries at the base is
 international now.
@@ -45,6 +45,9 @@ META_DIR = ROOT / "meta"
 INDEX_DIR = ROOT / "index" / "v2"
 LOGO_DIR = INDEX_DIR / "logos"
 INDEX_REL = "index/v2"
+# Logos taken down at their owner's request (withdraw.py), and the pictures shown in their place.
+WITHDRAWN_FILE = META_DIR / "withdrawn.json"
+NEUTRAL_DIR = ROOT / "neutral"
 
 FORMAT = 2
 # The oldest app that may read the index, counted on the version both platforms share:
@@ -514,6 +517,57 @@ def load_renamed():
     return data
 
 
+def load_withdrawn():
+    """meta/withdrawn.json: key, or banks:key or payees:key -> {"since", "logos": the hashes of every logo it had}."""
+    data = load_json(WITHDRAWN_FILE)
+    if data is None:
+        return {}
+    ok = isinstance(data, dict)
+    for key, entry in data.items() if ok else ():
+        where = f"{rel(WITHDRAWN_FILE)}: {key}"
+        if not check_fields(where, entry, ("since", "logos"), ("since", "logos")):
+            ok = False
+        elif not isinstance(entry["logos"], list) or not all(
+                isinstance(h, str) and re.fullmatch(r"[0-9a-f]{%d}" % HASH_DIGITS, h) for h in entry["logos"]):
+            error(f"{where}: logos must be a list of logo hashes")
+            ok = False
+    if not ok:
+        error(f"{rel(WITHDRAWN_FILE)}: expected an object of key -> since and logos; use withdraw.py")
+        return {}
+    return data
+
+
+def is_withdrawn(withdrawn, kind, key):
+    return key in withdrawn or f"{kind}:{key}" in withdrawn
+
+
+def check_withdrawn(withdrawn, entries):
+    """No withdrawn logo is published: not by an entry, not as a file a pack or the index has.
+
+    `entries` is [(kind, entry)], the kind being the pack's type: banks or payees.
+    """
+    if not withdrawn:
+        return
+    neutral = {keyed_hash(LOGO_HASH_KEY, path.read_bytes()) for path in NEUTRAL_DIR.glob("*.png")}
+    known = {name for kind, entry in entries for name in (entry["k"], f"{kind}:{entry['k']}")}
+    for key in sorted(set(withdrawn) - known):
+        error(f"{rel(WITHDRAWN_FILE)}: {key!r} is in no pack")
+    for kind, entry in entries:
+        if is_withdrawn(withdrawn, kind, entry["k"]) and entry.get("h") not in neutral:
+            error(f"{entry['k']}: its logo is withdrawn, but it has one that isn't from neutral/. "
+                  "To put a logo back, use withdraw.py --restore")
+    # Every file in the packs, not only those an entry names: Pages publishes them all.
+    files = {}
+    for path in sorted(PACKS_DIR.glob("*/logos/*.png")):
+        files.setdefault(keyed_hash(LOGO_HASH_KEY, path.read_bytes()), []).append(rel(path))
+    for key, entry in sorted(withdrawn.items()):
+        for h in entry["logos"]:
+            for path in files.get(h, ()):
+                error(f"{path}: this is the withdrawn logo of {key!r}")
+            if (LOGO_DIR / f"{h}.png").exists():
+                error(f"{INDEX_REL}/logos/{h}.png: this is the withdrawn logo of {key!r}; delete it")
+
+
 # ---------------------------------------------------------------------------------------------
 # Logos
 
@@ -904,8 +958,8 @@ def check_published(base, documents, international_why):
     return notes
 
 
-def check_published_logos(base):
-    """A logo copy committed at `base` is still here, referenced or not.
+def check_published_logos(base, withdrawn):
+    """A logo copy committed at `base` is still here, referenced or not, unless it was withdrawn.
 
     An older index, or the snapshot bundled in an app already shipped, may still point at it, and
     a copy deleted from the repository is a 404 there and a letter plate in place of the logo. A
@@ -919,12 +973,13 @@ def check_published_logos(base):
     if listed.returncode != 0:
         return
     names = [name for name in listed.stdout.decode("utf-8", "surrogateescape").split("\0") if name]
-    gone = [name for name in names if not (ROOT / name).exists()]
+    taken_down = {h for entry in withdrawn.values() for h in entry["logos"]}
+    gone = [name for name in names if not (ROOT / name).exists() and PurePosixPath(name).stem not in taken_down]
     if gone:
         shown = ", ".join(PurePosixPath(name).name for name in gone[:4]) + (", ..." if len(gone) > 4 else "")
         counted = (f"1 logo copy published at {base} is" if len(gone) == 1
                    else f"{len(gone)} logo copies published at {base} are")
-        error(f"{INDEX_REL}/logos: {counted} gone ({shown}); copies are never deleted. "
+        error(f"{INDEX_REL}/logos: {counted} gone ({shown}); copies are never deleted, except by withdraw.py. "
               f"Bring them back with git checkout {base} -- {INDEX_REL}/logos")
 
 
@@ -1365,6 +1420,7 @@ def resolve():
     meta_complete = load_pack_meta(packs, categories)
     regions = load_regions()
     renamed = load_renamed()
+    withdrawn = load_withdrawn()
     if errors or not meta_complete or regions is None:
         return None, "Packs or meta/ have errors, so the index was not built."
 
@@ -1390,6 +1446,11 @@ def resolve():
     international_why = {}
     brands = build_brands(payee_packs, overrides, categories, logos, international_why)
     renamed_banks, renamed_brands = split_renamed(renamed, set(banks_by_key), brand_keys)
+    entries = [("banks", entry) for entry in banks] + [("payees", entry) for entry in brands]
+    check_withdrawn(withdrawn, entries)
+    for kind, entry in entries:
+        if is_withdrawn(withdrawn, kind, entry["k"]):
+            entry.pop("f", None)  # the neutral picture is no full-bleed tile
 
     used = {brand["g"] for brand in brands}
     for cid in sorted(set(categories) - used):
@@ -1398,7 +1459,7 @@ def resolve():
     return Resolved(
         categories=categories, regions=regions, bank_packs=bank_packs, payee_packs=payee_packs,
         logos=logos, banks=banks, brands=brands, renamed_banks=renamed_banks, renamed_brands=renamed_brands,
-        international_why=international_why,
+        international_why=international_why, withdrawn=withdrawn,
     ), None
 
 
@@ -1438,7 +1499,7 @@ def main():
 
     documents = {"banks.json": (banks_doc, "banks"), "brands.json": (brands_doc, "brands")}
     notes = check_published(args.base, documents, resolved.international_why)
-    check_published_logos(args.base)
+    check_published_logos(args.base, resolved.withdrawn)
     check_min_app_build()
 
     texts = {name: render(document).encode("utf-8") for name, (document, _) in documents.items()}
@@ -1470,7 +1531,7 @@ def main():
             if path.name not in tax_texts:
                 error(f"{rel(path)}: tax/ has no {path.name}; a published tax file is never taken away")
 
-    # Logo copies are immutable: never rewritten, never deleted, only added.
+    # Logo copies are immutable: never rewritten, only added; only withdraw.py deletes any.
     missing_logos = []
     for h, data in sorted(logos.files.items()):
         path = LOGO_DIR / f"{h}.png"
