@@ -3,7 +3,8 @@
 and the public holidays from holidays/.
 
     python3 build.py                  write index/v2/banks.json, index/v2/brands.json, the
-                                      hashed logo copies in index/v2/logos/ and each
+                                      index/v2/marks.json, the hashed logo copies in
+                                      index/v2/logos/ and each
                                       index/v2/interest-tax-<country>.json and
                                       index/v2/holidays.json, then print sizes
     python3 build.py --check          write nothing; exit 1 if the index is stale or anything
@@ -46,6 +47,8 @@ INDEX_DIR = ROOT / "index" / "v2"
 LOGO_DIR = INDEX_DIR / "logos"
 INDEX_REL = "index/v2"
 # Logos taken down at their owner's request (withdraw.py), and the pictures shown in their place.
+MARKS_DIR = ROOT / "marks"
+MARKS_FILE = "marks.json"
 WITHDRAWN_FILE = META_DIR / "withdrawn.json"
 NEUTRAL_DIR = ROOT / "neutral"
 
@@ -72,6 +75,7 @@ CATEGORY_LANGUAGES = ("en", "ru", "de", "es", "fr")
 BUDGETS = {
     "banks.json": (120 * 1024, 30 * 1024),
     "brands.json": (450 * 1024, 100 * 1024),
+    MARKS_FILE: (8 * 1024, 2 * 1024),
 }
 WARN_AT = 0.8
 GZIP_LEVEL = 6
@@ -82,7 +86,7 @@ PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 
 # The files whose last commit dates the index (`updated`). sources.json and catalog.json don't
 # change what the index says, so they don't move the date.
-INPUT_PATHSPECS = ("packs/*/pack.json", "packs/*/logos/*", "meta")
+INPUT_PATHSPECS = ("packs/*/pack.json", "packs/*/logos/*", "marks/marks.json", "marks/logos/*", "meta")
 
 KEY_PATTERN = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 SLUG_PATTERN = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
@@ -518,14 +522,18 @@ def load_renamed():
 
 
 def load_withdrawn():
-    """meta/withdrawn.json: key, or banks:key or payees:key -> {"since", "logos": the hashes of every logo it had}."""
+    """meta/withdrawn.json: key, or banks:key, payees:key or marks:key -> {"since", "logos", "commit"}.
+
+    `logos` are the hashes of every logo it had, `commit` the last one that still has them, which
+    withdraw.py --restore goes back to; an entry written by hand may lack it.
+    """
     data = load_json(WITHDRAWN_FILE)
     if data is None:
         return {}
     ok = isinstance(data, dict)
     for key, entry in data.items() if ok else ():
         where = f"{rel(WITHDRAWN_FILE)}: {key}"
-        if not check_fields(where, entry, ("since", "logos"), ("since", "logos")):
+        if not check_fields(where, entry, ("since", "logos", "commit"), ("since", "logos")):
             ok = False
         elif not isinstance(entry["logos"], list) or not all(
                 isinstance(h, str) and re.fullmatch(r"[0-9a-f]{%d}" % HASH_DIGITS, h) for h in entry["logos"]):
@@ -538,10 +546,21 @@ def load_withdrawn():
 
 
 def is_withdrawn(withdrawn, kind, key):
-    return key in withdrawn or f"{kind}:{key}" in withdrawn
+    # A mark is always named marks:key: paypal alone is the bank and the payee, never a wallet's mark.
+    return (kind != "marks" and key in withdrawn) or f"{kind}:{key}" in withdrawn
 
 
-def check_withdrawn(withdrawn, entries):
+def off_list(withdrawn, kind, keys):
+    """An index file's `off`: the keys whose logos are taken down, ["*"] for every one, None for none.
+
+    The app (2.7.12 and later) deletes the logos it has stored of these and shows letters and names.
+    Earlier builds don't read it: they get the neutral picture each such entry has for a logo.
+    """
+    off = sorted({key for key in keys if is_withdrawn(withdrawn, kind, key)})
+    return None if not off else ["*"] if len(off) == len(set(keys)) else off
+
+
+def check_withdrawn(withdrawn, entries, marks):
     """No withdrawn logo is published: not by an entry, not as a file a pack or the index has.
 
     `entries` is [(kind, entry)], the kind being the pack's type: banks or payees.
@@ -550,15 +569,16 @@ def check_withdrawn(withdrawn, entries):
         return
     neutral = {keyed_hash(LOGO_HASH_KEY, path.read_bytes()) for path in NEUTRAL_DIR.glob("*.png")}
     known = {name for kind, entry in entries for name in (entry["k"], f"{kind}:{entry['k']}")}
+    known |= {f"marks:{mark['key']}" for group in marks.values() for mark in group}
     for key in sorted(set(withdrawn) - known):
-        error(f"{rel(WITHDRAWN_FILE)}: {key!r} is in no pack")
+        error(f"{rel(WITHDRAWN_FILE)}: {key!r} is in no pack, nor in marks/")
     for kind, entry in entries:
         if is_withdrawn(withdrawn, kind, entry["k"]) and entry.get("h") not in neutral:
             error(f"{entry['k']}: its logo is withdrawn, but it has one that isn't from neutral/. "
                   "To put a logo back, use withdraw.py --restore")
     # Every file in the packs, not only those an entry names: Pages publishes them all.
     files = {}
-    for path in sorted(PACKS_DIR.glob("*/logos/*.png")):
+    for path in sorted([*PACKS_DIR.glob("*/logos/*.png"), *(MARKS_DIR / "logos").glob("*.png")]):
         files.setdefault(keyed_hash(LOGO_HASH_KEY, path.read_bytes()), []).append(rel(path))
     for key, entry in sorted(withdrawn.items()):
         for h in entry["logos"]:
@@ -584,8 +604,8 @@ class Logos:
             error(f"{where}: logo {url!r} is not under {BASE_URL}")
             return None
         path = (ROOT / url[len(BASE_URL):]).resolve()
-        if PACKS_DIR.resolve() not in path.parents:
-            error(f"{where}: logo {url} is not a pack file")
+        if PACKS_DIR.resolve() not in path.parents and MARKS_DIR.resolve() not in path.parents:
+            error(f"{where}: logo {url} is not a pack's file, nor one of marks/")
             return None
         try:
             data = path.read_bytes()
@@ -685,6 +705,59 @@ def build_banks(bank_packs, overrides, logos):
                 entry["x"] = 1
             banks.append(entry)
     return banks
+
+
+def load_marks():
+    """marks/marks.json: the marks of payment systems (cards) and wallets the app shows (2.7.12)."""
+    data = load_json(MARKS_DIR / MARKS_FILE)
+    where = rel(MARKS_DIR / MARKS_FILE)
+    if data is None or not check_fields(where, data, ("cards", "wallets"), ("cards", "wallets")):
+        return {"cards": [], "wallets": []}
+    seen = set()
+    for group, marks in data.items():
+        for mark in marks if isinstance(marks, list) else ():
+            if not check_fields(f"{where}: {group}", mark, ("key", "id", "name", "logo_of"), ("key", "id", "name")):
+                return {"cards": [], "wallets": []}
+            if not KEY_PATTERN.match(mark["key"]) or mark["key"] in seen:
+                error(f"{where}: {mark['key']!r} is not a key, or is there twice")
+            seen.add(mark["key"])
+    return data
+
+
+def build_marks(marks, entries, withdrawn, logos):
+    """marks.json's groups. A mark with `logo_of` ("banks:paypal") is that entry's logo, and goes with it."""
+    by_name = {f"{kind}:{entry['k']}": (kind, entry) for kind, entry in entries}
+    sources = (load_json(MARKS_DIR / "sources.json") or {}) if marks["cards"] or marks["wallets"] else {}
+    built, off, used = {}, set(), set()
+    for group, items in marks.items():
+        built[group] = []
+        for mark in items:
+            entry = {"k": mark["key"], "id": mark["id"], "n": mark["name"]}
+            built[group].append(entry)
+            other = mark.get("logo_of")
+            if other is not None and other not in by_name:
+                error(f"marks/{MARKS_FILE}: {mark['key']}: logo_of {other!r} is no entry of the packs")
+                continue
+            if is_withdrawn(withdrawn, "marks", mark["key"]) or \
+                    (other and is_withdrawn(withdrawn, by_name[other][0], by_name[other][1]["k"])):
+                off.add(mark["key"])
+            elif other:
+                if by_name[other][1].get("h"):
+                    entry["h"] = by_name[other][1]["h"]
+            else:
+                used.add(mark["key"])
+                h = logos.add(f"marks: {mark['key']}", f"{BASE_URL}marks/logos/{mark['key']}.png")
+                if h:
+                    entry["h"] = h
+                if not isinstance(sources.get(mark["key"]), dict):
+                    error(f"marks/sources.json: no source recorded for {mark['key']}")
+    for path in sorted((MARKS_DIR / "logos").glob("*.png")):
+        if path.stem not in used:
+            error(f"{rel(path)}: no mark in marks/{MARKS_FILE} uses it")
+    every = [mark["k"] for group in built.values() for mark in group]
+    if off:
+        built["off"] = ["*"] if len(off) == len(every) else sorted(off)
+    return built
 
 
 def check_bank_groups(banks):
@@ -1447,7 +1520,9 @@ def resolve():
     brands = build_brands(payee_packs, overrides, categories, logos, international_why)
     renamed_banks, renamed_brands = split_renamed(renamed, set(banks_by_key), brand_keys)
     entries = [("banks", entry) for entry in banks] + [("payees", entry) for entry in brands]
-    check_withdrawn(withdrawn, entries)
+    marks_source = load_marks()
+    check_withdrawn(withdrawn, entries, marks_source)
+    marks = build_marks(marks_source, entries, withdrawn, logos)
     for kind, entry in entries:
         if is_withdrawn(withdrawn, kind, entry["k"]):
             entry.pop("f", None)  # the neutral picture is no full-bleed tile
@@ -1459,7 +1534,7 @@ def resolve():
     return Resolved(
         categories=categories, regions=regions, bank_packs=bank_packs, payee_packs=payee_packs,
         logos=logos, banks=banks, brands=brands, renamed_banks=renamed_banks, renamed_brands=renamed_brands,
-        international_why=international_why, withdrawn=withdrawn,
+        international_why=international_why, withdrawn=withdrawn, marks=marks,
     ), None
 
 
@@ -1494,7 +1569,12 @@ def main():
         for cid, item in sorted(categories.items(), key=lambda pair: pair[1]["rank"])
     ]
     brands_doc = dict(common, categories=category_list, renamed=renamed_brands, brands=brands)
-    for document in (banks_doc, brands_doc):
+    marks_doc = dict(common, **resolved.marks)
+    for document, kind, entries in ((banks_doc, "banks", banks), (brands_doc, "payees", brands)):
+        off = off_list(resolved.withdrawn, kind, [entry["k"] for entry in entries if "h" in entry])
+        if off:
+            document["off"] = off
+    for document in (banks_doc, brands_doc, marks_doc):
         document["rev"] = index_rev(document)
 
     documents = {"banks.json": (banks_doc, "banks"), "brands.json": (brands_doc, "brands")}
@@ -1503,6 +1583,7 @@ def main():
     check_min_app_build()
 
     texts = {name: render(document).encode("utf-8") for name, (document, _) in documents.items()}
+    texts[MARKS_FILE] = render(marks_doc).encode("utf-8")
     sizes = {name: (len(data), gzip_size(data)) for name, data in texts.items()}
     for name, (raw, packed) in sizes.items():
         check_budget(name, raw, packed)
@@ -1584,6 +1665,11 @@ def main():
                   f"{len(banks)} banks from {len(bank_packs)} packs"),
         size_line("brands.json", *sizes["brands.json"],
                   f"{len(brands)} brands from {len(payee_packs)} packs"),
+        size_line(MARKS_FILE, *sizes[MARKS_FILE],
+                  f"{len(marks_doc['cards'])} card and {len(marks_doc['wallets'])} wallet marks"),
+        "  Taken down: " + ", ".join(
+            f"{name} {'all' if document.get('off') == ['*'] else len(document.get('off', ()))}"
+            for name, document in (("banks", banks_doc), ("brands", brands_doc), ("marks", marks_doc))),
         f"  {INDEX_REL}/logos/     {len(logos.files)} logos referenced, {logo_bytes / 1024 / 1024:.1f} MB; "
         + (f"{len(missing_logos)} to add" if args.check else f"{len(missing_logos)} added")
         + f", {unreferenced} older copies kept",

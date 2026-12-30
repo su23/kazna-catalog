@@ -4,12 +4,17 @@
     python3 withdraw.py KEY                          withdraw the logo of every entry with this key
     python3 withdraw.py KEY KEY                      several at once
     python3 withdraw.py payees:KEY                   only the payee's, when a bank has the key too
-    python3 withdraw.py --restore KEY --from COMMIT  put back the logo COMMIT had
+    python3 withdraw.py marks:KEY                    the mark of a payment system or a wallet (marks/)
+    python3 withdraw.py --restore KEY [--from COMMIT]  put back the logo it had, or the one COMMIT had
+
+To take logos down in a hurry, many or all of them, use off.py, which runs this and the checks.
 
 The entry stays, name, colours and all: only its picture becomes a neutral one:
 neutral/{key}.png when there is one, else neutral/banks.png or neutral/payees.png. It is
 replaced rather than removed because the app keeps a logo it has stored until the index names
 another; an entry with no logo at all would leave the old one on every phone that has it.
+Builds from 2.7.12 on read the key in the index's `off` instead, delete the logo they stored and
+show letters. A mark (marks:KEY) has no neutral picture: its file goes, and the app shows its name.
 
 Withdrawing overwrites packs/*/logos/{key}.png, deletes the copies in index/v2/logos/ of every
 logo the key ever had, under its old names too (meta/renamed.json), and what is left in packs/ under
@@ -30,6 +35,8 @@ sys.dont_write_bytecode = True
 import build  # noqa: E402
 
 ROOT = build.ROOT
+# Published copies no pack ever had, which git log of the packs can't tell: a draft of Mizuno's logo.
+DRAFTS = {"mizuno": ["11abfc8c00fa865b"]}
 
 
 def fail(message):
@@ -58,9 +65,18 @@ def read_packs():
     return packs
 
 
+def read_marks():
+    data = build.parse_json((build.MARKS_DIR / build.MARKS_FILE).read_text(encoding="utf-8"))
+    return data["cards"] + data["wallets"]
+
+
 def split(name, packs):
     """The pack type a name asks for ("" for either) and its key: payees:KEY, banks:KEY or KEY."""
     only, _, key = name.rpartition(":")
+    if only == "marks":
+        if not any(mark["key"] == key and "logo_of" not in mark for mark in read_marks()):
+            fail(f"marks/marks.json has no {key!r} with a logo of its own")
+        return only, key
     if only not in ("", "banks", "payees"):
         fail(f"{name}: write banks:{key}, payees:{key} or {key}")
     if not any(key in logos and only in ("", kind) for _, kind, logos in packs):
@@ -70,9 +86,12 @@ def split(name, packs):
 
 def past_logos(names, not_in):
     """The bytes of every version git has of the logos called `names` in any pack but `not_in`."""
-    log = git("log", "--all", "--format=", "--raw", "--no-abbrev", "--no-renames", "--",
-              *(f":(glob)packs/*/logos/{name}.png" for name in names),
-              *(f":(exclude)packs/{pack_id}/" for pack_id in not_in))
+    return past_files([*(f":(glob)packs/*/logos/{name}.png" for name in names),
+                       *(f":(exclude)packs/{pack_id}/" for pack_id in not_in)])
+
+
+def past_files(pathspecs):
+    log = git("log", "--all", "--format=", "--raw", "--no-abbrev", "--no-renames", "--", *pathspecs)
     blobs = {blob for line in log.decode().splitlines() if line.startswith(":") for blob in line.split()[2:4]}
     return [git("cat-file", "blob", blob) for blob in sorted(blobs) if blob.strip("0")]
 
@@ -128,11 +147,21 @@ def withdraw(keys, packs, withdrawn):
     renamed = build.load_renamed()
     files, texts, today = {}, {}, datetime.date.today().isoformat()
     touched, left = {}, set()
+    commit = git("rev-parse", "HEAD").decode().strip()
     for name in keys:
         only, key = split(name, packs)
-        for known in (key, f"banks:{key}", f"payees:{key}"):
+        # A payment system's mark is an entry of its own: a brand may have its key, as discover does.
+        for known in (name,) if only == "marks" else (key, f"banks:{key}", f"payees:{key}"):
             if known in withdrawn and (not only or known in (key, name)):
                 fail(f"{known} is withdrawn already")
+        if only == "marks":
+            path = build.MARKS_DIR / "logos" / f"{key}.png"
+            hashes = {logo_hash(data) for data in past_files([f":(glob)marks/logos/{key}.png"])}
+            if path.exists():
+                hashes.add(logo_hash(path.read_bytes()))
+            left.add(path)
+            withdrawn[name] = {"since": today, "commit": commit, "logos": sorted(hashes)}
+            continue
         places = [(pack_id, kind, logos[key]) for pack_id, kind, logos in packs
                   if key in logos and only in ("", kind)]
         # Two companies can share a key, a bank and a shop: which of them asked has to be said.
@@ -145,13 +174,14 @@ def withdraw(keys, packs, withdrawn):
         hashes = {logo_hash(data) for data in past_logos([key, *old_names], others)}
         left |= {path for old in old_names for path in build.PACKS_DIR.glob(f"*/logos/{old}.png")
                  if path.parts[-3] not in others}
+        hashes.update(DRAFTS.get(key, ()))
         for pack_id, kind, path in places:
             hashes.add(logo_hash(path.read_bytes()))
             files[path] = (own if own.exists() else build.NEUTRAL_DIR / f"{kind}.png").read_bytes()
             touched[pack_id] = True
             set_source(pack_id, key, {"source": None, "kind": "neutral picture", "licence": "ours",
                                       "note": f"logo withdrawn {today}"}, texts)
-        withdrawn[name] = {"since": today, "logos": sorted(hashes - neutral_hashes)}
+        withdrawn[name] = {"since": today, "commit": commit, "logos": sorted(hashes - neutral_hashes)}
 
     # The same picture under another key would keep it published.
     taken = {h for name in keys for h in withdrawn[name]["logos"]}
@@ -164,22 +194,28 @@ def withdraw(keys, packs, withdrawn):
     copies = [path for path in (build.LOGO_DIR / f"{h}.png" for h in sorted(taken)) if path.exists()]
     save(files, texts, withdrawn, [*copies, *left])
     print(f"Withdrawn: {', '.join(keys)}. {len(files)} logo file(s) made neutral, "
-          f"{len(copies)} copies and {len(left)} file(s) under old names deleted, "
-          f"packs bumped: {', '.join(touched)}")
+          f"{len(copies)} copies and {len(left)} marks or files under old names deleted, "
+          f"packs bumped: {', '.join(touched) or 'none'}")
 
 
-def restore(keys, packs, withdrawn, commit):
+def restore(keys, packs, withdrawn, from_commit):
     files, copies, texts, touched = {}, {}, {}, {}
     for name in keys:
         only, key = split(name, packs)
         if name not in withdrawn:
             fail(f"{name} is not withdrawn")
+        commit = from_commit or withdrawn[name].get("commit")
+        if not commit or build.git("cat-file", "-e", f"{commit}^{{commit}}").returncode != 0:
+            fail(f"{name}: no commit here has its logo; name one with --from")
         # The copies older indexes point at, too: build.py wants every one COMMIT published.
         for h in withdrawn.pop(name)["logos"]:
             copy = f"{build.INDEX_REL}/logos/{h}.png"
             old = build.git("show", f"{commit}:{copy}")
             if old.returncode == 0:
                 copies[ROOT / copy] = old.stdout
+        if only == "marks":
+            files[build.MARKS_DIR / "logos" / f"{key}.png"] = git("show", f"{commit}:marks/logos/{key}.png")
+            continue
         for pack_id, kind, logos in packs:
             if key not in logos or only not in ("", kind):
                 continue
@@ -190,21 +226,22 @@ def restore(keys, packs, withdrawn, commit):
             touched[pack_id] = True
     neutral = {path.read_bytes() for path in build.NEUTRAL_DIR.glob("*.png")}
     if any(data in neutral for data in files.values()):
-        fail(f"{commit} has the neutral picture already; name a commit from before the logo was withdrawn")
+        fail("that commit has the neutral picture already; name a commit from before the logo was withdrawn")
     for pack_id in touched:
         bump(pack_id, texts)
     save({**files, **copies}, texts, withdrawn)
-    print(f"Restored from {commit}: {', '.join(keys)}. Packs bumped: {', '.join(touched)}")
+    print(f"Restored: {', '.join(keys)}. Packs bumped: {', '.join(touched) or 'none'}")
 
 
 def main():
     parser = argparse.ArgumentParser(description="Withdraw logos from the catalog, or put them back.")
-    parser.add_argument("keys", nargs="+", metavar="KEY", help="bank or payee key; banks:KEY or payees:KEY for one of the two")
-    parser.add_argument("--restore", action="store_true", help="put the logos back; needs --from")
-    parser.add_argument("--from", dest="commit", metavar="COMMIT", help="the commit to take the logos from")
+    parser.add_argument("keys", nargs="+", metavar="KEY",
+                        help="bank or payee key; banks:KEY or payees:KEY for one of the two; marks:KEY for a mark")
+    parser.add_argument("--restore", action="store_true", help="put the logos back")
+    parser.add_argument("--from", dest="commit", metavar="COMMIT", help="the commit to take the logos from; the one each was withdrawn at if left out")
     args = parser.parse_args()
-    if args.restore != bool(args.commit):
-        parser.error("--restore and --from go together")
+    if args.commit and not args.restore:
+        parser.error("--from goes with --restore")
     withdrawn = build.load_withdrawn()
     if build.errors:
         fail(build.errors[0])

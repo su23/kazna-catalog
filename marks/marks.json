@@ -1,0 +1,27 @@
+{
+  "cards": [
+    {"key": "visa", "id": "VISA", "name": "Visa"},
+    {"key": "visa-electron", "id": "VISA_ELECTRON", "name": "Visa Electron"},
+    {"key": "mastercard", "id": "MASTERCARD", "name": "Mastercard"},
+    {"key": "amex", "id": "AMEX", "name": "American Express"},
+    {"key": "jcb", "id": "JCB", "name": "JCB"},
+    {"key": "diners", "id": "DINERS", "name": "Diners Club"},
+    {"key": "discover", "id": "DISCOVER", "name": "Discover"},
+    {"key": "mir", "id": "MIR", "name": "Mir"},
+    {"key": "nets", "id": "NETS", "name": "NETS"},
+    {"key": "unionpay", "id": "UNIONPAY", "name": "UnionPay"},
+    {"key": "elo", "id": "ELO", "name": "Elo"},
+    {"key": "hiper", "id": "HIPER", "name": "Hiper"},
+    {"key": "hipercard", "id": "HIPERCARD", "name": "Hipercard"}
+  ],
+  "wallets": [
+    {"key": "paypal", "id": "PAYPAL", "name": "PayPal", "logo_of": "banks:paypal"},
+    {"key": "alipay", "id": "ALIPAY", "name": "Alipay"},
+    {"key": "wechat-pay", "id": "WECHAT_PAY", "name": "WeChat Pay"},
+    {"key": "wise", "id": "WISE", "name": "Wise", "logo_of": "banks:wise"},
+    {"key": "revolut", "id": "REVOLUT", "name": "Revolut", "logo_of": "banks:revolut"},
+    {"key": "kaspi", "id": "KASPI", "name": "Kaspi", "logo_of": "banks:kaspi"},
+    {"key": "webmoney", "id": "WEB_MONEY", "name": "WebMoney"},
+    {"key": "yoomoney", "id": "YANDEX_MONEY", "name": "YooMoney", "logo_of": "banks:yoomoney"}
+  ]
+}

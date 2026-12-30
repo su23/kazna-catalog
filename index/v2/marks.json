@@ -1,0 +1,33 @@
+{
+"base_url":"https://catalog.kazna.app/",
+"cards":[
+{"h":"539cde3eeb33e694","id":"VISA","k":"visa","n":"Visa"},
+{"h":"5ee3a7b3b12db88f","id":"VISA_ELECTRON","k":"visa-electron","n":"Visa Electron"},
+{"h":"f0c874555acd7a02","id":"MASTERCARD","k":"mastercard","n":"Mastercard"},
+{"h":"71d88d1774c4c8af","id":"AMEX","k":"amex","n":"American Express"},
+{"h":"70268cf6168a0fd6","id":"JCB","k":"jcb","n":"JCB"},
+{"h":"1cb5fc90c376bcd4","id":"DINERS","k":"diners","n":"Diners Club"},
+{"h":"b33ff908fd79d47a","id":"DISCOVER","k":"discover","n":"Discover"},
+{"h":"36d1a41028f80146","id":"MIR","k":"mir","n":"Mir"},
+{"h":"22058b52cdc156d9","id":"NETS","k":"nets","n":"NETS"},
+{"h":"84287552535c6e44","id":"UNIONPAY","k":"unionpay","n":"UnionPay"},
+{"h":"266a4246ade0f497","id":"ELO","k":"elo","n":"Elo"},
+{"h":"919c6672a103668a","id":"HIPER","k":"hiper","n":"Hiper"},
+{"h":"d7731960aba556b2","id":"HIPERCARD","k":"hipercard","n":"Hipercard"}
+],
+"format":2,
+"logo_path":"index/v2/logos/{h}.png",
+"min_app_build":0,
+"rev":"4c4f9270a91082b8",
+"updated":"2026-12-30",
+"wallets":[
+{"h":"649397bbb28bb1e3","id":"PAYPAL","k":"paypal","n":"PayPal"},
+{"h":"3196cb93a81b8c2e","id":"ALIPAY","k":"alipay","n":"Alipay"},
+{"h":"4fdd9b7d036b5ead","id":"WECHAT_PAY","k":"wechat-pay","n":"WeChat Pay"},
+{"h":"330fcf45280b8db8","id":"WISE","k":"wise","n":"Wise"},
+{"h":"d73b5b2a7e4bd993","id":"REVOLUT","k":"revolut","n":"Revolut"},
+{"h":"b1d559e55a307697","id":"KASPI","k":"kaspi","n":"Kaspi"},
+{"h":"e941672cbb7160ba","id":"WEB_MONEY","k":"webmoney","n":"WebMoney"},
+{"h":"ad12c64d6999af59","id":"YANDEX_MONEY","k":"yoomoney","n":"YooMoney"}
+]
+}
