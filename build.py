@@ -1076,7 +1076,7 @@ TAX_FORMAT = 1
 TAX_BUDGET = (16 * 1024, 4 * 1024)
 TAX_NAME_PATTERN = re.compile(r"^interest-tax-[a-z]{2}\.json$")
 TAX_FIELDS = ("country", "currency", "law", "min_app_build", "due", "notices", "years")
-TAX_SPAN_FIELDS = ("from", "to", "exempt", "free_base", "bands", "other_with_salary", "long_deposit_months",
+TAX_SPAN_FIELDS = ("from", "to", "exempt", "free_base", "free_rate_year", "withholding", "bands", "other_with_salary", "long_deposit_months",
                    "due", "notices", "note")
 
 
@@ -1165,7 +1165,7 @@ def check_tax(path, document):
             if day in span:
                 check_tax_day(f"{at}.{day}", span[day])
         if span.get("exempt") is True:
-            for name in ("free_base", "bands", "other_with_salary", "long_deposit_months"):
+            for name in ("free_base", "free_rate_year", "withholding", "bands", "other_with_salary", "long_deposit_months"):
                 if name in span:
                     error(f"{at}: an exempt span has no {name}")
             continue
@@ -1178,6 +1178,15 @@ def check_tax(path, document):
         months = span.get("long_deposit_months")
         if months is not None and (not is_int(months) or not 1 <= months <= 120):
             error(f"{at}: long_deposit_months must be 1 to 120, or left out for no carry")
+        if span.get("free_rate_year", "current") not in ("current", "previous"):
+            error(f"{at}: free_rate_year is \"current\" (the year taxed, as when left out) or \"previous\" (the year before it)")
+        if "withholding" in span:
+            held = span["withholding"]
+            if check_fields(f"{at}.withholding", held, ("bps", "free"), ("bps", "free")):
+                if not is_int(held["bps"]) or not 0 <= held["bps"] <= 10000:
+                    error(f"{at}.withholding: bps must be 0 to 10000 (13% is 1300)")
+                if held["free"] not in ("per_bank", "none"):
+                    error(f"{at}.withholding: free is \"per_bank\" (each bank takes the free amount off what it paid) or \"none\"")
 
 
 def build_tax():

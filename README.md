@@ -83,6 +83,8 @@ Kazna 2.4.0 and later work out the tax on interest of a country they have the ar
 - `years`: spans in order, `from` and `to` (the last has no `to` and goes on), with no gap between them. Each is `exempt: true`, or has:
   - `bands`: the scale from the lowest income up, `{"up_to", "bps"}`, 13% being 1300; the last band has no `up_to`.
   - `free_base`: what the free amount is of (Russia: 1 mln × the year's highest key rate on a first of the month).
+  - `free_rate_year`: `"previous"` when the free amount is of the key rate of the year before the one taxed (Russia from 2027); left out, the year taxed.
+  - `withholding`: `{"bps", "free"}` when banks take the tax off each payment (Russia from 2027, 13%): `free` is `"per_bank"` when each bank takes the free amount off what it has paid the person since the year began, `"none"` when it taxes from the first rouble.
   - `other_with_salary`: the scale counts salary too, not investment income alone (Russia, 2023–2024).
   - `long_deposit_months`: a deposit longer than this that pays at the end takes its earlier years' unused free amounts; left out for no such rule.
   - `due`, `notices`: the span's own, when the law moved them.
